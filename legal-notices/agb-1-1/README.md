@@ -2,6 +2,12 @@
 
 Draft of the notice that has to reach existing users before version 1.1 of the AGB / Terms of Service can bind them. Version 1.1 went live on the website with PR #5 (merged 2026-10-14 09:51 UTC); people who signed up since then accepted it at onboarding (§ 1 Abs. 4 AGB). Everyone who accepted version 1.0 stays on 1.0 until this notice has run its course.
 
+> **Update 2026-11-21 (draft, to be reviewed by counsel; prepared by an AI assistant, which is not a lawyer):** a version 1.2 is drafted
+> on the local branch `legal/update-2026-11-21` (Premium subscription through Apple In-App Purchase, product name Baseline), with its own
+> notice in `../agb-1-2/`. Once 1.2 is on the pages, `render_notice.py --check` here no longer reads the live pages but the last 1.1
+> commit (`V1_1_COMMIT = ccafdd3`), and says so in a warning. Users still on 1.0 need this notice and the 1.2 notice (or an active
+> acceptance of 1.2 in the app); see `../agb-1-2/README.md`.
+
 **Nothing has been sent.** The wording is a draft: have a lawyer who knows consumer and platform terms read it before the first e-mail goes out.
 
 | File | What it is |

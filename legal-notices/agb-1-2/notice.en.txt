@@ -1,0 +1,189 @@
+Subject: Baseline (formerly Pulse): change to the Terms of Service from {{EFFECTIVE_DATE}} – please read
+
+[DRAFT, to be reviewed by counsel. Prepared by an AI assistant, which is not a lawyer; not legal advice. Do not send before a lawyer has approved the text.]
+
+Hello,
+
+we are changing the Terms of Service for the use of Baseline (formerly “Pulse”). This message is the notice of change under Section 15(2) of the Terms and is given in text form. It contains the wording of every amended provision. The German version of this notice is the binding one; this English translation is for your information only.
+
+
+1. IN BRIEF
+
+- The app is now called Baseline (formerly “Pulse”). The Terms use the new name and mention the companion Apple Watch app and the widgets (Section 1(1), Section 2, Section 7, model withdrawal form).
+- New: a paid Premium subscription you can take out in the iOS app through Apple App Store In-App Purchase (monthly or yearly, renews automatically, cancelled in your device’s Settings). Purchase, payment and refunds are handled by Apple (Sections 5, 11(4), 13, 14).
+- After onboarding, using the app requires Premium access: a subscription or a Premium Code you already redeemed, for as long as it is valid (Section 5(1)). Premium Codes already redeemed stay valid until they end (Section 5(5)).
+- Age: you can also use Baseline under 16; the public features (public profile, leaderboards, challenges) are reserved for persons aged 16 or over. Persons under 18 may enter into a Premium subscription only with the consent of their legal guardians (Section 4).
+- The price of the Premium subscription in the German App Store: EUR 7.99 per month or EUR 59.99 per year, including VAT, no free trial; if a renewal payment fails, Premium continues during Apple’s grace period (currently 16 days) (Section 5(2) and (4)).
+- Deleting your account does not cancel an App Store subscription; you cancel that with Apple (Sections 5(4), 13(2)).
+- Your statutory rights for defects of digital products and for changes to a paid service (§§ 327 et seq., § 327r German Civil Code) are named expressly (Section 9).
+- You only become obliged to pay if you buy a subscription yourself. Neither this notice nor your silence creates any payment obligation.
+- The Privacy Policy has also been updated.
+
+
+============================================================
+2. IMPORTANT: CONSENT, YOUR RIGHT TO OBJECT AND THE CONSEQUENCES
+   (separate notice under Section 15(2) of the Terms)
+============================================================
+
+The amended Terms (Version 1.2) are to apply to your existing user relationship from {{EFFECTIVE_DATE}}.
+
+a) Change to Section 5(1) (Premium access as a condition of use): this change concerns a primary obligation and, under Section 15(3), takes effect only with your express consent, not through silence. You consent by tapping “Agree” in the app. A subscription only ever comes into existence through your purchase in the App Store.
+
+b) All other changes: if you do not object by {{OBJECTION_DEADLINE}} and continue to use Baseline, they are deemed accepted. You may object until {{OBJECTION_DEADLINE}} (six weeks from receipt of this notice), informally, for example by email to robin.juengerich@icloud.com (subject: “Widerspruch AGB 1.2”) or by post to Robin Jüngerich, Dorfstraße 179, 24222 Schwentinental, Germany. Sending it in time is sufficient.
+
+c) Consequences of an objection or of missing consent: to that extent the previous Terms continue to apply to you until the contract ends. Either party may then terminate the contract (Section 15(3)), including us; we terminate in text form with 14 days’ notice to the end of a month (Section 13(3)). [TO BE REVIEWED BY COUNSEL: how to treat existing users without Premium access who do not consent; the current iOS app shows them only the Premium page after onboarding.]
+
+d) Independently of this, you may end the contract at any time without notice by deleting your account in the app (Section 13(2)). Your data is then deleted in accordance with the Privacy Policy. You cancel an App Store subscription with Apple in addition.
+
+
+3. REASON FOR THE CHANGE (SECTION 15(1))
+
+The changes are required for a valid reason, namely a change in the scope of services and in the law applying to paid digital products:
+
+- Baseline will be financed through a paid Premium subscription sold in the App Store. The Terms must describe conclusion, term, renewal, cancellation and Apple’s role correctly; the previous statements (“currently free of charge”, free Premium Codes only) are out of date.
+- Paid digital products are governed by §§ 327 et seq. German Civil Code (among them § 327r for changes). The previous wording on the availability of a “free Service” no longer fits.
+- The previous minimum age of 16 no longer fits the app: it can be used under 16, only the public features are from 16. Because the Premium subscription is a contract for payment, persons under 18 need the consent of their legal guardians.
+- The app has a new name.
+
+We believe that the changes meant to take effect under letter b do not unreasonably disadvantage you. A payment obligation only arises from your purchase, Premium Codes already redeemed stay valid, and you can end the contract at any time (Section 13(2)).
+
+
+4. THE AMENDED PROVISIONS IN FULL
+
+Below you find each amended provision in its previous wording (Version 1.1) and in its new wording (Version 1.2). All other provisions remain unchanged. The date and version number were also updated (Version 1.2, first version of June 24, 2026).
+
+Section 1(1) – Scope and Provider
+Change: new product name; Apple Watch app and widgets mentioned.
+
+Previously (Version 1.1):
+> (1) These Terms of Service (“Terms”) govern the use of the iOS application “Pulse” (the “App”) and the associated services (together, the “Service”). The provider and your contracting party is:
+
+New (Version 1.2):
+> (1) These Terms of Service (“Terms”) govern the use of the iOS application “Baseline” (formerly “Pulse”; the “App”), including the companion Apple Watch app and widgets, and the associated services (together, the “Service”). The provider and your contracting party is:
+
+Section 2(1) and (2) – Subject Matter
+Change: new product name, otherwise unchanged.
+
+Previously (Version 1.1):
+> (1) Pulse is an application for personal tracking of fitness, nutrition, sleep and selected health and recovery metrics (e.g. heart rate, heart rate variability). It computes analyses, trends and wellness scores and offers an optional, AI-assisted coaching feature as well as AI-assisted creation of training and meal plans (see Section 8).
+> (2) Pulse is a wellness and fitness offering and is not a medical device. See Section 7 for the relevant notices.
+
+New (Version 1.2):
+> (1) Baseline is an application for personal tracking of fitness, nutrition, sleep and selected health and recovery metrics (e.g. heart rate, heart rate variability). It computes analyses, trends and wellness scores and offers an optional, AI-assisted coaching feature as well as AI-assisted creation of training and meal plans (see Section 8).
+> (2) Baseline is a wellness and fitness offering and is not a medical device. See Section 7 for the relevant notices.
+
+Section 4 – Eligibility / Age
+Change: the Service is also open to persons under 16; public features are from 16; for a Premium subscription, persons under 18 need the consent of their legal guardians. Heading and all paragraphs rewritten.
+
+Previously (Version 1.1):
+> 4. Eligibility / Minimum Age
+> (1) Use of the Service requires a minimum age of 16 years. By entering into the contract, you confirm that you are at least 16 years old.
+> (2) Use by persons under 16 is not permitted. We may suspend or delete accounts where there is reasonable doubt about compliance with the minimum age.
+> (3) Use requires a compatible Apple device, a supported operating-system version, and an internet connection for cloud and coaching features.
+
+New (Version 1.2):
+> 4. Eligibility / Age
+> (1) The Service is also open to persons under 16. The public features of the App (public profile, leaderboards, public username, pictures visible to others and challenges), where the App offers them, are reserved for persons aged 16 or over.
+> (2) Age is not verified. You enter your date of birth during setup; it stays on your device (details in the Privacy Policy). We may refuse or end the use of public features where there is reasonable doubt about compliance with the age limit.
+> (3) The Premium subscription (Section 5) is a contract for payment. Persons under 18 may enter into it only with the consent of their legal guardians (sections 107 et seq. of the German Civil Code, BGB). Apple’s Family Sharing and Ask to Buy features support this. [TO BE REVIEWED BY COUNSEL: validity of the contract and of the consents given by persons under 16 (sections 107 et seq. BGB, Art. 8 GDPR).]
+> (4) Use requires a compatible Apple device, a supported operating-system version, and an internet connection for cloud and coaching features.
+
+
+Section 5 – Prices, Premium Subscription and Premium Codes
+Change: rewritten in full (heading and all paragraphs).
+
+Previously (Version 1.1):
+> 5. Prices, Free Use and Premium Access
+> (1) The Service is currently provided free of charge. Mere use does not create a payment obligation.
+> (2) Certain advanced features (“Premium”) may be unlocked via redemption codes (“Premium Codes”). Redeeming a valid Premium Code is currently free and grants time-limited Premium access. This is not a subscription; there is no automatic renewal and no automatic charge.
+> (3) Premium Codes are non-transferable, cannot be exchanged for cash, and may be blocked in case of misuse.
+> (4) We reserve the right to introduce paid features or subscriptions in the future. Paid services will only take effect after separate, transparent information and your express consent. Any payments would then be processed via the Apple App Store, where Apple’s terms additionally apply.
+
+New (Version 1.2):
+> 5. Prices, Premium Subscription and Premium Codes
+> (1) Creating a user account and completing onboarding are free of charge. Further use of the App then requires active Premium access: a Premium subscription (paragraphs 2 to 4) or a previously redeemed Premium Code for as long as it is valid (paragraph 5). A payment obligation arises only from purchasing a Premium subscription.
+> (2) The Premium subscription is offered in the App as an auto-renewing subscription through Apple App Store In-App Purchase, with a term of either one month (“Premium Monthly”) or one year (“Premium Yearly”). In the German App Store it costs EUR 7.99 per month or EUR 59.99 per year, in each case including statutory VAT; in other countries the prices shown there apply. Price, term and renewal period are shown before the purchase in the App and in Apple’s purchase sheet. No free trial or introductory offer is currently offered.
+> (3) You complete the purchase with your Apple Account; payment is charged to your Apple Account when you confirm the purchase. Purchase, payment, invoicing and refunds are governed by Apple’s terms (in particular the Apple Media Services Terms); refunds are requested from Apple. We receive no payment-method or billing data from Apple. [TO BE REVIEWED BY COUNSEL: Apple’s role when selling in the App Store and what follows from it for these Terms.]
+> (4) The subscription renews automatically for the chosen term unless you cancel it at least 24 hours before the end of the current period. You manage and cancel it in your device’s Settings under your name, then “Subscriptions” (in the App also via “Manage in the App Store”). After cancellation, Premium continues until the end of the paid period. If Apple cannot collect a renewal payment, your Premium access continues during the grace period granted by Apple (currently 16 days) while Apple retries the payment; if the payment does not succeed, Premium access ends. Deleting your account does not cancel a subscription purchased through the App Store; cancel it first.
+> (5) Premium Codes already redeemed remain valid until the end of their respective period; redeeming them was free, they do not renew and they trigger no payment. Premium Codes are non-transferable, cannot be exchanged for cash, and may be blocked in case of misuse. New Premium Codes cannot currently be entered in the App; discounts are granted through Apple offer codes, which are redeemed in the App Store and are subject to Apple’s terms and the conditions shown in the redemption sheet.
+> (6) A Premium subscription belongs to the user account with which it was purchased. “Restore purchases” in the App assigns it again while you are signed in with that account.
+
+Section 7 – Health Notice (box)
+Change: new product name, otherwise unchanged.
+
+Previously (Version 1.1):
+> Important: Pulse is a wellness and fitness tool and is not a medical device. The Service is not intended to diagnose, treat, cure, mitigate or prevent any disease and is not a substitute for medical or other professional advice.
+
+New (Version 1.2):
+> Important: Baseline is a wellness and fitness tool and is not a medical device. The Service is not intended to diagnose, treat, cure, mitigate or prevent any disease and is not a substitute for medical or other professional advice.
+
+Section 9(1) and (2) – Availability and Changes
+Change: the reference to a “free Service” is removed; statutory rights for defects and § 327r German Civil Code are named.
+
+Previously (Version 1.1):
+> (1) We strive for high availability but do not owe any specific availability for the free Service. Maintenance, security and capacity reasons, as well as disruptions outside our control (e.g. at integrated third parties), may lead to temporary limitations.
+> (2) We may further develop the Service and change, add or discontinue features where reasonable for the user, in particular where there is a valid reason (e.g. technical development, security, legal changes, or changes at integrated third-party services). Material limitations will be announced with reasonable notice.
+
+New (Version 1.2):
+> (1) We strive for high availability. Maintenance, security and capacity reasons, as well as disruptions outside our control (e.g. at integrated third parties), may lead to temporary limitations. Your statutory rights in case of defects of digital products (§§ 327 et seq. German Civil Code) remain unaffected.
+> (2) We may further develop the Service and change, add or discontinue features where reasonable for the user, in particular where there is a valid reason (e.g. technical development, security, legal changes, or changes at integrated third-party services). Material limitations will be announced with reasonable notice. During a running Premium subscription, changes are additionally subject to § 327r German Civil Code; if a change impairs your access or the usability more than insignificantly, you will be informed clearly and comprehensibly in advance on a durable medium and may terminate the contract free of charge under § 327r(3) German Civil Code.
+
+Section 11(4) – Distribution via the Apple App Store
+Change: new paragraph.
+
+New (Version 1.2):
+> (4) You purchase a Premium subscription through Apple App Store In-App Purchase (Section 5(2) to (4)). Apple handles the purchase and the payment; we provide the Premium access itself.
+
+Section 13 – Term and Termination
+Change: term and cancellation of the Premium subscription added; an ordinary termination by us does not take effect before the end of a paid period.
+
+Previously (Version 1.1):
+> (1) The contract is concluded for an indefinite period.
+> (2) You may terminate at any time without notice, in particular by deleting your account in the App. Upon account deletion, your data stored with us is deleted in accordance with our Privacy Policy.
+> (3) We may terminate the contract with 14 days’ notice to the end of the month in text form (e.g. by email). The right to terminate for cause remains unaffected for both parties.
+
+New (Version 1.2):
+> (1) The usage contract is concluded for an indefinite period. A Premium subscription has the term chosen at purchase and renews under Section 5(4).
+> (2) You may terminate the usage contract at any time without notice, in particular by deleting your account in the App. Upon account deletion, your data stored with us is deleted in accordance with our Privacy Policy. A Premium subscription purchased through the App Store is cancelled separately with Apple (Section 5(4)).
+> (3) We may terminate the contract with 14 days’ notice to the end of the month in text form (e.g. by email); while a Premium subscription is running, termination takes effect no earlier than the end of the period already paid for. The right to terminate for cause remains unaffected for both parties.
+
+Section 14 – Right of Withdrawal for Consumers
+Change: new note on the purchase through Apple; “Consequences of withdrawal” no longer refers to a free Service; new product name in the model withdrawal form.
+
+New (Version 1.2):
+> You conclude and pay for the purchase of a Premium subscription through the Apple App Store; withdrawal from and refunds of that purchase are governed by Apple’s terms. The following withdrawal instructions concern the usage contract with the Provider. [TO BE REVIEWED BY COUNSEL: whether a separate withdrawal instruction by the Provider is also required for the Premium subscription.]
+
+Previously (Version 1.1):
+> Consequences of withdrawal. As the Service is currently provided free of charge, withdrawal does not give rise to any payment or compensation obligations. We will cease providing the Service and delete your account in accordance with our Privacy Policy.
+> I/We (*) hereby withdraw from the contract concluded by me/us (*) for the use of the “Pulse” Service.
+
+New (Version 1.2):
+> Consequences of withdrawal. You pay the Provider no fee for the usage contract; withdrawal therefore does not give rise to any payment or compensation obligations towards us. We will cease providing the Service and delete your account in accordance with our Privacy Policy. A Premium subscription purchased through the App Store is not cancelled by this (Section 5(4)).
+> I/We (*) hereby withdraw from the contract concluded by me/us (*) for the use of the “Baseline” Service.
+
+Section 15(3) – Changes to These Terms
+Change: reference updated; an increase of fees also needs your express consent.
+
+Previously (Version 1.1):
+> (3) If you object, either party may terminate the contract; until then, the previous Terms continue to apply. Changes to material primary obligations or the introduction of fees always require your express consent (Section 5(4)).
+
+New (Version 1.2):
+> (3) If you object, either party may terminate the contract; until then, the previous Terms continue to apply. Changes to material primary obligations and the introduction or increase of fees always require your express consent; a Premium subscription only comes into existence through your purchase (Section 5).
+
+
+5. FURTHER INFORMATION
+
+- Full Terms of Service, Version 1.2 (English, translation): https://pulse-health.github.io/terms.html
+- Allgemeine Geschäftsbedingungen, Version 1.2 (German, legally binding): https://pulse-health.github.io/agb.html
+- Privacy Policy: https://pulse-health.github.io/privacy-policy.html
+- We are happy to send you the previous Terms (Version 1.1) on request.
+- Questions about this change? Write to us at robin.juengerich@icloud.com.
+
+Kind regards
+
+Robin Jüngerich
+Provider of Baseline
+Dorfstraße 179, 24222 Schwentinental, Germany
+robin.juengerich@icloud.com
+
+This notice was sent on {{SEND_DATE}}.
