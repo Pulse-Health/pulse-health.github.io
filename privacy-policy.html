@@ -723,9 +723,10 @@
                 or the text read from the file, a short note you typed (food photos: up to 500 characters) and the app language.
                 The photo is re-encoded on your device, which drops its location and other capture data (EXIF), and our backend
                 removes any remaining metadata before it passes the photo to a vision-capable Mistral AI model through Eden
-                AI&rsquo;s EU endpoint (Section 7). The model is instructed to look only at the food or the document, but
-                everything visible in a photo goes along &mdash; ideally photograph only what the coach should see. Food photo
-                estimates require Premium.</li>
+                AI&rsquo;s EU endpoint (Section 7). For food photo estimates the model is instructed to look only at the food and
+                not to identify or describe people, faces, backgrounds or places; for pictures you attach to the coach it reads
+                what the picture shows, including any text in it. In every case everything visible in a photo goes along &mdash;
+                ideally photograph only what the coach should see. Food photo estimates require Premium.</li>
             <li><strong>What is not sent:</strong> your name, email, account or user ID, Apple Health values, your profile data
                 (age range, sex, height, weight), memory snippets or chat history with a food photo estimate. Because you are
                 signed in, our backend knows which account a request comes from (for the Premium check, usage limits and the AI

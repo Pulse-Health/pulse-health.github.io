@@ -754,8 +754,10 @@
                 längeren Seite) oder der aus der Datei gelesene Text, eine kurze Notiz, die Sie getippt haben (Essensfotos: bis zu
                 500 Zeichen) und die App-Sprache. Das Foto wird auf Ihrem Gerät neu kodiert, wodurch Standort und andere
                 Aufnahmedaten (EXIF) wegfallen, und unser Backend entfernt verbliebene Metadaten, bevor es das Foto über den
-                EU-Endpunkt von Eden AI an ein bildfähiges Modell von Mistral AI weitergibt (Abschnitt 7). Das Modell ist angewiesen,
-                nur das Essen bzw. das Dokument zu betrachten, aber alles, was auf einem Foto zu sehen ist, geht mit &mdash;
+                EU-Endpunkt von Eden AI an ein bildfähiges Modell von Mistral AI weitergibt (Abschnitt 7). Bei Foto-Ernährungsschätzungen
+                ist das Modell angewiesen, nur das Essen zu betrachten und keine Personen, Gesichter, Hintergründe oder Orte zu
+                identifizieren oder zu beschreiben; bei Bildern, die Sie dem Coach anhängen, liest es, was das Bild zeigt,
+                einschließlich darin enthaltenem Text. In jedem Fall geht alles mit, was auf einem Foto zu sehen ist &mdash;
                 fotografieren Sie am besten nur, was der Coach sehen soll. Fotoschätzungen für Essen erfordern Premium.</li>
             <li><strong>Was nicht gesendet wird:</strong> Ihr Name, Ihre E-Mail, Ihre Konto- oder Nutzer-ID, Werte aus Apple Health,
                 Ihre Profilangaben (Altersbereich, Geschlecht, Größe, Gewicht), Memory-Auszüge oder Chat-Verlauf bei einer
