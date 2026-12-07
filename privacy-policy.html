@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Pulse</title>
+    <title>Privacy Policy - Baseline</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
@@ -62,11 +62,11 @@
         <a href="index.html" class="back-link">← Back to Home</a>
 
         <h1>Privacy Policy</h1>
-        
+
         <div class="meta">
-            <strong>Effective Date:</strong> June 23, 2026 &middot; <strong>Last updated:</strong> October 16, 2026<br>
+            <strong>Effective Date:</strong> June 23, 2026 &middot; <strong>Last updated:</strong> December 7, 2026<br>
             <strong>Language:</strong> English | <a href="datenschutz.html">Deutsch</a><br>
-            <strong>See also:</strong> <a href="terms.html">Terms of Service</a> · <a href="impressum.html">Impressum</a>
+            <strong>See also:</strong> <a href="terms.html">Terms of Service</a> · <a href="impressum.html">Impressum</a> · <a href="support.html">Support</a> · <a href="datenschutz-einfach.html">Plain-language summary (German)</a>
         </div>
 
         <h2>1. Data Controller</h2>
@@ -78,9 +78,32 @@
 
         <h2>2. Introduction</h2>
         <p>
-            Pulse is a fitness and health tracking application that helps you monitor your workouts, nutrition, and sleep patterns. 
-            This Privacy Policy explains how we collect, use, and protect your data.
+            Baseline (formerly &ldquo;Pulse&rdquo;) is a fitness and health tracking app for iPhone and Apple Watch. It helps you
+            monitor your workouts, runs and rides, nutrition, sleep and recovery, and offers an optional AI coach. This Privacy
+            Policy explains which data we process, why, where it goes and how long it is kept. It covers the app, its widgets and
+            the Apple Watch app, the backend services we run for them, and these web pages.
         </p>
+        <p>
+            Baseline is a wellness and fitness tool, not a medical device. It gives no diagnosis, treatment or medical advice.
+            In an emergency call your local emergency number (112 in the EU); crisis lines are listed in the app under
+            Profile &rarr; About &rarr; Crisis help, which works without sign-in and without a connection.
+        </p>
+
+        <h2 id="age">2a. Age</h2>
+        <p>
+            Baseline can be used by people under 16. What is <strong>not</strong> available below 16 are the public features
+            (a public profile, leaderboards, a public username, pictures shown to other people and challenges). The current version
+            of the app does not contain any of them. Goals with a calorie deficit are not offered to anyone under 18 or whose age is
+            not known, and the AI coach treats everyone who is not known to be 18 or older as a minor (for example it gives no
+            calorie or weight-loss targets).
+        </p>
+        <ul>
+            <li><strong>Date of birth:</strong> the app asks for it once during setup. It is not verified. It stays on your device;
+                only the year of birth is kept, also on the device. The only age fact that is stored at our servers with your
+                onboarding answers is a derived yes/no flag &ldquo;at least 16&rdquo;.</li>
+            <li><strong>Optional features:</strong> people under 16 can use the optional cloud and AI features (each with its own
+                consent, which you give yourself in the app) and can buy Premium. We do not check age.</li>
+        </ul>
 
         <h2>3. What Data Do We Collect?</h2>
         <table>
@@ -91,401 +114,650 @@
                 <th>Justification</th>
             </tr>
             <tr>
-                <td>Health Data (HealthKit)</td>
-                <td>Apple HealthKit (your device)</td>
+                <td>Health data from Apple Health (heart rate, HRV, sleep, steps, workouts and more, Section 4)</td>
+                <td>Apple Health (your device)</td>
                 <td>Stays on your device</td>
-                <td>User consent</td>
+                <td>Your permission in iOS; computed scores stay on the device</td>
             </tr>
             <tr>
-                <td>User Profile</td>
+                <td>Account &amp; sign-in data (email, name, sign-in provider ID, user ID)</td>
+                <td>You provide; Apple, Google or Facebook if you sign in with them</td>
+                <td>Clerk (🇺🇸 USA)</td>
+                <td>Performance of contract (Art. 6(1)(b) GDPR) &mdash; see Section 6</td>
+            </tr>
+            <tr>
+                <td>User profile &amp; onboarding answers (preferred name, goal, experience, coaching style, illness notes and limitations you type, consent records, the &ldquo;at least 16&rdquo; flag, product-tour state)</td>
                 <td>You provide</td>
-                <td>Supabase (🇪🇺 EU)</td>
-                <td>Contractual necessity</td>
+                <td>Railway (🇪🇺 EU, Amsterdam)</td>
+                <td>Contractual necessity; explicit consent for health free text (Art. 9(2)(a) GDPR)</td>
             </tr>
             <tr>
-                <td>Workout Logs</td>
+                <td>Workout logs (strength sessions, your own templates and exercises, one summary per finished session)</td>
                 <td>You provide</td>
-                <td>Supabase (🇪🇺 EU)</td>
-                <td>Contractual necessity</td>
+                <td>Railway (🇪🇺 EU, Amsterdam), while the cloud consent is given</td>
+                <td>Explicit consent to cloud storage (Art. 9(2)(a) GDPR)</td>
             </tr>
             <tr>
-                <td>Food / Nutrition Logs</td>
+                <td>Food / nutrition logs; runs and rides with their routes; body weight; cycle entries</td>
+                <td>You provide; Apple Health; your device&rsquo;s sensors</td>
+                <td>Stay on your device</td>
+                <td>Contract; explicit consent for cycle data (Art. 9(2)(a) GDPR) &mdash; see Sections 4d to 4f</td>
+            </tr>
+            <tr>
+                <td>Caffeine, Alcohol, Water &amp; Medication Log</td>
                 <td>You provide</td>
-                <td>Stays on your device</td>
-                <td>Contractual necessity</td>
+                <td>Stays on your device (medication in a separately protected file, excluded from backup, erased on sign-out)</td>
+                <td>Explicit consent (Art. 9(2)(a) GDPR); only a daily total (and, with separate consent, drug classes) can reach the AI coach</td>
             </tr>
             <tr>
-                <td>Caffeine, Alcohol &amp; Water Log</td>
-                <td>You provide</td>
-                <td>Stays on your device</td>
-                <td>Explicit consent (Art. 9(2)(a) GDPR); only a daily total can reach the AI coach</td>
+                <td>Clinical records from Apple Health (optional)</td>
+                <td>Apple Health</td>
+                <td>Stay on your device</td>
+                <td>Explicit consent (Art. 9(2)(a) GDPR); only leave in a doctor share you create (Section 5c)</td>
             </tr>
             <tr>
-                <td>Medication Intakes (dose &amp; time)</td>
-                <td>You provide</td>
-                <td>Stays on your device (separately protected file, excluded from backup, erased on sign-out)</td>
-                <td>Separate explicit consent (Art. 9(2)(a) GDPR); individual entries are never transmitted</td>
+                <td>AI coaching requests (your question and health summaries)</td>
+                <td>Your questions; summaries computed on your device</td>
+                <td>Sent through our backend at Railway to EU-hosted AI models (Mistral AI 🇫🇷 FR) via Eden AI (🇫🇷 FR); not stored there by us</td>
+                <td>Explicit consent (Art. 9(2)(a) GDPR); servers and AI providers in the EU, but see Section 5 for the backend provider Railway (a US company)</td>
             </tr>
             <tr>
-                <td>Body Weight (Strength weigh-ins &amp; reminder settings)</td>
-                <td>You provide; Apple Health, if you turn on the sync</td>
-                <td>Stays on your device</td>
-                <td>Explicit consent (Art. 9(2)(a) GDPR); never sent to the AI coach &mdash; see Section 4d</td>
+                <td>Coach chat history, tool results, ratings of answers, cookbook copies</td>
+                <td>Your chat messages; results computed on your device</td>
+                <td>Railway (🇪🇺 EU, Amsterdam)</td>
+                <td>Explicit consent (Art. 9(2)(a) GDPR); stored until you delete them or your account &mdash; see Section 5</td>
             </tr>
             <tr>
-                <td>AI Coaching Queries (incl. health metrics)</td>
-                <td>Your questions</td>
-                <td>EU-hosted AI models (Mistral AI 🇫🇷 FR) via Eden AI (🇫🇷 FR) — EU-internal</td>
-                <td>Explicit consent (Art. 9(2)(a) GDPR); EU-internal pipeline, no third-country transfer for coaching</td>
+                <td>AI-generated training &amp; meal plans (Premium)</td>
+                <td>Your plan settings and, if entered, illness notes and limitations</td>
+                <td>Request: EU-hosted AI models via Eden AI. The generated plan stays on your device</td>
+                <td>Explicit consent (Art. 9(2)(a) GDPR) &mdash; see Section 4c</td>
             </tr>
             <tr>
-                <td>AI Coaching Chat History, Health-Analysis Summaries &amp; Onboarding Health Context</td>
-                <td>Your chat messages; summaries computed on your device; illness notes and physical limitations you enter at onboarding</td>
-                <td>Supabase (🇪🇺 EU, Frankfurt)</td>
-                <td>Explicit consent (Art. 9(2)(a) GDPR); stored until you delete your account &mdash; see Section 5</td>
+                <td>Photos, files and recipe sources for the AI (coach attachments, food photos, recipe import)</td>
+                <td>Picked or taken by you</td>
+                <td>Only for the request to the EU-hosted model; not stored on our servers. Optional import samples (own consent): Railway</td>
+                <td>AI coaching consent (Art. 9(2)(a) GDPR); import samples: separate consent &mdash; see Section 7a</td>
             </tr>
             <tr>
-                <td>AI-Generated Training &amp; Meal Plans (Premium)</td>
-                <td>Your plan settings (goal, level, schedule, equipment, body areas to avoid, optional short text and, if entered during onboarding, illness notes and physical limitations)</td>
-                <td>Request: EU-hosted AI models via Eden AI (EU-internal). The generated plan stays on your device</td>
-                <td>Explicit consent (Art. 9(2)(a) GDPR); EU-internal pipeline, no third-country transfer</td>
+                <td>Premium subscription (App Store purchase), discount codes</td>
+                <td>Apple (signed purchase and renewal messages) and the app</td>
+                <td>Billing service at Railway (🇪🇺 EU, Amsterdam); payment data only at Apple</td>
+                <td>Performance of contract (Art. 6(1)(b) GDPR) &mdash; see Section 5b</td>
             </tr>
             <tr>
-                <td>AI Usage &amp; Error Logs</td>
+                <td>Values shared with a doctor (optional)</td>
+                <td>Values you select from your clinical records</td>
+                <td>Railway (🇪🇺 EU, Amsterdam), readable through a link</td>
+                <td>Separate explicit consent (Art. 9(2)(a) GDPR) &mdash; see Section 5c</td>
+            </tr>
+            <tr>
+                <td>AI usage &amp; error logs</td>
                 <td>Created automatically (model, token counts, error type &mdash; never your messages)</td>
-                <td>Supabase (🇪🇺 EU)</td>
+                <td>Railway (🇪🇺 EU, Amsterdam)</td>
                 <td>Art. 6(1)(b) and (f) GDPR (providing the service, cost control, reliability)</td>
             </tr>
             <tr>
-                <td>Anonymous Question Sample</td>
-                <td>Coaching questions, stored without any account link</td>
-                <td>Supabase (🇪🇺 EU)</td>
-                <td>Not linked to your account &mdash; see Section 5a</td>
+                <td>Anonymous statistics (plan counters, unknown medication names, optional question sample)</td>
+                <td>Created by the backend; not linked to your account</td>
+                <td>Railway (🇪🇺 EU, Amsterdam)</td>
+                <td>Not personal data where truly anonymous &mdash; see Section 5a</td>
+            </tr>
+            <tr>
+                <td>Diagnostic reports (optional); crash reports (optional)</td>
+                <td>Sent by you or, if switched on, automatically</td>
+                <td>Railway (🇪🇺 EU, Amsterdam), not linked to your account; crash reports to Rollbar (🇺🇸 USA) only with separate consent</td>
+                <td>See Sections 5a and 9</td>
             </tr>
             <tr>
                 <td>Food search terms &amp; barcode numbers</td>
                 <td>You provide (food search or barcode scan)</td>
-                <td>USDA FoodData Central (🇺🇸 USA) &amp; OpenFoodFacts (🇪🇺 EU)</td>
-                <td>Performance of contract / Legitimate interest (Art. 6(1)(b)/(f) GDPR)</td>
-            </tr>
-            <tr>
-                <td>Account &amp; Login Data (email)</td>
-                <td>You provide</td>
-                <td>Clerk (🇺🇸 USA)</td>
-                <td>Performance of contract (Art. 6(1)(b) GDPR); transfer to USA safeguarded by EU Standard Contractual Clauses</td>
+                <td>USDA FoodData Central (🇺🇸 USA) &amp; Open Food Facts (🇪🇺 EU)</td>
+                <td>Performance of contract / legitimate interest (Art. 6(1)(b)/(f) GDPR) &mdash; see Section 8</td>
             </tr>
         </table>
 
         <h2>4. Apple HealthKit</h2>
         <p>
-            <strong>Data Collected:</strong> Heart rate, workout data, fitness metrics, sleep data, plus your date of birth and biological sex, from Apple Watch and iPhone. Your date of birth is used on your device only (to derive an age range) and is never sent to the AI provider. If you turn on the body weight sync in the Strength settings, your body weight is also read from and written to Apple Health (Section 4d).
+            <strong>Data read (only with your permission):</strong> heart rate, resting heart rate, heart rate variability (HRV),
+            breathing rate, blood oxygen, body temperature and sleeping wrist temperature, sleep, steps, distance, active and
+            resting energy, VO2 max, workouts and their routes, body weight and height, blood pressure (shown, but not used for any
+            score), nutrition values (energy, protein, carbohydrates, fat), and your date of birth and biological sex, from Apple
+            Watch, iPhone and other apps that write to Apple Health. Your date of birth is used on your device only (to derive an
+            age range) and is never sent to the AI provider. You decide per data type in the iOS permission sheet what Baseline may
+            read or write; the optional items in 4a, 4b and 4e are asked for separately.
         </p>
         <p>
-            <strong>Storage:</strong> This data remains on your device and your private iCloud. 
-            Pulse only reads it with your explicit permission.
+            <strong>Storage:</strong> This data remains in Apple Health and on your device; the scores are computed there. What
+            leaves the device is only what the AI features (Section 7) and doctor sharing (Section 5c) send, and that is
+            summaries, not raw sensor readings.
         </p>
         <p>
-            <strong>Important:</strong> HealthKit data cannot be shared with third parties without your permission. 
-            We never sell this data.
+            <strong>Important:</strong> HealthKit data is not used for advertising or data mining and cannot be shared with third
+            parties without your permission. We never sell it.
+        </p>
+        <p>
+            <strong>What Baseline writes to Apple Health:</strong> the setting &ldquo;Save my workouts to Apple Health&rdquo; is
+            <strong>on by default</strong> unless you switch it off (Profile &rarr; Health data). Baseline then saves the workouts you
+            record in the app to your own Apple Health: the workout, distance, estimated active energy (not where Apple Health
+            already holds measured values), the heart rate of your own sensor, the GPS route with altitude for outdoor runs and rides,
+            and your effort rating. You decide per data type in the iOS permission sheet whether Baseline may write. This data does
+            <strong>not</strong> go to our servers; in Apple Health it is under your control and Apple&rsquo;s settings (for example
+            iCloud sync). Only if you ask for it: a sleep, blood pressure or body weight value you typed in the coach chat (written
+            only after you confirm the card that shows exactly that entry and marked there as entered by you), caffeine and water
+            (if you switch that sync on, 4b) and body weight (if you switch on the sync in 4d). Alcohol, medication and anything
+            imported from Apple Health are never written.
         </p>
 
         <h2>4a. Apple Health Records (optional)</h2>
         <p>
-            If you enable it, Pulse can import your Apple Health <strong>clinical records</strong>
-            (allergies, conditions, immunizations, lab results, medications, procedures, vital signs)
-            so you can view them inside the app.
+            If you enable it, Baseline can import your Apple Health <strong>clinical records</strong> (allergies, conditions,
+            immunizations, lab results, medications, procedures, vital signs) so you can view them inside the app.
         </p>
         <ul>
             <li><strong>Opt-in:</strong> off by default; imported only after you explicitly enable it.</li>
-            <li><strong>Storage:</strong> on your device only &mdash; not stored on Supabase.</li>
+            <li><strong>Storage:</strong> on your device only &mdash; not stored at our servers.</li>
             <li><strong>Never sent to the AI provider:</strong> clinical records are excluded from AI coaching.</li>
+            <li><strong>The one exception, only at your request:</strong> you can share selected values with a doctor
+                (Section 5c). This needs a consent of its own.</li>
             <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR).</li>
             <li><strong>Retention:</strong> kept on your device until you delete them or uninstall the app.</li>
         </ul>
 
         <h2>4b. Caffeine, Alcohol &amp; Medication Log (optional, on-device only)</h2>
         <p>
-            If you use it, Pulse lets you record what you consumed and when &mdash; caffeine, alcohol,
-            water, and <strong>medication you have taken</strong> &mdash; and shows you whether those
-            amounts move together with your own health metrics (sleep, HRV, resting heart rate and so on).
+            If you use it, Baseline lets you record what you consumed and when &mdash; caffeine, alcohol, water, and
+            <strong>medication you have taken</strong> &mdash; and shows you whether those amounts move together with your own
+            health metrics (sleep, HRV, resting heart rate and so on) and an estimated course of the substances&rsquo; effect over
+            the day, also in a home-screen widget.
         </p>
         <ul>
             <li><strong>Opt-in:</strong> nothing is recorded unless you enter it yourself.</li>
-            <li><strong>Storage:</strong> on your device only. Individual entries &mdash; what you took,
-                how much, and at what time &mdash; are <strong>never</strong> sent anywhere. Medication
-                entries are held in a separately protected file, excluded from backups, and erased when
-                you sign out.</li>
-            <li><strong>What can reach the AI coach:</strong> only a daily <em>total</em> for caffeine,
-                alcohol and water, plus any finished statistical result. <strong>Medication is not part
-                of that daily summary</strong>, and individual entries (substance, dose, time) never
-                reach the coach. Only if you give separate consent for medication does the coach receive
-                the <em>drug class</em> you declared (for example beta blocker, SSRI/SNRI or thyroid
-                hormone &mdash; never the substance, brand, dose or time) and any finished aggregate
-                finding about it.</li>
-            <li><strong>Never written to Apple Health:</strong> alcohol is read-only, and medication is
-                never written back at all. Caffeine and water are only synced if you switch that on.</li>
-            <li><strong>Descriptive only:</strong> Pulse reports whether two things <em>moved together</em>,
-                always with the number of days behind it. That is not proof that one caused the other,
-                and Pulse says so. It gives no dosing, treatment or consumption advice.</li>
-            <li><strong>Honest refusals:</strong> below 14 matching days &mdash; or 5 days per group &mdash;
-                Pulse reports no figure at all, rather than a weak number with a warning attached.</li>
-            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR); medication under its own
-                separate consent.</li>
+            <li><strong>Storage:</strong> on your device only. Individual entries &mdash; what you took, how much, and at what
+                time &mdash; are <strong>never</strong> sent anywhere. Medication entries are held in a separately protected file,
+                excluded from backups, and erased when you sign out. Widgets read their data from shared storage on your device and
+                call no server.</li>
+            <li><strong>What can reach the AI coach:</strong> only a daily <em>total</em> for caffeine, alcohol and water, plus any
+                finished statistical result. <strong>Medication is not part of that daily summary</strong>, and individual entries
+                (substance, dose, time) never reach the coach. Only if you give separate consent for medication does the coach
+                receive the <em>drug class</em> you declared (for example beta blocker, SSRI/SNRI or thyroid hormone &mdash; never
+                the substance, brand, dose or time) and any finished aggregate finding about it. Withdrawing that consent also
+                deletes the stored coach results about medication from your cloud chat history.</li>
+            <li><strong>Unknown medication names (optional, anonymous):</strong> with the &ldquo;Send unknown medication names to
+                improve the catalog&rdquo; consent the app sends the name of a medication the catalog does not know, so that it can
+                be added. Only the normalised term and a counter are stored, with no user ID and no time.</li>
+            <li><strong>Apple Health:</strong> alcohol is read-only, and medication is never written back at all. Caffeine and
+                water are only synced if you switch that on.</li>
+            <li><strong>Descriptive only:</strong> Baseline reports whether two things <em>moved together</em>, always with the
+                number of days behind it. That is not proof that one caused the other, and Baseline says so. It gives no dosing,
+                treatment or consumption advice. Below 14 matching days &mdash; or 5 days per group &mdash; it reports no figure at
+                all.</li>
+            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR); medication under its own separate consent.</li>
             <li><strong>Retention:</strong> kept on your device until you delete it or uninstall the app.</li>
         </ul>
 
         <h2>4c. AI-Generated Training &amp; Meal Plans (Premium, optional)</h2>
         <p>
-            As a Premium feature, Pulse can create a training programme, a workout template or a meal
-            plan for you with the help of AI, based on the settings you choose.
+            As a Premium feature, Baseline can create a training programme, a workout template or a meal plan for you with the
+            help of AI, based on the settings you choose.
         </p>
         <ul>
-            <li><strong>Opt-in:</strong> a plan is only generated when you request one, and only while
-                AI Coaching is enabled &mdash; the same consent and the same on/off switch apply as for
-                the AI coach (Section 7).</li>
-            <li><strong>What is sent to the AI provider:</strong> the settings you choose &mdash; goal,
-                experience level, training days per week and duration, equipment, sport, body areas you
-                want to avoid loading (for example knees or lower back) and whether you are 18 or older
-                &mdash; and, if you entered them during onboarding, your illness notes and physical
-                limitations (free text, each up to 500 characters; they are passed on so that the
-                generator avoids movements that conflict with them) &mdash; plus the plan you are
-                currently revising, if any, and any short text you add
-                yourself (for meal plans: dietary preferences, calorie and protein targets, meals per
-                day). The AI provider does not receive your email address or raw Apple Health data.</li>
-            <li><strong>Where it is processed:</strong> in the same EU-internal pipeline as AI Coaching
-                (Section 7) &mdash; no third-country transfer.</li>
-            <li><strong>Storage:</strong> the plan that is created is saved on your device. Pulse's own
-                catalogue of ready-made plan templates is stored on Supabase (EU) and contains no
-                personal data.</li>
-            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR), because plan settings
-                such as body areas to avoid, and any illness notes or physical limitations you entered
-                during onboarding, can reveal health information.</li>
-            <li><strong>Not medical advice:</strong> plans are general suggestions; see Sections 7 and 8
-                of our <a href="terms.html">Terms of Service</a>.</li>
+            <li><strong>Opt-in:</strong> a plan is only generated when you request one, and only while AI Coaching is enabled
+                &mdash; the same consent and the same on/off switch apply as for the AI coach (Section 7).</li>
+            <li><strong>What is sent to the AI provider:</strong> the settings you choose &mdash; goal, experience level, training
+                days per week and duration, equipment, sport, body areas you want to avoid loading (for example knees or lower
+                back) and whether you are 18 or older &mdash; and, if you entered them during onboarding, your illness notes and
+                physical limitations (free text, each up to 500 characters; they are passed on so that the generator avoids
+                movements that conflict with them) &mdash; plus the plan you are currently revising, if any, and any short text
+                you add yourself (for meal plans: dietary preferences, calorie and protein targets, meals per day). The AI provider
+                does not receive your email address or raw Apple Health data.</li>
+            <li><strong>Where it is processed:</strong> in the same pipeline as AI Coaching (Section 7), on servers in the EU,
+                with no transfer to AI providers outside the EU.</li>
+            <li><strong>Storage:</strong> the plan that is created is saved on your device. Baseline&rsquo;s own catalogue of
+                ready-made plan templates is stored at Railway (EU, Amsterdam) and contains no personal data.</li>
+            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR), because plan settings such as body areas to
+                avoid, and any illness notes or physical limitations you entered during onboarding, can reveal health
+                information.</li>
+            <li><strong>Not medical advice:</strong> plans are general suggestions; see Sections 7 and 8 of our
+                <a href="terms.html">Terms of Service</a>.</li>
         </ul>
 
         <h2>4d. Body Weight (Strength, optional)</h2>
         <p>
-            If you use the Strength feature, Pulse lets you record your body weight over time and can remind
-            you to update it. Your weigh-ins are used to show your history and, once you have logged a weight,
-            two estimates on an exercise&rsquo;s records page: your strength relative to your body weight
-            (barbell lifts) and an estimated load for bodyweight exercises such as push-ups, dips and pull-ups.
-            Both are calculated on your device.
+            If you use the Strength feature, Baseline lets you record your body weight over time and can remind you to update it.
+            Your weigh-ins are used to show your history and, once you have logged a weight, two estimates on an exercise&rsquo;s
+            records page: your strength relative to your body weight (barbell lifts) and an estimated load for bodyweight
+            exercises such as push-ups, dips and pull-ups. Both are calculated on your device.
         </p>
         <ul>
-            <li><strong>Opt-in:</strong> nothing is recorded unless you enter it yourself (in the Strength
-                settings, or with the &ldquo;Log weight&rdquo; action of a reminder notification) or you turn on
-                the Apple Health sync described below.</li>
-            <li><strong>What is stored:</strong> the date, time and weight (kg) of each weigh-in, whether it
-                was entered in Pulse or came from Apple Health, and your reminder settings (on/off, how often,
-                time of day).</li>
-            <li><strong>Storage:</strong> on your device only. Weigh-ins are <strong>never</strong> sent to our
-                servers (Supabase) or to any other recipient, and they are <strong>not part of any request to the
-                AI coach</strong>. They are separate from the height and weight in your profile (Section 7). Like
-                other app data, they may be included in a backup of your iPhone that Apple makes (iCloud or
-                computer backup); we have no access to it.</li>
-            <li><strong>Reminder:</strong> a local notification scheduled by your iPhone &mdash; no server is
-                involved. Nothing is scheduled unless you turn the reminder on in the Strength settings. It uses
-                the app&rsquo;s notification permission (the same one as the rest-timer alert), which you can change
-                in the iOS Settings at any time. While the reminder is on, a weigh-in that is due is also shown as
-                a card inside the app.</li>
-            <li><strong>Apple Health (optional, off by default):</strong> if you turn on &ldquo;Sync with Apple
-                Health&rdquo; in the Strength settings, Pulse asks for your permission to read and to write your
-                body weight in Apple Health. While it is on, Pulse saves each weight you enter to Apple Health,
-                removes that entry from Apple Health again when you delete it in Pulse, and adds the body weights
-                that Apple Health already has (for example from a smart scale or another app) to your history in
-                Pulse. You can withdraw the permission at any time in the iOS Settings (Health &rarr; Data Access
-                &amp; Devices) or turn the sync off in Pulse.</li>
-            <li><strong>Not shared:</strong> your body weight is not sold, not used for advertising and not
-                shared with third parties.</li>
-            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR), which you can withdraw at any
-                time with effect for the future by turning off the reminder or the sync, deleting your weigh-ins
-                or uninstalling the app.</li>
-            <li><strong>Retention:</strong> on your device until you delete the weigh-in or uninstall the app.
-                Weigh-ins you entered yourself can be deleted in the Strength settings. A weight that was copied
-                from Apple Health is read-only in Pulse and cannot be deleted there individually; it is removed
-                when you uninstall the app and stays in Apple Health, where you manage it.</li>
+            <li><strong>Opt-in:</strong> nothing is recorded unless you enter it yourself (in the Strength settings, or with the
+                &ldquo;Log weight&rdquo; action of a reminder notification) or you turn on the Apple Health sync described
+                below.</li>
+            <li><strong>What is stored:</strong> the date, time and weight (kg) of each weigh-in, whether it was entered in
+                Baseline or came from Apple Health, and your reminder settings (on/off, how often, time of day).</li>
+            <li><strong>Storage:</strong> on your device only. Weigh-ins are <strong>never</strong> sent to our servers or to any
+                other recipient, and they are <strong>not part of any request to the AI coach</strong>. They are separate from the
+                height and weight in your profile (Section 7). Like other app data, they may be included in a backup of your
+                iPhone that Apple makes (iCloud or computer backup); we have no access to it.</li>
+            <li><strong>Reminder:</strong> a local notification scheduled by your iPhone &mdash; no server is involved. Nothing is
+                scheduled unless you turn the reminder on in the Strength settings. It uses the app&rsquo;s notification permission,
+                which you can change in the iOS Settings at any time.</li>
+            <li><strong>Apple Health (optional, off by default):</strong> if you turn on &ldquo;Sync with Apple Health&rdquo; in the
+                Strength settings, Baseline asks for your permission to read and to write your body weight in Apple Health. While
+                it is on, Baseline saves each weight you enter to Apple Health, removes that entry from Apple Health again when you
+                delete it in Baseline, and adds the body weights that Apple Health already has (for example from a smart scale or
+                another app) to your history in Baseline. You can withdraw the permission at any time in the iOS Settings
+                (Health &rarr; Data Access &amp; Devices) or turn the sync off in Baseline.</li>
+            <li><strong>Not shared:</strong> your body weight is not sold, not used for advertising and not shared with third
+                parties.</li>
+            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR), which you can withdraw at any time with effect
+                for the future by turning off the reminder or the sync, deleting your weigh-ins or uninstalling the app.</li>
+            <li><strong>Retention:</strong> on your device until you delete the weigh-in or uninstall the app. Weigh-ins you
+                entered yourself can be deleted in the Strength settings. A weight that was copied from Apple Health is read-only in
+                Baseline and cannot be deleted there individually; it is removed when you uninstall the app and stays in Apple
+                Health, where you manage it.</li>
         </ul>
 
-        <h2>5. Supabase Data Storage</h2>
+        <h2>4e. Cycle Data (optional)</h2>
         <p>
-            <strong>Stores:</strong> Your user profile and workout history. If you use
-            AI Coaching, Supabase also stores your <strong>chat messages, the health-analysis
-            summaries computed on your device, and the health context you enter during
-            onboarding (e.g. illness notes and physical limitations)</strong>. These are
-            special-category health data, processed on the basis of your explicit consent
-            (Art. 9(2)(a) GDPR). <strong>Nutrition logs are stored only on your device and are
-            not uploaded to Supabase.</strong>
+            If you consent, Baseline reads your menstrual flow entries from Apple Health so that, for example, shifts in heart rate
+            variability and temperature in the second half of the cycle are not reported as a decline in your recovery.
+        </p>
+        <ul>
+            <li><strong>Two separate consents, both off by default:</strong> &ldquo;Cycle tracking&rdquo; (reading and evaluating
+                on the device) and &ldquo;Cycle-aware coaching&rdquo; (only together with AI coaching and the first consent).</li>
+            <li><strong>What leaves the device:</strong> without the second consent, nothing. With it, only the <strong>cycle
+                phase</strong> and the <strong>cycle day</strong> (plus whether recovery was adjusted and whether the phase is an
+                estimate), and only when a question to the coach needs them. Individual period entries are never sent.</li>
+            <li><strong>Withdrawal:</strong> at any time under Privacy &amp; Consent. Withdrawing the second consent also
+                instructs our backend to delete the stored cycle-related results from your cloud chat history; withdrawing the first
+                also ends the second.</li>
+            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR).</li>
+        </ul>
+
+        <h2>4f. Runs and Rides (Endurance)</h2>
+        <p>
+            Routes, heart rate and history of your runs and rides are stored <strong>only on your device</strong>; there is no
+            table for them on our servers. Location is read only while a session is recorded or its ready screen is open, with the
+            iOS &ldquo;while using the app&rdquo; permission. They leave the device only (a) when saved to your own Apple Health
+            (Section 4), or (b) as summary numbers without route or coordinates when you ask the AI coach about your sessions; those
+            numbers are stored with your chat history like other tool results (Section 5). Voice prompts during a session come from
+            recordings in the app or from your device&rsquo;s system voice; nothing is sent for them.
+        </p>
+
+        <h2>4g. On Your Device Only</h2>
+        <ul>
+            <li><strong>Weekly report:</strong> created and stored on your device, not uploaded. Its numbers reach the AI coach
+                only if you ask about it.</li>
+            <li><strong>Unusual-readings notice</strong> (off by default): when switched on, your device compares resting heart
+                rate, heart rate variability, breathing rate and temperature deviation with your own normal values and shows a
+                local notification at most once a week. It names no cause and no condition and is not a diagnosis; nothing is
+                sent.</li>
+            <li><strong>Achievements and fold counters</strong> (the &ldquo;Folds&rdquo;, lighter and coin counters in the
+                Profile) are stored on the device only and are not uploaded.</li>
+            <li><strong>Voice dictation</strong> in the coach chat uses the on-device speech recogniser only; the app does not start
+                it when the language has no on-device model. The audio is not stored; the resulting text is used like typed
+                text.</li>
+            <li><strong>Widgets and Apple Watch:</strong> widgets read data from the app&rsquo;s shared storage on your devices and
+                call no server. The Watch app sends nothing off the device: heart rate and the workout travel to your paired iPhone
+                over Apple&rsquo;s WatchConnectivity.</li>
+            <li><strong>Notifications</strong> are scheduled by your device; Baseline uses no push notification service on
+                iPhone.</li>
+            <li><strong>Backups:</strong> like other app data, files on your device may be included in a backup of your iPhone that
+                Apple makes (iCloud or computer backup); we have no access to it. Sign-out and account deletion erase the files
+                from the device (Section 5).</li>
+        </ul>
+
+        <h2 id="garden">4h. The Garden (preview)</h2>
+        <p>
+            The garden is a small game in the Profile. In this version of the app it is a preview: it cannot be created from the
+            app yet (the screen says your garden is not switched on yet), it stores nothing about you on our servers and has no data
+            use of its own. The app only loads the garden&rsquo;s catalogue from our backend and asks the backend whether a garden
+            exists for your account (a request with your sign-in token). Before the garden can be switched on we will describe its
+            data here and ask for your consent.
+        </p>
+
+        <h2>5. Data Storage &amp; Backend (Railway)</h2>
+        <p>
+            <strong>Provider:</strong> Railway Corporation (a company based in the USA). It hosts our database, the API gateway that
+            relays AI requests (Section 7), the billing service (Section 5b) and the web service for doctor shares
+            (Section 5c).
         </p>
         <p>
-            <strong>Location:</strong> 🇪🇺 European Union (EU servers, Frankfurt, Germany)
+            <strong>Stores, linked to your account (while the cloud consent is given, which the app needs for its account
+            features):</strong>
+        </p>
+        <ul>
+            <li>your profile and onboarding answers (preferred name, goal, experience, coaching style, the illness notes and
+                limitations you typed, consent records, the derived &ldquo;at least 16&rdquo; flag, product-tour state) and your
+                Premium status;</li>
+            <li>your strength sessions, your own workout templates and custom exercises and one summary per finished session;</li>
+            <li>if you use AI Coaching: your <strong>chat messages</strong>, the results of the tools the coach used for an answer
+                (summaries computed on your device), ratings of coach answers (thumbs up or down, optionally one of five fixed
+                reasons, no free text) and the health analysis summaries computed on your device;</li>
+            <li>a copy of your cookbook recipes.</li>
+        </ul>
+        <p>
+            Some of this is special-category health data, processed on the basis of your explicit consent to cloud storage
+            (Art. 9(2)(a) GDPR). <strong>Nutrition logs, runs and rides, body weigh-ins, cycle and medication entries, clinical
+            records and your date of birth are not stored on our servers; your height, weight and sex stay on the device and
+            leave it only with an AI request (Section 7).</strong> Reference data that is the same
+            for everyone (the exercise and medication catalogues, plan templates, the recipe library) is read from the same backend
+            without your account.
         </p>
         <p>
-            <strong>Protection:</strong> Your data is fully protected by GDPR. 
-            Supabase servers are hosted in the EU, so there are no data transfer concerns.
+            <strong>Location:</strong> 🇪🇺 European Union (Railway region &ldquo;EU West&rdquo;, Amsterdam, Netherlands).
         </p>
         <p>
-            <strong>Data Processing Agreement:</strong> Yes, Supabase is DPA-compliant
+            <strong>International transfer:</strong> The database and the backend services run on servers in the EU. Railway is,
+            however, a US company, so access to the data from the USA (for example by Railway for operations and support) cannot be
+            ruled out. The EU Standard Contractual Clauses (SCCs) in Railway&rsquo;s standard data processing agreement are
+            intended as the safeguard.
         </p>
         <p>
-            <strong>Retention:</strong> Your data is stored on Supabase until you delete your account. 
-            When you delete your account, all data linked to your account is permanently deleted,
-            including your AI usage log and AI error log (Section 5a). Anonymous entries that are not
-            linked to any account (the anonymous question sample and the anonymous plan statistics,
-            Section 5a) cannot be assigned to you and therefore remain. Data already passed to the AI
-            providers follows their retention terms (Section 7).
+            <strong>Data Processing Agreement:</strong> the data processing agreement (Art. 28 GDPR) with Railway has not been
+            concluded yet; we are completing it (see Section 9).
+        </p>
+        <p>
+            <strong>Server logs:</strong> our gateway logs only the method, route and status of failed requests, and the coach
+            logs counts and shapes, never message text, health values or photos. Railway keeps technical service logs for a limited
+            time (7 to 90 days, depending on its plan) and does not delete them on request. For abuse protection the gateway uses
+            the IP address to limit request rates; this is held in memory only.
+        </p>
+        <p id="account-deletion">
+            <strong>Retention and deletion:</strong> Your data is stored at Railway until you delete it or your account. You can
+            delete your account in the app under Profile &rarr; your name at the top (Account) &rarr; Delete account. The app then
+            (1) asks our billing service to delete its records of you (it cannot end an App Store subscription, see
+            Section 5b), (2) deletes all data linked to your account at Railway &mdash; profile, onboarding answers, workout data,
+            chats and tool results, ratings, cookbook copies, doctor shares, import samples, Premium access and redemption records,
+            AI usage and error logs and, once it has been created, garden data &mdash; (3) deletes your sign-in account at Clerk
+            (Section 6) and (4) erases the app&rsquo;s data from your device and signs you out. If a step fails, the app stops and
+            tells you. Signing out alone erases this account&rsquo;s data from the device but leaves the server data. &ldquo;Delete
+            coaching data&rdquo; (offered when you switch AI Coaching off under Profile &rarr; Data and privacy &rarr; Privacy &amp;
+            Consent) deletes your chats, tool results and ratings of answers at Railway without deleting the account. Anonymous entries that are not linked to any account (Section 5a) cannot be
+            assigned to you and remain until their own deletion period. Data already passed to the AI providers follows their
+            retention terms (Section 7). Data stored before the move to Railway on October 16, 2026, and data written by app
+            versions that still use the former backend, remains at the former host Supabase (Section 9) until that project is
+            deleted; write to us (Section 12) if you want it deleted sooner.
         </p>
 
         <h2>5a. Operational Logs &amp; Anonymous Statistics</h2>
         <p>
-            To keep the AI features reliable, within budget and protected from abuse, the backend
-            records limited technical information. The AI usage log and the AI error log contain no
-            message text, health values or plan contents. The anonymous question sample (below) is the
-            only exception: it stores the text of coaching questions, without any link to your account.
+            To keep the AI features reliable, within budget and protected from abuse, the backend records limited technical
+            information. The AI usage log and the AI error log contain no message text, health values or plan contents.
         </p>
         <ul>
-            <li><strong>AI usage log (linked to your account):</strong> time, feature, AI model used,
-                whether reasoning mode was used, and token counts. Legal basis: Art. 6(1)(b) and (f)
-                GDPR (providing the service, cost control, abuse prevention). Deleted with your
-                account.</li>
-            <li><strong>AI error log (linked to your account):</strong> time, feature, model, app
-                version, error type, HTTP status, a truncated technical error message and duration for
-                failed AI requests &mdash; never anything you typed. Legal basis: Art. 6(1)(b) and (f)
-                GDPR (keeping the service working). Deleted with your account.</li>
-            <li><strong>Anonymous question sample (not linked to you):</strong> to understand what
-                people ask the coach and to improve it, the text of coaching questions is stored with
-                the date, language and the tools the coach used &mdash; but without any user ID, session
-                ID or time of day. Before storing, email addresses, links, dates, phone numbers and long
-                ID numbers are replaced automatically with placeholders. This cannot catch everything:
-                names, health details or other personal information you type into a question can end up
-                in the sample, so please do not enter anything you do not want stored. Memory snippets
-                and profile data are not part of it, and it cannot be read from the app. Because these
-                entries are not linked to any account, we usually cannot assign them to you and
-                therefore cannot delete them on request.</li>
-            <li><strong>Anonymous plan statistics:</strong> daily counters of plan events (for example
-                how often the coach offered a plan, how often creating a plan failed, or how often a
-                plan was not offered because it requires Premium) without any reference to a person.</li>
+            <li><strong>AI usage log (linked to your account):</strong> time, feature, AI model used, whether reasoning mode was
+                used, token counts and technical details of the call (outcome, duration, app version). Legal basis: Art. 6(1)(b)
+                and (f) GDPR (providing the service, cost control, abuse prevention). Deleted with your account and otherwise
+                automatically after 90 days.</li>
+            <li><strong>AI error log (linked to your account):</strong> time, feature, model, app version, error type, HTTP status,
+                a truncated technical error message and duration for failed AI requests &mdash; never anything you typed. Legal
+                basis: Art. 6(1)(b) and (f) GDPR (keeping the service working). Deleted with your account and otherwise
+                automatically after 90 days.</li>
+            <li><strong>Anonymous plan statistics:</strong> daily counters of events (for example how often the coach offered a
+                plan, how often creating a plan failed, or how often a plan was not offered because it requires Premium) without
+                any reference to a person.</li>
+            <li><strong>Anonymous question sample (not linked to you, only while we have switched it on):</strong> the backend can
+                store the text of coaching questions with the date, language and the tools the coach used &mdash; but without any
+                user ID, session ID or time of day, and with email addresses, links, dates, phone numbers and long ID numbers
+                replaced by placeholders first. This cannot catch everything: names or health details you type into a question can
+                end up in a sample, so please do not enter anything you do not want stored. Because these entries are not linked to
+                any account we usually cannot assign them to you and therefore cannot delete them on request; they are deleted
+                automatically after 90 days.</li>
+            <li><strong>Ratings of coach answers (linked to your account):</strong> thumbs up or down, optionally one of five fixed
+                reasons, the time, and the identifiers of the answer and the chat; no free text. Uploaded only with the cloud
+                consent; kept until you delete the chat, your coaching data or your account. Legal basis: your consent to cloud
+                storage (Art. 6(1)(a), Art. 9(2)(a) GDPR).</li>
+            <li><strong>Diagnostic reports (not linked to your account):</strong> when you tap &ldquo;Send report&rdquo; (after a
+                crash or under Profile &rarr; About &rarr; Help and support &rarr; Diagnostics &amp; logs), or switch on
+                &ldquo;Send technical reports automatically&rdquo; there (off by default), technical information goes to our
+                backend at Railway: log lines without health, coaching or nutrition content, the system&rsquo;s crash and hang
+                data (including Apple&rsquo;s MetricKit reports), app version, device type, system version and language. Reports
+                carry no account ID, only a session identifier drawn anew at every app launch. A report that could not be sent is
+                kept on your device for at most 14 days. On our side reports are deleted after 60 days (and only the newest 500
+                are kept). Legal basis: Art. 6(1)(f) GDPR (fixing errors) and, for automatic sending, your choice to switch it
+                on.</li>
+        </ul>
+
+        <h2 id="premium">5b. Premium Subscription and App Store Purchases</h2>
+        <p>
+            You buy Premium in the iOS app through <strong>Apple&rsquo;s In-App Purchase</strong> (an auto-renewing subscription,
+            monthly or yearly). <strong>Apple</strong> handles the payment as an independent controller. We receive <strong>no</strong>
+            payment-method, billing or address data and no name from Apple; Apple&rsquo;s privacy policy applies to the purchase,
+            payment, refunds and managing the subscription.
+        </p>
+        <ul>
+            <li><strong>Linking to your account:</strong> for each account our billing service creates a random identifier that is
+                not derived from your account ID. The app passes it to Apple with the purchase; this lets us match Apple&rsquo;s
+                messages to your account without telling Apple your account ID. A purchase redeemed with an Apple offer code does
+                not carry this identifier; the app assigns it to the signed-in account.</li>
+            <li><strong>What we process:</strong> your account ID (from Clerk), the identifier above and the App Store country
+                (storefront) of your Apple Account; for each subscription Apple&rsquo;s transaction number, the product (monthly or
+                yearly), the environment (production or test), the purchase time, the end of the paid period, any grace period during
+                payment problems, whether the subscription renews, whether Apple is retrying a payment, a refund or revocation by
+                Apple, and the time of the latest message; derived from these, your Premium status (start, end).</li>
+            <li><strong>Where the data comes from:</strong> from the app (the signed transaction) after a purchase, restore or
+                renewal, and directly from Apple (App Store Server Notifications). Our billing service verifies the signature of
+                every message with Apple&rsquo;s own library before using it.</li>
+            <li><strong>Where:</strong> billing service and database at Railway (🇪🇺 EU, Amsterdam; for Railway see Section 5).</li>
+            <li><strong>Purpose and legal basis:</strong> unlocking and managing your Premium access, performance of the contract
+                (Art. 6(1)(b) GDPR).</li>
+            <li><strong>Retention and your subscription:</strong> until you delete your account. Account deletion removes the
+                billing service&rsquo;s data and your Premium status. <strong>It does not cancel an App Store subscription</strong>
+                &mdash; we cannot do that, Apple keeps billing it. Cancel it first in the iPhone Settings under your name, then
+                &ldquo;Subscriptions&rdquo;; the app reminds you before it deletes the account and offers a button to Apple&rsquo;s
+                screen. What Apple stores about your purchase is governed by Apple&rsquo;s rules.</li>
+            <li><strong>Discount codes:</strong> Premium access can also be granted with a discount code instead of a store
+                purchase (we issue such codes to individual people; they cannot be bought). If you redeem one, we store with your
+                account which code was redeemed when, the resulting access period and a count of failed attempts (five wrong codes
+                per hour are allowed); the codes themselves are kept on our servers only as SHA-256 hash values. Premium Codes
+                redeemed earlier remain valid.</li>
+            <li><strong>Other payment routes:</strong> iOS sells Premium only through the App Store. No other payment provider is
+                connected or active.</li>
+        </ul>
+
+        <h2 id="doctor-sharing">5c. Sharing Values with a Doctor (optional)</h2>
+        <p>
+            You can share selected values from your Apple Health clinical records (for example lab results, vital signs) with a
+            doctor through a link. This needs a consent of its own (&ldquo;Sharing results with a doctor&rdquo;), which also
+            requires the cloud consent.
+        </p>
+        <ul>
+            <li><strong>What is stored:</strong> a copy of only the values you select (name, result, unit, reference range, date
+                without time, category, code) &mdash; without your name, without your account ID and without the institution the
+                records came from; plus the validity, the number of views and the time of the last view.</li>
+            <li><strong>Who can see it:</strong> anyone who has the link, without signing in, until it expires (1, 7 or 30 days) or
+                you stop it. Give the link only to the person it is meant for. We store only a check value (hash) of the link, not
+                the link itself.</li>
+            <li><strong>The web page:</strong> the link opens a page of our web service at Railway (🇪🇺 EU, Amsterdam). It sets no
+                cookies, uses no analytics or sign-in services, is not cached, not indexed by search engines and sends no referrer.
+                When the page is opened, the web service and its hosting provider necessarily process the visitor&rsquo;s IP address
+                and the requested address. Our code logs neither the link nor its hash.</li>
+            <li><strong>Deletion:</strong> stopping a share empties the stored copy immediately. Copies are deleted when you
+                withdraw the consent or delete your account; expired copies are removed by clean-up routines that run when shares are
+                created or opened, one to seven days after expiry.</li>
+            <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR), withdrawable at any time.</li>
         </ul>
 
         <h2>6. Clerk Authentication</h2>
         <p>
-            <strong>Provider:</strong> Clerk, Inc.
+            <strong>Provider:</strong> Clerk, Inc. (🇺🇸 United States)
         </p>
         <p>
-            <strong>Stores:</strong> Your email address and authentication/session data used to create your
-            account, sign in, and keep you logged in
+            <strong>Stores:</strong> your email address(es), your name (if you give it, or if Apple, Google or Facebook passes it
+            on), a password if you set one (which Clerk stores, not we), the identifiers of the sign-in provider you use (Apple,
+            Google or Facebook), your user ID, and session information (device name, approximate place and time of last activity,
+            shown in the app under Account) used to create your account, sign you in and keep you signed in. Clerk&rsquo;s software
+            component in the app may also send technical telemetry (such as event names and software version) to Clerk while our
+            Clerk instance is a development instance.
         </p>
         <p>
-            <strong>Location:</strong> 🇺🇸 United States
+            <strong>Purpose &amp; Legal Basis:</strong> account creation, sign-in and session management (Art. 6(1)(b) GDPR &mdash;
+            performance of the contract to provide the app).
         </p>
         <p>
-            <strong>Purpose &amp; Legal Basis:</strong> Account creation, login, and session management
-            (Art. 6(1)(b) GDPR — performance of the contract to provide the app).
+            <strong>International Transfer:</strong> Because Clerk processes data in the United States, your account data is
+            transferred to a third country. The EU Standard Contractual Clauses (SCCs) in Clerk&rsquo;s standard data processing
+            addendum are intended as the safeguard.
         </p>
         <p>
-            <strong>International Transfer:</strong> Because Clerk processes data in the United States, your
-            account data is transferred to a third country. This transfer is safeguarded by the EU Standard
-            Contractual Clauses (SCCs) agreed under our Data Processing Agreement with Clerk.
-        </p>
-        <p>
-            <strong>Data Processing Agreement:</strong> Yes, in place with Standard Contractual Clauses.
+            <strong>Data Processing Agreement:</strong> the signed data processing agreement with Clerk is still outstanding (see
+            Section 9). Deleting your account in the app also deletes your Clerk account.
         </p>
 
-        <h2>7. AI Coaching &amp; AI Features (EU-hosted models, EU-internal)</h2>
+        <h2>7. AI Coaching &amp; AI Features (EU-hosted models)</h2>
         <p>
-            <strong>Processing pipeline:</strong> AI requests (coaching and plan generation) pass
-            from a Supabase Edge Function in the EU to <strong>Eden AI</strong> (Eden AI SAS, France,
-            EU), an AI-API aggregator, via its EU endpoint. Eden AI forwards them to EU-hosted
-            language models: currently models of <strong>Mistral AI</strong> (Mistral AI SAS, France,
-            EU). Only models on our list of EU-hosted models are used for these features. We may change
-            the models or providers, and may connect to a provider's EU interface directly instead of
-            going through Eden AI; in every case the processing for these features takes place on
-            servers in the EU, and this page is updated accordingly. The entire pipeline runs inside
-            the EU, so <strong>there is no third-country transfer for coaching or plan
-            generation</strong>. OpenAI is no longer used.
+            <strong>Processing pipeline:</strong> AI requests (coaching, plan generation, food estimates, recipe import and the
+            helpers behind them) pass from our backend at Railway in the EU (Amsterdam) to <strong>Eden AI</strong> (Eden AI SAS,
+            France, EU), an AI-API aggregator, via its EU endpoint. Eden AI forwards them to EU-hosted language models: currently
+            models of <strong>Mistral AI</strong> (Mistral AI SAS, France, EU). Only models on our list of EU-hosted models are used.
+            We may change the models or providers, and may connect to a provider&rsquo;s EU interface directly instead of going
+            through Eden AI; in every case the processing for these features takes place on servers in the EU, and this page is
+            updated accordingly. Our backend provider Railway is a US company (Section 5); the AI providers are based in the EU and
+            <strong>no data is sent to AI providers outside the EU</strong>. OpenAI is no longer used.
         </p>
         <p>
-            <strong>Legal basis:</strong> Before AI Coaching is activated, you give explicit consent
-            during onboarding to the processing of your health data for AI coaching purposes,
-            including AI-generated training and meal plans (Section 4c) (Art. 9(2)(a) GDPR).
-            Because the pipeline is EU-internal, no separate consent to a
-            third-country transfer is required. AI Coaching is not available unless this consent is
-            given. You may withdraw it at any time by disabling AI Coaching in app settings; this
-            does not affect the lawfulness of processing carried out before withdrawal.
+            <strong>Legal basis:</strong> AI coaching is optional and off until you give explicit consent (in onboarding or under
+            Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent) to the processing of your health data for AI purposes,
+            including AI-generated plans (Section 4c) and photo and file features (Section 7a) (Art. 9(2)(a) GDPR). The AI
+            features do not work without this consent. You may withdraw it at any time by switching AI Coaching off; this does not
+            affect the lawfulness of processing carried out before withdrawal.
         </p>
         <p>
             <strong>Data sent to the AI provider per coaching request:</strong>
         </p>
         <ul>
-            <li>Your <strong>name (pseudonymized)</strong> — Your preferred name is not sent in plain text.
-                Instead, Pulse uses a placeholder (<code>%name%</code>) that the AI model includes in its responses.
-                The placeholder is replaced with your real name only on your device before the response is
-                displayed to you. <strong>The AI provider never learns your actual name.</strong></li>
-            <li>Your <strong>age range</strong> (e.g. 20&ndash;29) &mdash; never your exact age or date of birth</li>
-            <li>Your <strong>biological sex</strong> (from Apple Health or manual entry)</li>
-            <li>Your <strong>height and weight</strong> (from Apple Health or manual entry)</li>
-            <li>Your <strong>coaching question</strong> (the message you typed)</li>
-            <li><strong>Relevant memory snippets</strong> — up to 5,000 characters of saved
-                coaching context and notes stored in the app (also using the pseudonymized name placeholder)</li>
-            <li><strong>Health analysis summaries</strong> — computed scores and trend analyses
-                produced on your device (not raw sensor readings such as individual HRV samples)</li>
-            <li>Your <strong>coaching profile from onboarding</strong> — main goal, experience level,
-                preferred coaching style, the optimization goal you typed and, if you entered them,
-                <strong>illness notes and physical limitations</strong> (free text; each of these three
-                free-text fields is limited to 500 characters)</li>
-            <li>If you gave the separate medication consent: the <strong>drug classes</strong> you
-                declared (for example beta blocker or SSRI/SNRI) &mdash; never medication names, brands,
-                doses or times</li>
+            <li>Your <strong>name (pseudonymized)</strong> &mdash; your preferred name is not sent in plain text. Instead, Baseline
+                uses a placeholder (<code>%name%</code>) that the AI model includes in its responses. The placeholder is replaced
+                with your real name only on your device before the response is displayed to you.</li>
+            <li>Your <strong>age range</strong> (e.g. 20&ndash;29) and whether you are 18 or older (under 18, adult or unknown)
+                &mdash; never your exact age or date of birth</li>
+            <li>Your <strong>biological sex</strong> and your <strong>height and weight</strong> (from Apple Health or manual
+                entry)</li>
+            <li>Technical context: local date and time with time zone, the device&rsquo;s region setting, units, and the app
+                language</li>
+            <li>Your <strong>coaching question</strong> (the message you typed or dictated)</li>
+            <li><strong>Relevant memory snippets</strong> &mdash; up to 5,000 characters of saved coaching context and notes
+                stored in the app (also using the pseudonymized name placeholder)</li>
+            <li><strong>Health analysis summaries</strong> &mdash; computed scores and trend analyses produced on your device (not
+                raw sensor readings such as individual HRV samples), by data category: sleep, training, nutrition and vitals,
+                which you can switch off under Profile &rarr; Health data</li>
+            <li>Your <strong>coaching profile from onboarding</strong> &mdash; main goal, experience level, preferred coaching
+                style, the optimization goal you typed and, if you entered them, <strong>illness notes and physical
+                limitations</strong> (free text; each of these three fields is limited to 500 characters)</li>
+            <li>If you gave the separate consents: the <strong>drug classes</strong> you declared (never names, brands, doses or
+                times, Section 4b) and the <strong>cycle phase and cycle day</strong> (Section 4e)</li>
+            <li>When the question needs them: <strong>results of tools</strong> the coach has your device run (for example
+                summaries of training, sleep, nutrition or runs without route), and photos and files you attach (Section 7a)</li>
         </ul>
+        <p>
+            <strong>Other AI features</strong> send less: food estimates send your typed description or a photo (Section 7a);
+            looking up food terms in other languages and matching recipe ingredients send only the food or ingredient names; recipe
+            import sends the text, pictures or file you chose (Section 7a). All of them work only with the AI consent, and sending a
+            photo for a food estimate is a Premium feature.
+        </p>
+        <p>
+            <strong>Optional morning coach</strong> (off by default): if you switch it on, your phone runs the coach in the
+            background at about 05:00 (or the time you chose), with read-only access to your data on the device, so that the
+            answer is waiting in the morning. It sends the same kinds of data as a question you ask yourself, and only with the AI
+            consent.
+        </p>
         <p>
             <strong>Safeguards:</strong>
         </p>
         <ul>
-            <li><strong>Name pseudonymization:</strong> Your name is not included in data sent to the
-                AI provider, which significantly reduces the risk of identification &mdash; though other
-                data (biological sex, height, weight, and your coaching question) is still sent.</li>
-            <li><strong>Data minimization:</strong> We do not send raw HealthKit sensor readings
-                (e.g. individual heart-rate measurements) or your complete chat history.</li>
-            <li><strong>Encryption in transit:</strong> All data is encrypted via TLS 1.3 during transmission.</li>
-            <li><strong>EU relay:</strong> Requests pass through a Supabase Edge Function in the EU,
-                serving as an intermediary layer before reaching Eden AI (France) and the EU-hosted
-                models (Mistral AI, France).</li>
+            <li><strong>Name pseudonymization:</strong> your name is not included in data sent to the AI provider, which reduces
+                the risk of identification &mdash; though other data (biological sex, height, weight and your coaching question)
+                is still sent.</li>
+            <li><strong>Data minimization:</strong> we do not send raw HealthKit sensor readings (e.g. individual heart-rate
+                measurements) or your complete chat history.</li>
+            <li><strong>Encryption in transit:</strong> all data is encrypted via TLS during transmission.</li>
+            <li><strong>EU relay:</strong> requests pass through our backend at Railway in the EU (Amsterdam), serving as an
+                intermediary layer before reaching Eden AI (France) and the EU-hosted models (Mistral AI, France). For
+                Railway&rsquo;s seat in the USA, see Section 5.</li>
+            <li><strong>Labelled as AI:</strong> answers are labelled as AI-generated; they can contain mistakes and are not
+                medical advice.</li>
         </ul>
         <p>
-            <strong>What is NOT sent to the AI provider:</strong> Your email address, authentication
-            credentials, raw HealthKit sensor readings (e.g. individual heart-rate measurements), or your
-            complete chat history (the AI provider receives only a summary of your coaching history).
+            <strong>What is NOT sent to the AI provider:</strong> your email address, authentication credentials, raw HealthKit
+            sensor readings (e.g. individual heart-rate measurements), your date of birth, clinical records, individual substance
+            or medication entries, cycle entries, routes, or your complete chat history (the AI provider receives only a summary of
+            your coaching history).
         </p>
         <p>
-            <strong>Location:</strong> 🇪🇺 European Union (Eden AI and Mistral AI in France)
+            <strong>Location:</strong> 🇪🇺 European Union (Eden AI and Mistral AI in France; backend service at Railway in
+            Amsterdam, Netherlands)
         </p>
         <p>
-            <strong>Retention:</strong> Retention of AI request data (coaching and plan generation) is
-            governed by the Eden AI and Mistral AI data-processing terms. We are finalizing the
-            applicable data-processing agreements and will update this page once the retention
-            periods are confirmed.
+            <strong>Retention:</strong> retention of AI request data at the AI providers is governed by the Eden AI and Mistral AI
+            data-processing terms. We are finalizing the applicable data-processing agreements and will update this page once the
+            retention periods are confirmed.
         </p>
         <p>
-            <strong>Protection &amp; Transfer Mechanism:</strong> Because the AI pipeline is
-            EU-internal (Eden AI in France forwarding to EU-hosted models of Mistral AI in France),
-            no third-country transfer arises for coaching or plan generation. An Eden AI
-            data-processing agreement (Art. 28 GDPR) and a due-diligence review of Mistral AI are
-            being finalized before broad rollout
-            (<strong>Eden AI DPA + Mistral AI due-diligence pending</strong>).
+            <strong>Protection &amp; Transfer Mechanism:</strong> the AI pipeline is EU-internal (Eden AI in France forwarding to
+            EU-hosted models of Mistral AI in France), so no transfer to AI providers outside the EU arises. The backend service in
+            front of it runs at Railway on servers in the EU; because Railway is a US company, access from the USA cannot be ruled
+            out (Section 5). A data-processing agreement (Art. 28 GDPR) with Eden AI and a due-diligence review of Mistral AI are
+            being finalized (<strong>Eden AI DPA + Mistral AI due-diligence pending</strong>, see Section 9).
         </p>
         <p>
-            <strong>Opt-out:</strong> You can disable AI Coaching in the app settings at any time.
-            Tracking of fitness, nutrition and sleep keeps working without AI Coaching; the coaching
-            chat and AI-generated plans are then unavailable.
+            <strong>Opt-out:</strong> you can disable AI Coaching under Profile &rarr; Data and privacy &rarr; Privacy &amp;
+            Consent at any time. Tracking of fitness, nutrition and sleep keeps working without AI Coaching; the coaching chat, AI
+            plans, AI food estimates and the AI recipe import are then unavailable. When you switch it off the app asks whether to
+            delete your stored coaching data too.
         </p>
 
-        <h2>8. Food Database Lookups (Nutrition Feature)</h2>
+        <h2 id="photos">7a. Photos and Files: Coach Attachments, Food Photos, Recipe Import</h2>
         <p>
-            When you search for foods or scan a barcode in the nutrition feature, Pulse sends the
-            search term or barcode number to one or both of the following public food databases to
-            retrieve nutritional information. <strong>No health data, account data, or personal
-            identifiers are included in these requests</strong> — only the food name or barcode
-            number and your device's IP address (inherent to any internet request).
+            With AI coaching switched on you can attach photos, PDF files, text and workout files (GPX/TCX) for the coach, have
+            nutrition estimated from a food photo or a description, or import recipes into the cookbook from photos, screenshots,
+            PDFs, text or links.
+        </p>
+        <ul>
+            <li><strong>Read on the device first:</strong> nothing is uploaded when you pick a file; it is sent only when you send
+                the message or start the estimate. Text is read from the file on the device; workout files become a summary without
+                coordinates. Your name in text is replaced by a placeholder as in coaching. Recipe links are loaded by your device
+                itself (without cookies); only the text reaches us.</li>
+            <li><strong>What is sent:</strong> the photos (resized, JPEG; for food photos at most 1,024 pixels on the longer side)
+                or the text read from the file, a short note you typed (food photos: up to 500 characters) and the app language.
+                The photo is re-encoded on your device, which drops its location and other capture data (EXIF), and our backend
+                removes any remaining metadata before it passes the photo to a vision-capable Mistral AI model through Eden
+                AI&rsquo;s EU endpoint (Section 7). The model is instructed to look only at the food or the document, but
+                everything visible in a photo goes along &mdash; ideally photograph only what the coach should see. Food photo
+                estimates require Premium.</li>
+            <li><strong>What is not sent:</strong> your name, email, account or user ID, Apple Health values, your profile data
+                (age range, sex, height, weight), memory snippets or chat history with a food photo estimate. Because you are
+                signed in, our backend knows which account a request comes from (for the Premium check, usage limits and the AI
+                usage log); it does not pass this on to the AI provider.</li>
+            <li><strong>What is stored:</strong> our backend stores <strong>neither photos nor files</strong> (not in logs either;
+                a failed request logs only size and type). The short description the model returns for an attachment (at most
+                1,400 characters) stays on your device and can be stored as part of your chat history (Section 5), as can a list
+                of recognised foods. Thumbnails and names of attachments stay on the device and are removed on sign-out, account
+                deletion, deleting coaching data and withdrawing the AI consent. Photos taken in Baseline are not saved to your
+                photo library. An imported recipe is stored like your other recipes (Section 5); the original image is not.</li>
+            <li><strong>Optional recipe import samples</strong> (own consent, off by default): if you switch on &ldquo;Keep recipe
+                imports to fix errors&rdquo;, we keep for each AI recipe import the pictures or text you imported, what the AI
+                read, and technical context (app version, system version, device model, language, steps taken), linked to your
+                account at Railway, for at most 30 days and the newest 20 imports, only to find out why an import failed or read
+                oddly. Switching the consent off deletes the stored samples; so does deleting your account.</li>
+            <li><strong>Switch for photo recognition by Google</strong> (off by default): the app shows a switch &ldquo;More
+                accurate photo recognition (Google)&rdquo; under Privacy &amp; Consent. It currently has no effect, because the
+                route is not activated in our backend: even if you switch it on, your photos go to Mistral AI and nothing is sent to
+                Google. We will update this policy before it is used.</li>
+            <li><strong>Legal basis:</strong> your AI coaching consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR), because a photo or
+                your description can reveal something about your health; import samples: your separate consent. You can withdraw
+                them at any time.</li>
+            <li><strong>Opt-out:</strong> if you do not want to send photos, do not use these features &mdash; barcode scanning,
+                food search and manual entry work without them.</li>
+        </ul>
+
+        <h2>8. Food Database Lookups &amp; Other Requests Made by Your Device</h2>
+        <p>
+            When you search for foods or scan a barcode in the nutrition feature, Baseline sends the search term or barcode number
+            directly from your device to one or both of the following public food databases to retrieve nutritional information.
+            <strong>No health data, account data, or personal identifiers are included in these requests</strong> &mdash; only the
+            food name or barcode number and your device&rsquo;s IP address (inherent to any internet request).
         </p>
         <table>
             <tr>
@@ -500,27 +772,36 @@
                 <td>U.S. Department of Agriculture</td>
                 <td>🇺🇸 United States</td>
                 <td>Food search term or barcode number; device IP address</td>
-                <td>Performance of contract (Art. 6(1)(b) GDPR): the nutrition feature of the app
-                    requires food database lookups. Transfer to USA safeguarded by contract necessity
-                    under Art. 49(1)(b) GDPR. Data minimization: only search terms/barcodes sent (no
-                    health data, no personal identifiers); TLS 1.3 encryption in transit.</td>
+                <td>Performance of contract (Art. 6(1)(b) GDPR): the nutrition feature of the app requires food database lookups.
+                    Transfer to the USA based on contract necessity under Art. 49(1)(b) GDPR. Data minimization: only search
+                    terms/barcodes sent (no health data, no personal identifiers); TLS encryption in transit.</td>
             </tr>
             <tr>
-                <td><strong>OpenFoodFacts</strong></td>
+                <td><strong>Open Food Facts</strong></td>
                 <td>Open Food Facts (French non-profit)</td>
                 <td>🇪🇺 European Union</td>
                 <td>Food search term or barcode number; device IP address</td>
-                <td>Performance of contract / Legitimate interest (Art. 6(1)(b)/(f) GDPR).
-                    No third-country transfer.</td>
+                <td>Performance of contract / Legitimate interest (Art. 6(1)(b)/(f) GDPR). No third-country transfer.</td>
             </tr>
         </table>
         <p>
-            Results are cached locally on your device; search terms are never stored on Pulse's
-            servers. Photos taken during barcode scanning are processed entirely on-device and
-            are never transmitted anywhere.
+            Results are cached locally on your device; the search terms you type are not saved in our database. Photos taken
+            during barcode scanning are processed entirely on the device and are never transmitted. For terms the app cannot
+            match itself, it may ask the AI to translate a food name into an English search term (Section 7); only the term is
+            sent, and the answer may be kept in the backend&rsquo;s working memory, not linked to you, for up to 30 days.
+        </p>
+        <p>
+            <strong>Other requests made directly by your device:</strong> recipe-library photos are loaded from the Wikimedia
+            Foundation&rsquo;s servers (<code>upload.wikimedia.org</code>, <code>thumb.wikimedia.org</code>, USA), exercise images
+            and animations from GitHub (<code>raw.githubusercontent.com</code>, GitHub, Inc., USA), and a recipe link you enter from
+            that website. These providers technically receive your device&rsquo;s IP address and the requested file; no health or
+            account data is sent, and the app sends no cookies. Legal basis: Art. 6(1)(b) and (f) GDPR (showing the content you
+            open). The recipe library itself (search words and filters) and the other reference catalogues are requested from our
+            backend at Railway, which sees your IP address and what you ask for. Recipe-library texts come from Wikibooks (licence
+            CC BY-SA); the app names the source with every recipe.
         </p>
 
-        <h2>9. Sub-Processors & Recipients</h2>
+        <h2>9. Sub-Processors &amp; Recipients</h2>
 
         <p>Your data may be shared with the following processors and recipients:</p>
 
@@ -534,88 +815,112 @@
                 <th>Transfer Safeguard</th>
             </tr>
             <tr>
-                <td><strong>Supabase</strong></td>
+                <td><strong>Railway</strong> (Railway Corporation)</td>
                 <td>Data Processor (Art. 28)</td>
-                <td>🇪🇺 EU (Frankfurt, Germany)</td>
-                <td>Store user profile, workouts, coaching metadata (nutrition logs stay on-device)</td>
-                <td>✅ DPA signed</td>
-                <td>N/A (EU)</td>
-            </tr>
-            <tr>
-                <td><strong>Clerk</strong></td>
-                <td>Data Processor (Auth)</td>
-                <td>🇺🇸 USA</td>
-                <td>Authentication, email, session tokens</td>
-                <td>✅ DPA signed</td>
-                <td>SCC</td>
-            </tr>
-            <tr>
-                <td><strong>Rollbar</strong></td>
-                <td>Data Processor (Crash/Error Reporting) — optional</td>
-                <td>🇺🇸 USA</td>
-                <td>App crash/error diagnostics (technical data only — health, coaching and nutrition content excluded by design; no data sent unless you opt in)</td>
+                <td>🇪🇺 EU (Amsterdam, Netherlands); company based in 🇺🇸 USA</td>
+                <td>Database, API gateway and AI relay, billing service and web service: store your account data and coaching data (nutrition logs stay on-device)</td>
                 <td>⏳ DPA pending</td>
-                <td>SCC</td>
+                <td>SCC intended</td>
             </tr>
             <tr>
-                <td><strong>Eden AI</strong></td>
-                <td>Data Processor (AI aggregator)</td>
+                <td><strong>Clerk</strong> (Clerk, Inc.)</td>
+                <td>Data Processor (sign-in)</td>
+                <td>🇺🇸 USA</td>
+                <td>Sign-in, account, email, name, sign-in provider IDs, session tokens</td>
+                <td>⏳ Signed copy outstanding</td>
+                <td>SCC intended</td>
+            </tr>
+            <tr>
+                <td><strong>Eden AI</strong> (Eden AI SAS)</td>
+                <td>Data Processor (AI gateway)</td>
                 <td>🇫🇷 France (EU)</td>
-                <td>Routes AI-coaching and plan-generation requests to EU-hosted models via its EU endpoint</td>
-                <td>⏳ Eden AI DPA pending</td>
+                <td>Routes AI requests (coaching, plans, food estimates, recipe import, photo reading) to EU-hosted models via its EU endpoint</td>
+                <td>⏳ DPA pending</td>
                 <td>EU-internal</td>
             </tr>
             <tr>
-                <td><strong>Mistral AI</strong></td>
-                <td>Data Processor (language models)</td>
+                <td><strong>Mistral AI</strong> (Mistral AI SAS)</td>
+                <td>Data Processor (language and vision models)</td>
                 <td>🇫🇷 France (EU)</td>
-                <td>Language models for AI coaching and plan generation (currently reached via Eden AI; a direct connection to Mistral AI's EU interface may be used in future)</td>
+                <td>Language and vision models for the AI features (currently reached via Eden AI; a direct connection to Mistral AI&rsquo;s EU interface may be used in future)</td>
                 <td>⏳ DPA / due-diligence pending</td>
                 <td>EU-internal</td>
             </tr>
             <tr>
-                <td><strong>OpenAI</strong> (legacy)</td>
-                <td>Data Processor (AI Coaching) — no longer used</td>
+                <td><strong>Rollbar</strong> (Rollbar, Inc.)</td>
+                <td>Data Processor (crash reports) &mdash; optional</td>
                 <td>🇺🇸 USA</td>
-                <td>Removed: AI coaching no longer uses OpenAI (now EU-internal via Eden AI with EU-hosted models)</td>
-                <td>N/A (removed)</td>
-                <td>N/A (removed)</td>
+                <td>App crash diagnostics, only with your consent: technical data only (health, coaching and nutrition content excluded by design); Rollbar receives the IP address and a device-and-app hash</td>
+                <td>⏳ DPA pending</td>
+                <td>Your explicit consent (Art. 49(1)(a) GDPR); SCC intended</td>
+            </tr>
+            <tr>
+                <td><strong>Apple</strong></td>
+                <td>Independent controller for the App Store purchase</td>
+                <td>Apple&rsquo;s contracting entity for your country</td>
+                <td>In-App Purchase of Premium, payment, refunds; sends signed purchase messages to our billing service</td>
+                <td>N/A (own responsibility)</td>
+                <td>Apple&rsquo;s terms and privacy policy</td>
+            </tr>
+            <tr>
+                <td><strong>Supabase</strong> (legacy)</td>
+                <td>Data Processor (Art. 28), former backend host</td>
+                <td>🇪🇺 EU</td>
+                <td>Former backend host: still holds the data stored there before the move to Railway and serves older app versions that have not been updated yet; the project is to be deleted once nothing points at it</td>
+                <td>⏳ Counter-signature outstanding</td>
+                <td>N/A (EU)</td>
             </tr>
             <tr>
                 <td><strong>USDA FoodData Central</strong></td>
-                <td>Recipient (Public API)</td>
+                <td>Recipient (public API)</td>
                 <td>🇺🇸 USA</td>
-                <td>Food barcode/name lookups (search terms only)</td>
-                <td>N/A (Public)</td>
-                <td>Public API</td>
+                <td>Food barcode/name lookups (search terms and IP address only)</td>
+                <td>N/A (public)</td>
+                <td>Art. 49(1)(b) GDPR</td>
             </tr>
             <tr>
-                <td><strong>OpenFoodFacts</strong></td>
-                <td>Recipient (Public API)</td>
+                <td><strong>Open Food Facts</strong></td>
+                <td>Recipient (public API)</td>
                 <td>🇪🇺 EU</td>
-                <td>Food barcode/name lookups (search terms only)</td>
-                <td>N/A (Public)</td>
-                <td>Public API</td>
+                <td>Food barcode/name lookups (search terms and IP address only)</td>
+                <td>N/A (public)</td>
+                <td>N/A (EU)</td>
+            </tr>
+            <tr>
+                <td><strong>Wikimedia Foundation</strong></td>
+                <td>Recipient (public image servers)</td>
+                <td>🇺🇸 USA</td>
+                <td>Recipe-library photos (IP address and requested file only)</td>
+                <td>N/A (public)</td>
+                <td>Art. 6(1)(b)/(f) GDPR</td>
+            </tr>
+            <tr>
+                <td><strong>GitHub</strong> (GitHub, Inc.)</td>
+                <td>Recipient (public file server)</td>
+                <td>🇺🇸 USA</td>
+                <td>Exercise images (IP address and requested file only); hosting of these web pages (Section 13)</td>
+                <td>N/A (public)</td>
+                <td>Art. 6(1)(b)/(f) GDPR</td>
             </tr>
         </table>
 
-        <p><strong>OpenAI (legacy):</strong> OpenAI is no longer used for AI coaching. Its former sub-processor list remains available at the <a href="https://openai.com/policies/sub-processor-list/" target="_blank">OpenAI Sub-Processor List</a> for reference only.</p>
+        <p><strong>Not in use:</strong> Google (Vertex AI) for photo recognition and Stripe for payments are not active and receive no data. OpenAI is no longer used.</p>
 
-        <p><strong>Rollbar:</strong> Rollbar has no EU data residency option, so this transfer relies on Standard Contractual Clauses plus your explicit, optional consent (Art. 6(1)(a) and Art. 49(1)(a) GDPR) — you can enable or disable it anytime under Profile → Privacy &amp; Consent. Crash reports are technical only: our app deliberately strips health, coaching and nutrition data before sending anything to Rollbar, and no Rollbar report is linked to your account by default.</p>
+        <p><strong>Rollbar:</strong> Rollbar has no EU data residency option, so this transfer relies on your explicit, optional consent (Art. 6(1)(a) and Art. 49(1)(a) GDPR) &mdash; you can enable or disable it anytime under Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent. Crash reports are technical only: our app deliberately strips health, coaching and nutrition data before sending anything to Rollbar, and no Rollbar report is linked to your account by default.</p>
 
-        <p><strong>Data Processing Agreements:</strong> Data Processing Agreements (Art. 28 GDPR), with Standard Contractual Clauses where applicable, are signed with the processors marked ✅; those marked ⏳ are being finalized. Details available on request.</p>
+        <p><strong>Data Processing Agreements:</strong> we are completing the data processing agreements (Art. 28 GDPR), with Standard Contractual Clauses where applicable, with the processors marked &#9203;; this page shows which are concluded. Details available on request.</p>
 
         <h2>10. Your GDPR Rights</h2>
         <p>You have the following rights:</p>
         <ul>
-            <li><strong>Right to Access (Art. 15):</strong> Request your data</li>
-            <li><strong>Right to Delete (Art. 17):</strong> Delete your account and all data linked to it (for the anonymous question sample, see Section 5a)</li>
-            <li><strong>Right to Data Portability (Art. 20):</strong> Export your data</li>
-            <li><strong>Right to Rectification (Art. 16):</strong> Edit your data</li>
-            <li><strong>Right to Object (Art. 21):</strong> Object to processing</li>
-            <li><strong>Right to Restriction of Processing (Art. 18):</strong> Ask that the processing of your data is restricted, e.g. while we check its accuracy</li>
-            <li><strong>Right to Withdraw Consent (Art. 7(3)):</strong> You can withdraw any consent you gave (for example to AI coaching or to the processing of health data) at any time with effect for the future; the lawfulness of the processing before the withdrawal is not affected</li>
-            <li><strong>Right to Lodge a Complaint (Art. 77):</strong> You can complain to a supervisory authority, see Section 12</li>
+            <li><strong>Right to Access (Art. 15):</strong> request your data</li>
+            <li><strong>Right to Delete (Art. 17):</strong> delete your account and all data linked to it in the app (Section 5; for the anonymous entries see Section 5a)</li>
+            <li><strong>Right to Data Portability (Art. 20):</strong> export your data in the app (Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent &rarr; Export my data). The export contains your onboarding answers, chats and tool results, strength sessions and your own templates, product-tour state, Premium status and code redemptions, doctor shares and ratings of coach answers. Further data (for example cookbook recipes, workout summaries, billing-service data, operational logs) is available on request.</li>
+            <li><strong>Right to Rectification (Art. 16):</strong> edit your data</li>
+            <li><strong>Right to Object (Art. 21):</strong> object to processing</li>
+            <li><strong>Right to Restriction of Processing (Art. 18):</strong> ask that the processing of your data is restricted, e.g. while we check its accuracy</li>
+            <li><strong>Right to Withdraw Consent (Art. 7(3)):</strong> you can withdraw any consent you gave (for example to AI coaching or to the processing of health data) at any time with effect for the future; the lawfulness of the processing before the withdrawal is not affected</li>
+            <li><strong>Right to Lodge a Complaint (Art. 77):</strong> you can complain to a supervisory authority, see Section 12</li>
         </ul>
         <p>To exercise these rights, contact: <a class="js-contact-email-link"></a><noscript>robin.juengerich@icloud.com</noscript></p>
 
@@ -623,12 +928,13 @@
         <p>We implement the following security measures:</p>
         <ul>
             <li>HTTPS/TLS encryption for all API calls</li>
-            <li>Secure password hashing with bcrypt</li>
-            <li>Database encryption in Supabase</li>
+            <li>Access control in the database: every account can only read and change its own rows; the gateway verifies your sign-in token on every request</li>
+            <li>Verification of the signature of every App Store message before it is used</li>
+            <li>Secrets are kept as server-side variables, not in the app; the medication log and clinical records are held on the device in protected files</li>
             <li>Regular security updates</li>
         </ul>
 
-        <h2>12. Contact & Complaints</h2>
+        <h2>12. Contact &amp; Complaints</h2>
         <p>
             <strong>Privacy Questions:</strong> <a class="js-contact-email-link"></a><noscript>robin.juengerich@icloud.com</noscript>
         </p>
@@ -655,7 +961,7 @@
             When you visit them, GitHub automatically processes your IP address and standard
             server-log data in order to deliver the pages (GitHub's legitimate interest,
             Art. 6(1)(f) GDPR; any transfer to the USA is safeguarded by GitHub's Standard
-            Contractual Clauses). This concerns only these website pages, not the Pulse app.
+            Contractual Clauses). This concerns only these website pages, not the Baseline app.
             See GitHub's Privacy Statement for details.
         </p>
 
@@ -665,11 +971,19 @@
             Changes take effect immediately upon publication on this page.
             The last update date is shown above.
         </p>
+        <p><strong>Changes in version 1.3 (December 7, 2026):</strong></p>
+        <ul>
+            <li>New product name Baseline; age and public features (Section 2a).</li>
+            <li>Backend, database, billing and web service at Railway (EU West, Amsterdam) instead of Supabase (Sections 5, 9); the status of each processor agreement is now stated as it is (Section 9).</li>
+            <li>New: Premium subscription and App Store purchases, discount codes (5b); sharing with doctors (5c); cycle data (4e); runs and rides (4f); on-device features, widgets and Apple Watch (4g); the garden preview (4h); photos, files, food estimates and recipe import (7a).</li>
+            <li>New: workouts saved to Apple Health by default and entries through the AI coach (Section 4); ratings of coach answers, diagnostic reports, automatic technical reports, retention of logs (5a); optional morning coach (7); other requests made by your device (Wikimedia, GitHub, recipe links) and the recipe library&rsquo;s source line (8).</li>
+            <li>Changed: account deletion and what it does with an App Store subscription (5), the scope of the data export (10), the list of recipients (9).</li>
+        </ul>
 
         <hr style="margin: 40px 0;">
         <p style="text-align: center; color: #6b6b6b; font-size: 12px;">
-            Last Updated: October 16, 2026<br>
-            Version 1.2
+            Last Updated: December 7, 2026<br>
+            Version 1.3
         </p>
     </div>
     <script src="site.js"></script>

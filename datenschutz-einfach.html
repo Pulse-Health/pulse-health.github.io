@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Wie Pulse mit deinen Daten umgeht</title>
+<title>Wie Baseline mit deinen Daten umgeht</title>
 <style>
   @page { size: A4; margin: 2.2cm 2cm 2.4cm 2cm; }
   body { font-family: Helvetica, Arial, sans-serif; font-size: 10.5pt; color: #222; line-height: 1.5; }
@@ -26,17 +26,19 @@
 </head>
 <body>
 
-<h1>Wie Pulse mit deinen Daten umgeht</h1>
-<p class="subtitle">Kurzfassung in einfacher Sprache &middot; Stand 16. Oktober 2026</p>
+<h1>Wie Baseline mit deinen Daten umgeht</h1>
+<p class="subtitle">Kurzfassung in einfacher Sprache &middot; Stand 7. Dezember 2026 (Version 1.3) &middot; Baseline hieß früher &bdquo;Pulse&ldquo;</p>
 
 <div class="tldr">
   <b>Das Wichtigste zuerst:</b>
   <ul>
-    <li>Deine <b>Gesundheitsdaten aus Apple Health</b> (Herzfrequenz, Schlaf, HRV usw.) und deine <b>Ernährungs-Logs</b> bleiben immer auf deinem iPhone.</li>
-    <li>Deine <b>Trainingshistorie und dein Profil</b> werden verschlüsselt auf einem Server in der EU (Irland) gespeichert, sobald du mit einem Konto angemeldet bist &ndash; damit du z.&nbsp;B. beim Handy-Wechsel nichts verlierst.</li>
-    <li><b>KI-Coaching ist freiwillig</b> und standardmäßig aus. Ohne KI-Coaching läuft die App normal weiter &ndash; nur der Chat mit dem Coach ist dann gesperrt.</li>
-    <li>Aktivierst du KI-Coaching, gehen ausgewählte Angaben an <b>Anbieter in Frankreich und den Niederlanden</b> &ndash; niemals in die USA, und dein Name wird vorher durch einen Platzhalter ersetzt.</li>
-    <li>Du kannst jederzeit alles einsehen, exportieren oder löschen.</li>
+    <li>Deine <b>Gesundheitsdaten aus Apple Health</b> (Herzfrequenz, Schlaf, HRV usw.), deine <b>Ernährungs-Logs</b>, dein Körpergewicht, Zyklus-, Koffein-, Alkohol- und Medikamenten-Einträge und deine <b>Läufe samt Routen</b> bleiben auf deinem iPhone.</li>
+    <li>Dein <b>Profil, deine Trainingshistorie</b> und deine Antworten aus der Einrichtung liegen auf Servern von <b>Railway in Amsterdam (EU)</b>, sobald du mit einem Konto angemeldet bist &ndash; damit du z.&nbsp;B. beim Handy-Wechsel nichts verlierst. Railway ist ein US-Unternehmen; ein Zugriff aus den USA lässt sich deshalb nicht ausschließen.</li>
+    <li><b>KI-Coaching ist freiwillig</b> und standardmäßig aus. Ohne KI-Coaching läuft die App normal weiter &ndash; nur der Chat mit dem Coach, KI-Pläne und KI-Schätzungen sind dann gesperrt.</li>
+    <li>Aktivierst du KI-Coaching, gehen ausgewählte Angaben an <b>Anbieter in Frankreich</b> (Eden AI &rarr; Mistral AI) &ndash; an keinen KI-Anbieter außerhalb der EU &ndash;, und dein Name wird vorher durch einen Platzhalter ersetzt.</li>
+    <li><b>Premium</b> kaufst du bei Apple. Apple wickelt die Zahlung ab; wir sehen keine Zahlungsdaten.</li>
+    <li>Baseline kann auch <b>unter 16</b> genutzt werden. Öffentliche Funktionen (öffentliches Profil, Ranglisten, Challenges) gibt es erst ab 16 &ndash; und in der aktuellen Version noch gar nicht.</li>
+    <li>Du kannst jederzeit alles einsehen, exportieren oder löschen. <b>Wichtig:</b> Das Löschen deines Kontos kündigt ein App-Store-Abo nicht &ndash; das kündigst du in den iPhone-Einstellungen unter deinem Namen &rarr; Abonnements.</li>
   </ul>
 </div>
 
@@ -44,46 +46,75 @@
 <table>
   <tr><th>Daten</th><th>Speicherort</th><th>Verlässt dein Handy?</th></tr>
   <tr><td>Herzfrequenz, HRV, Schlaf, Training (aus Apple Health)</td><td>Nur dein iPhone</td><td class="no">Nein</td></tr>
-  <tr><td>Ernährungs-Logs</td><td>Nur dein iPhone</td><td class="no">Nein</td></tr>
-  <tr><td>Körpergewicht (Strength-Wiegeeinträge &amp; Erinnerungs-Einstellungen)</td><td>Nur dein iPhone</td><td class="no">Nein</td></tr>
-  <tr><td>Trainingshistorie &amp; Profil (Name, Alter, Ziele)</td><td>EU-Server (Irland)</td><td class="yes">Ja, EU-verschlüsselt</td></tr>
-  <tr><td>Chat-Verlauf &amp; Gesundheits-Zusammenfassungen</td><td>EU-Server &ndash; nur wenn KI-Coaching an ist</td><td class="yes">Ja, nur mit KI an</td></tr>
-  <tr><td>KI-Coaching-Anfrage (Alter, Geschlecht, Größe, Gewicht, deine Frage)</td><td>KI-Anbieter in Frankreich/Niederlande &ndash; nur wenn KI-Coaching an ist</td><td class="yes">Ja, nur mit KI an, nie in die USA</td></tr>
-  <tr><td>Login-E-Mail</td><td>Anmeldedienst Clerk, USA (rechtlich abgesichert)</td><td class="yes">Ja</td></tr>
+  <tr><td>Ernährungs-Logs, Körpergewicht, Zyklus, Koffein/Alkohol/Wasser/Medikamente, Läufe &amp; Routen</td><td>Nur dein iPhone</td><td class="no">Nein</td></tr>
+  <tr><td>Befunde aus Apple Health (optional)</td><td>Nur dein iPhone &ndash; es sei denn, du teilst ausgewählte Werte bewusst per Link mit einer Ärztin oder einem Arzt</td><td class="no">Nur auf deinen Wunsch</td></tr>
+  <tr><td>Trainingshistorie &amp; Profil (Name, Ziele, Antworten aus der Einrichtung)</td><td>EU-Server bei Railway (Amsterdam)</td><td class="yes">Ja</td></tr>
+  <tr><td>Chat-Verlauf &amp; Gesundheits-Zusammenfassungen</td><td>EU-Server bei Railway &ndash; nur wenn KI-Coaching an ist</td><td class="yes">Ja, nur mit KI an</td></tr>
+  <tr><td>KI-Anfrage (Alter, Geschlecht, Größe, Gewicht, deine Frage, ggf. Fotos und Dateien)</td><td>KI-Anbieter in Frankreich &ndash; nur wenn KI-Coaching an ist; Fotos und Dateien speichern wir nicht</td><td class="yes">Ja, nur mit KI an, an keinen KI-Anbieter außerhalb der EU</td></tr>
+  <tr><td>Login (E-Mail, Name, Apple-/Google-/Facebook-Kennung)</td><td>Anmeldedienst Clerk, USA</td><td class="yes">Ja</td></tr>
+  <tr><td>Premium-Kauf (Kaufstatus, ohne Zahlungsdaten)</td><td>Apple (Zahlung) und Abrechnungsdienst bei Railway</td><td class="yes">Ja</td></tr>
+  <tr><td>Fehler- und Absturzberichte</td><td>Nur wenn du sie sendest oder einschaltest: Railway, ohne Konto-Bezug; Absturzberichte nur mit eigener Einwilligung an Rollbar, USA</td><td class="no">Nur auf deinen Wunsch</td></tr>
 </table>
 <p style="font-size:9pt; color:#666; margin-top:-8px;">Rohdaten aus Apple Health (einzelne Herzschlag-Messwerte) gehen niemals irgendwohin &ndash; auch nicht an die KI. Verkauft wird nichts, niemals.</p>
 
 <p>
+            <b>Apple Health:</b> Baseline speichert deine aufgezeichneten Trainings (samt Route, Herzfrequenz und Anstrengung) standardmäßig
+            in <b>deinem eigenen</b> Apple Health; das geht nicht an unsere Server. Du kannst das im Profil unter Gesundheitsdaten
+            ausschalten.
+        </p>
+
+<p>
             <strong>Koffein, Alkohol, Wasser und Medikamente</strong> kannst du selbst eintragen. Diese
-            Einträge bleiben <strong>auf deinem Gerät</strong>. Pulse rechnet dort aus, ob sie mit deinen
+            Einträge bleiben <strong>auf deinem Gerät</strong>. Baseline rechnet dort aus, ob sie mit deinen
             Werten zusammen auftreten, und zeigt dir das Ergebnis &mdash; immer mit der Zahl der Tage
             dahinter. Was du genau wann genommen hast, verlässt dein Gerät nicht. Medikamente gehen nur
             als zusammengefasstes Ergebnis an den Coach, und nur wenn du das extra erlaubst.
         </p>
 
 <p>
-            <b>Körpergewicht (Strength):</b> Wenn du dein Gewicht in Pulse einträgst, bleibt es <b>auf deinem
+            <b>Körpergewicht (Strength):</b> Wenn du dein Gewicht in Baseline einträgst, bleibt es <b>auf deinem
             iPhone</b>. Es geht weder an unseren Server noch an die KI &ndash; auch nicht, wenn KI-Coaching an ist.
             Die Erinnerung ans Wiegen ist eine Mitteilung, die dein iPhone selbst plant (freiwillig, standardmäßig
-            aus). Wenn du &bdquo;Sync with Apple Health&ldquo; einschaltest (ebenfalls freiwillig), schreibt Pulse
+            aus). Wenn du &bdquo;Sync with Apple Health&ldquo; einschaltest (ebenfalls freiwillig), schreibt Baseline
             deine Gewichte nach Apple Health und übernimmt Gewichte, die dort schon stehen (z.&nbsp;B. von einer
-            smarten Waage). Gewichte aus Apple Health kannst du in Pulse nicht einzeln löschen &ndash; sie
+            smarten Waage). Gewichte aus Apple Health kannst du in Baseline nicht einzeln löschen &ndash; sie
             verschwinden dort, wenn du die App deinstallierst; in Apple Health verwaltest du sie selbst.
         </p>
 
-        <h2>Mit oder ohne KI-Coaching</h2>
+<p>
+            <b>Fotos und Dateien:</b> Hängst du dem Coach ein Foto oder eine Datei an, lässt du dir Nährwerte aus einem Essensfoto
+            schätzen (Premium) oder importierst ein Rezept mit KI, wird das erst gesendet, wenn du es abschickst &ndash; verkleinert und
+            ohne Standortdaten &ndash; an den KI-Anbieter in Frankreich. Dein Name, deine Gesundheitswerte und dein Profil gehen bei
+            einer Foto-Schätzung nicht mit. Wir speichern weder das Foto noch die Datei. Was sonst noch auf dem Foto zu sehen ist, geht
+            mit &ndash; fotografiere also am besten nur deinen Teller. Nur wenn du es einschaltest (standardmäßig aus), speichern wir
+            Rezept-Importe höchstens 30 Tage (die letzten 20) zur Fehlerbehebung. Den Schalter &bdquo;Genauere Fotoerkennung
+            (Google)&ldquo; gibt es in der App schon; er hat derzeit keine Wirkung, an Google geht nichts.
+        </p>
+
+<p>
+            <b>Mit einer Ärztin oder einem Arzt teilen (optional):</b> Du kannst ausgewählte Befund-Werte über einen Link teilen
+            (1, 7 oder 30 Tage gültig, ohne deinen Namen). Wer den Link hat, kann sie ohne Anmeldung sehen, bis er abläuft oder du
+            ihn beendest &ndash; gib ihn also nur an die richtige Person weiter.
+        </p>
+
+<h2>Mit oder ohne KI-Coaching</h2>
 <p><b>KI-Coaching aus (Standard):</b> Fitness-, Ernährungs- und Schlaf-Funktionen laufen komplett normal und offline. Es geht nichts an eine KI. Deine Trainingshistorie und dein Profil synchronisieren trotzdem weiter mit dem EU-Server &ndash; das ist unabhängig vom KI-Schalter und dient nur dazu, dass du z.&nbsp;B. auf einem neuen Handy weitermachen kannst.</p>
-<p><b>KI-Coaching an:</b> Zusätzlich werden deine Coaching-Fragen und ein paar Profildaten an EU-Anbieter geschickt, um dir zu antworten. Dein Name wird dabei durch einen Platzhalter ersetzt, bevor er das Gerät verlässt. Du kannst das jederzeit wieder ausschalten (Profil &rarr; Privatsphäre &amp; Einwilligung).</p>
+<p><b>KI-Coaching an:</b> Zusätzlich werden deine Coaching-Fragen und ein paar Profildaten an EU-Anbieter geschickt, um dir zu antworten. Dein Name wird dabei durch einen Platzhalter ersetzt, bevor er das Gerät verlässt. Du kannst das jederzeit wieder ausschalten (Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung).</p>
+
+<h2>Alter</h2>
+<p>Das Geburtsdatum bleibt auf deinem Gerät (nur das Geburtsjahr wird dort behalten); an unsere Server geht nur &bdquo;mindestens 16: ja/nein&ldquo;. Unter 18 (oder bei unbekanntem Alter) gelten strengere Regeln, z.&nbsp;B. keine Kalorien-Defizit-Ziele. Das Alter prüfen wir nicht.</p>
 
 <h2>Deine Rechte</h2>
 <ul class="rights">
   <li><b>Einsehen:</b> Du kannst jederzeit anfordern, welche Daten über dich gespeichert sind.</li>
-  <li><b>Exportieren:</b> Du kannst deine Daten als Datei mitnehmen.</li>
+  <li><b>Exportieren:</b> In der App unter Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung &rarr; &bdquo;Meine Daten exportieren&ldquo;. Weitere Daten bekommst du auf Anfrage.</li>
   <li><b>Berichtigen:</b> Du kannst falsche Angaben korrigieren lassen.</li>
-  <li><b>Löschen:</b> Kontolöschung entfernt alle Server-Daten dauerhaft &ndash; sofort.</li>
+  <li><b>Löschen:</b> In der App unter Profil &rarr; dein Name ganz oben &rarr; Konto &rarr; &bdquo;Konto löschen&ldquo;. Das entfernt alle mit deinem Konto verknüpften Server-Daten und dein Anmeldekonto. Ein App-Store-Abo kündigst du vorher selbst in den iPhone-Einstellungen.</li>
   <li><b>Widersprechen &amp; einschränken:</b> Du kannst einzelnen Verarbeitungen widersprechen oder sie einschränken lassen.</li>
   <li><b>Einwilligung widerrufen:</b> Jede Einwilligung (z.&nbsp;B. KI-Coaching) kannst du jederzeit für die Zukunft zurückziehen.</li>
 </ul>
+
+<p style="font-size:9.5pt;">Mit einigen Dienstleistern (z.&nbsp;B. Railway, Clerk, Eden AI, Mistral AI) sind die Verträge zur Auftragsverarbeitung noch nicht abgeschlossen; Einzelheiten stehen in Abschnitt 9 der Datenschutzerklärung.</p>
 
 <div class="contact">
   <b>Fragen oder Anliegen?</b><br>
