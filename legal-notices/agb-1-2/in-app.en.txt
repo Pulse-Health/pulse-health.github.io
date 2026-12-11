@@ -1,0 +1,12 @@
+TITLE
+Terms change from {{EFFECTIVE_DATE}}
+
+TEXT
+[DRAFT, to be reviewed by counsel.] We have changed our Terms of Service (Version 1.2): the app is now called Baseline, and there is a paid Premium subscription through the App Store. After onboarding, using the app requires Premium access (a subscription or a Premium Code you already redeemed). You only become obliged to pay if you buy a subscription yourself.
+
+Important: you accept the change to Section 5(1) (Premium access as a condition of use) only expressly, with “Agree”. You may object to the other changes until {{OBJECTION_DEADLINE}}; without an objection they are deemed accepted from {{EFFECTIVE_DATE}} if you continue to use Baseline. If you object, the previous Terms continue to apply to you to that extent; either party may then terminate the contract. You can also delete your account at any time; you cancel an App Store subscription with Apple.
+
+BUTTONS
+1. Read the changes in full
+2. Agree
+3. Object by email

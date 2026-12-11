@@ -1,0 +1,12 @@
+TITEL
+AGB-Änderung ab {{EFFECTIVE_DATE}}
+
+TEXT
+[ENTWURF, anwaltlich zu prüfen.] Wir haben unsere AGB geändert (Version 1.2): Die App heißt jetzt Baseline, und es gibt ein kostenpflichtiges Premium-Abonnement über den App Store. Nach dem Onboarding setzt die Nutzung einen Premium-Zugang voraus (Abonnement oder ein bereits eingelöster Premium-Code). Eine Zahlungspflicht entsteht nur, wenn Sie selbst ein Abonnement kaufen.
+
+Wichtig: Der Änderung des § 5 Abs. 1 (Premium-Zugang als Voraussetzung) stimmen Sie nur ausdrücklich zu, mit „Zustimmen“. Den übrigen Änderungen können Sie bis zum {{OBJECTION_DEADLINE}} widersprechen; ohne Widerspruch gelten sie ab {{EFFECTIVE_DATE}} als angenommen, wenn Sie Baseline weiter nutzen. Bei einem Widerspruch gelten für Sie insoweit die bisherigen AGB weiter; dann kann jede Seite den Vertrag kündigen. Sie können Ihr Konto außerdem jederzeit löschen; ein App-Store-Abonnement kündigen Sie bei Apple.
+
+SCHALTFLÄCHEN
+1. Änderungen im Wortlaut lesen
+2. Zustimmen
+3. Widerspruch per E-Mail

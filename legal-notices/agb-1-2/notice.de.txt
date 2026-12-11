@@ -1,0 +1,185 @@
+Betreff: Baseline (früher Pulse): Änderung der AGB ab {{EFFECTIVE_DATE}} – bitte lesen
+
+[ENTWURF, anwaltlich zu prüfen. Von einem KI-Assistenten vorbereitet, der kein Rechtsanwalt ist; keine Rechtsberatung. Nicht versenden, bevor ein Anwalt den Text freigegeben hat.]
+
+Guten Tag,
+
+wir ändern die Allgemeinen Geschäftsbedingungen (AGB) für die Nutzung von Baseline (früher „Pulse“). Diese Nachricht ist die Änderungsmitteilung nach § 15 Abs. 2 AGB und ergeht in Textform. Sie enthält den Wortlaut aller geänderten Bestimmungen. Maßgeblich ist die deutsche Fassung dieser Mitteilung; eine englische Übersetzung dient nur Ihrer Information.
+
+
+1. DAS WICHTIGSTE IN KÜRZE
+
+- Die App heißt jetzt Baseline (früher „Pulse“). Die AGB verwenden den neuen Namen und nennen die zugehörige Apple-Watch-App und die Widgets (§ 1 Abs. 1, § 2, § 7, Muster-Widerrufsformular).
+- Neu ist ein kostenpflichtiges Premium-Abonnement, das Sie in der iOS-App über den In-App-Kauf des Apple App Store abschließen können (monatlich oder jährlich, automatische Verlängerung, Kündigung in den Einstellungen Ihres Geräts). Kauf, Zahlung und Erstattungen laufen über Apple (§ 5, § 11 Abs. 4, § 13, § 14).
+- Nach dem Onboarding setzt die Nutzung der App einen Premium-Zugang voraus: ein Abonnement oder einen bereits eingelösten Premium-Code, solange er gilt (§ 5 Abs. 1). Bereits eingelöste Premium-Codes gelten unverändert bis zu ihrem Ende (§ 5 Abs. 5).
+- Das Alter: Sie können Baseline auch unter 16 nutzen; die öffentlichen Funktionen (öffentliches Profil, Ranglisten, Challenges) sind Personen ab 16 vorbehalten. Ein Premium-Abonnement dürfen Personen unter 18 nur mit Einwilligung ihrer gesetzlichen Vertreter abschließen (§ 4).
+- Der Preis des Premium-Abonnements im deutschen App Store: 7,99 € pro Monat oder 59,99 € pro Jahr, einschließlich Umsatzsteuer, ohne Probezeitraum; bei einer fehlgeschlagenen Verlängerung läuft Premium während der Kulanzfrist von Apple (derzeit 16 Tage) weiter (§ 5 Abs. 2 und 4).
+- Die Löschung Ihres Kontos kündigt ein App-Store-Abonnement nicht; das kündigen Sie bei Apple (§ 5 Abs. 4, § 13 Abs. 2).
+- Ihre gesetzlichen Rechte bei Mängeln digitaler Produkte und bei Änderungen eines bezahlten Dienstes (§§ 327 ff., § 327r BGB) werden ausdrücklich genannt (§ 9).
+- Eine Zahlungspflicht entsteht für Sie nur, wenn Sie selbst ein Abonnement kaufen. Durch diese Mitteilung und durch Schweigen entsteht keine Zahlungspflicht.
+- Auch die Datenschutzerklärung wurde aktualisiert.
+
+
+============================================================
+2. WICHTIGER HINWEIS: ZUSTIMMUNG, WIDERSPRUCHSRECHT UND FOLGEN
+   (gesonderter Hinweis nach § 15 Abs. 2 AGB)
+============================================================
+
+Die geänderten AGB (Version 1.2) sollen ab dem {{EFFECTIVE_DATE}} auch für Ihr bestehendes Nutzungsverhältnis gelten.
+
+a) Änderung des § 5 Abs. 1 (Premium-Zugang als Voraussetzung der Nutzung): Diese Änderung betrifft eine Hauptleistung und wird nach § 15 Abs. 3 AGB nur mit Ihrer ausdrücklichen Zustimmung wirksam, nicht durch Schweigen. Sie stimmen zu, indem Sie in der App auf „Zustimmen“ tippen. Ein Abonnement entsteht ausschließlich durch Ihren Kauf im App Store.
+
+b) Alle übrigen Änderungen: Wenn Sie den Änderungen nicht bis zum {{OBJECTION_DEADLINE}} widersprechen und Baseline weiter nutzen, gelten sie als von Ihnen angenommen. Sie können ihnen bis zum {{OBJECTION_DEADLINE}} widersprechen (sechs Wochen ab Zugang dieser Mitteilung), formlos, zum Beispiel per E-Mail an robin.juengerich@icloud.com (Betreff: „Widerspruch AGB 1.2“) oder per Post an Robin Jüngerich, Dorfstraße 179, 24222 Schwentinental, Deutschland. Zur Wahrung der Frist genügt die rechtzeitige Absendung.
+
+c) Folgen eines Widerspruchs oder einer fehlenden Zustimmung: Es gelten für Sie insoweit bis zu einer Beendigung des Vertrags die bisherigen AGB weiter. Jede Vertragspartei kann den Vertrag dann kündigen (§ 15 Abs. 3 AGB), also auch wir; eine Kündigung durch uns erfolgt in Textform mit einer Frist von 14 Tagen zum Monatsende (§ 13 Abs. 3 AGB). [ANWALTLICH ZU PRÜFEN: Umgang mit bestehenden Nutzern ohne Premium-Zugang, die nicht zustimmen; die aktuelle iOS-App zeigt ihnen nach dem Onboarding nur noch die Premium-Seite.]
+
+d) Unabhängig davon können Sie den Vertrag jederzeit ohne Frist beenden, indem Sie Ihr Konto in der App löschen (§ 13 Abs. 2 AGB). Ihre Daten werden dann nach Maßgabe der Datenschutzerklärung gelöscht. Ein App-Store-Abonnement kündigen Sie zusätzlich bei Apple.
+
+
+3. GRUND DER ÄNDERUNG (§ 15 ABS. 1 AGB)
+
+Die Änderungen sind aus triftigem Grund erforderlich, nämlich wegen einer Änderung des Leistungsumfangs und der Rechtslage für bezahlte digitale Produkte:
+
+- Baseline wird künftig über ein kostenpflichtiges Premium-Abonnement finanziert, das im App Store verkauft wird. Die AGB müssen Abschluss, Laufzeit, Verlängerung, Kündigung und die Rolle von Apple zutreffend beschreiben; die bisherigen Angaben („derzeit unentgeltlich“, nur kostenlose Premium-Codes) sind überholt.
+- Für bezahlte digitale Produkte gelten die §§ 327 ff. BGB (unter anderem § 327r BGB für Änderungen). Die bisherige Formulierung zur Verfügbarkeit eines „unentgeltlichen Dienstes“ passt dazu nicht mehr.
+- Das bisherige Mindestalter von 16 Jahren passt nicht mehr zur App: Sie kann auch unter 16 genutzt werden, nur die öffentlichen Funktionen sind ab 16. Weil das Premium-Abonnement ein entgeltlicher Vertrag ist, braucht es bei Personen unter 18 die Einwilligung der gesetzlichen Vertreter.
+- Die App hat einen neuen Namen.
+
+Wir sind der Auffassung, dass Sie durch die Änderungen, die nach Buchstabe b wirksam werden sollen, nicht unangemessen benachteiligt werden. Eine Zahlungspflicht entsteht nur durch Ihren Kauf, bereits eingelöste Premium-Codes gelten weiter, und Sie können den Vertrag jederzeit beenden (§ 13 Abs. 2 AGB).
+
+
+4. DIE GEÄNDERTEN BESTIMMUNGEN IM WORTLAUT
+
+Nachfolgend finden Sie jede geänderte Bestimmung in der bisherigen Fassung (Version 1.1) und in der neuen Fassung (Version 1.2). Alle übrigen Bestimmungen der AGB bleiben unverändert. Außerdem wurden Stand und Versionsnummer angepasst (Version 1.2, Erstfassung vom 24. Juni 2026).
+
+§ 1 Abs. 1 – Geltungsbereich und Anbieter
+Änderung: neuer Produktname; Apple-Watch-App und Widgets genannt.
+
+Bisher (Version 1.1):
+> (1) Diese Allgemeinen Geschäftsbedingungen („AGB“) gelten für die Nutzung der iOS-Anwendung „Pulse“ (die „App“) sowie der damit verbundenen Dienste (zusammen der „Dienst“). Anbieter und Vertragspartner ist:
+
+Neu (Version 1.2):
+> (1) Diese Allgemeinen Geschäftsbedingungen („AGB“) gelten für die Nutzung der iOS-Anwendung „Baseline“ (früher „Pulse“; die „App“) einschließlich der zugehörigen Apple-Watch-App und Widgets sowie der damit verbundenen Dienste (zusammen der „Dienst“). Anbieter und Vertragspartner ist:
+
+§ 2 Abs. 1 und 2 – Vertragsgegenstand
+Änderung: neuer Produktname, sonst unverändert.
+
+Bisher (Version 1.1):
+> (1) Pulse ist eine Anwendung zum persönlichen Tracking von Fitness, Ernährung, Schlaf und ausgewählten Gesundheits- und Erholungsmetriken (z. B. Herzfrequenz, Herzfrequenzvariabilität). Die App berechnet daraus Auswertungen, Trends und Wellness-Scores und bietet eine optionale, KI-gestützte Coaching-Funktion sowie die KI-gestützte Erstellung von Trainings- und Ernährungsplänen (siehe § 8).
+> (2) Pulse ist ein Wellness- und Fitnessangebot und kein Medizinprodukt. Einzelheiten und die ausdrücklichen Hinweise hierzu ergeben sich aus § 7.
+
+Neu (Version 1.2):
+> (1) Baseline ist eine Anwendung zum persönlichen Tracking von Fitness, Ernährung, Schlaf und ausgewählten Gesundheits- und Erholungsmetriken (z. B. Herzfrequenz, Herzfrequenzvariabilität). Die App berechnet daraus Auswertungen, Trends und Wellness-Scores und bietet eine optionale, KI-gestützte Coaching-Funktion sowie die KI-gestützte Erstellung von Trainings- und Ernährungsplänen (siehe § 8).
+> (2) Baseline ist ein Wellness- und Fitnessangebot und kein Medizinprodukt. Einzelheiten und die ausdrücklichen Hinweise hierzu ergeben sich aus § 7.
+
+§ 4 – Nutzungsvoraussetzungen / Alter
+Änderung: Die Nutzung steht auch Personen unter 16 Jahren offen; öffentliche Funktionen sind ab 16; für ein Premium-Abonnement brauchen Personen unter 18 die Einwilligung ihrer gesetzlichen Vertreter. Überschrift und alle Absätze neu gefasst.
+
+Bisher (Version 1.1):
+> § 4 Nutzungsvoraussetzungen / Mindestalter
+> (1) Die Nutzung des Dienstes setzt ein Mindestalter von 16 Jahren voraus. Mit dem Abschluss des Vertrages bestätigen Sie, dass Sie mindestens 16 Jahre alt sind.
+> (2) Personen unter 16 Jahren ist die Nutzung nicht gestattet. Der Anbieter ist berechtigt, Konten zu sperren oder zu löschen, wenn begründete Zweifel an der Einhaltung des Mindestalters bestehen.
+> (3) Die Nutzung setzt ein kompatibles Apple-Gerät, ein Betriebssystem in einer unterstützten Version sowie eine Internetverbindung für Cloud- und Coaching-Funktionen voraus.
+
+Neu (Version 1.2):
+> § 4 Nutzungsvoraussetzungen / Alter
+> (1) Die Nutzung des Dienstes steht auch Personen unter 16 Jahren offen. Die öffentlichen Funktionen der App (öffentliches Profil, Ranglisten, öffentlicher Nutzername, für andere sichtbare Bilder und Challenges), soweit die App sie anbietet, sind Personen ab 16 Jahren vorbehalten.
+> (2) Das Alter wird nicht überprüft. Sie geben bei der Einrichtung Ihr Geburtsdatum an; es bleibt auf Ihrem Gerät (Einzelheiten in der Datenschutzerklärung). Der Anbieter ist berechtigt, die Nutzung öffentlicher Funktionen zu verweigern oder zu beenden, wenn begründete Zweifel an der Einhaltung der Altersgrenze bestehen.
+> (3) Das Premium-Abonnement (§ 5) ist ein entgeltlicher Vertrag. Personen unter 18 Jahren dürfen ihn nur mit Einwilligung ihrer gesetzlichen Vertreter abschließen (§§ 107 ff. BGB). Die Funktionen „Familienfreigabe“ und „Kaufanfrage“ (Ask to Buy) von Apple unterstützen dies.
+> (4) Die Nutzung setzt ein kompatibles Apple-Gerät, ein Betriebssystem in einer unterstützten Version sowie eine Internetverbindung für Cloud- und Coaching-Funktionen voraus.
+
+
+§ 5 – Preise, Premium-Abonnement und Premium-Codes
+Änderung: vollständig neu gefasst (Überschrift und alle Absätze).
+
+Bisher (Version 1.1):
+> § 5 Preise, kostenlose Nutzung und Premium-Zugang
+> (1) Der Dienst wird derzeit unentgeltlich bereitgestellt. Eine Zahlungspflicht entsteht durch die bloße Nutzung nicht.
+> (2) Bestimmte erweiterte Funktionen („Premium“) können über Freischaltcodes („Premium-Codes“) aktiviert werden. Die Einlösung eines gültigen Premium-Codes ist derzeit kostenlos und gewährt einen zeitlich befristeten Premium-Zugang; es handelt sich nicht um ein Abonnement, und es erfolgt keine automatische Verlängerung und keine automatische Abbuchung.
+> (3) Premium-Codes sind nicht übertragbar, nicht in bar auszahlbar und können bei missbräuchlicher Verwendung gesperrt werden.
+> (4) Der Anbieter behält sich vor, künftig kostenpflichtige Funktionen oder Abonnements einzuführen. Kostenpflichtige Leistungen werden erst nach gesonderter, transparenter Information und ausdrücklicher Zustimmung des Nutzers wirksam. Etwaige Zahlungen werden in diesem Fall über den Apple App Store abgewickelt; insoweit gelten zusätzlich die Bedingungen von Apple.
+
+Neu (Version 1.2):
+> § 5 Preise, Premium-Abonnement und Premium-Codes
+> (1) Das Anlegen eines Nutzerkontos und das Onboarding sind kostenlos. Die weitere Nutzung der App setzt danach einen aktiven Premium-Zugang voraus: ein Premium-Abonnement (Abs. 2 bis 4) oder einen zuvor eingelösten Premium-Code, solange dieser gilt (Abs. 5). Eine Zahlungspflicht entsteht nur durch den Kauf eines Premium-Abonnements.
+> (2) Das Premium-Abonnement wird in der App als Abonnement mit automatischer Verlängerung über den In-App-Kauf des Apple App Store angeboten, wahlweise mit einer Laufzeit von einem Monat („Premium monatlich“) oder einem Jahr („Premium jährlich“). Im deutschen App Store kostet es 7,99 € pro Monat bzw. 59,99 € pro Jahr, jeweils einschließlich der gesetzlichen Umsatzsteuer; in anderen Ländern gelten die dort angezeigten Preise. Preis, Laufzeit und Verlängerungszeitraum werden vor dem Kauf in der App und im Kaufdialog von Apple angezeigt. Ein kostenloser Probezeitraum oder ein Einführungsangebot wird derzeit nicht angeboten.
+> (3) Sie schließen den Kauf über Ihren Apple-Account ab; die Zahlung wird bei Bestätigung des Kaufs Ihrem Apple-Account belastet. Für Kauf, Zahlung, Rechnungsstellung und Erstattungen gelten die Bedingungen von Apple (insbesondere die Apple-Media-Services-Bedingungen); Erstattungen beantragen Sie bei Apple. Der Anbieter erhält von Apple keine Zahlungsmittel- oder Rechnungsdaten.
+> (4) Das Abonnement verlängert sich automatisch um die gewählte Laufzeit, wenn Sie es nicht mindestens 24 Stunden vor Ablauf des laufenden Zeitraums kündigen. Sie verwalten und kündigen es in den Einstellungen Ihres Geräts unter Ihrem Namen und dann „Abonnements“ (in der App auch über „Im App Store verwalten“). Nach einer Kündigung bleibt Premium bis zum Ende des bezahlten Zeitraums bestehen. Kann Apple eine Verlängerungszahlung nicht einziehen, bleibt Ihr Premium-Zugang während der von Apple gewährten Kulanzfrist (derzeit 16 Tage) bestehen, solange Apple die Zahlung erneut versucht; gelingt sie nicht, endet der Premium-Zugang. Die Löschung Ihres Kontos kündigt ein über den App Store abgeschlossenes Abonnement nicht; kündigen Sie es vorher.
+> (5) Bereits eingelöste Premium-Codes gelten bis zum Ende ihres jeweiligen Zeitraums fort; ihre Einlösung war kostenlos, sie verlängern sich nicht und lösen keine Zahlung aus. Premium-Codes sind nicht übertragbar, nicht in bar auszahlbar und können bei missbräuchlicher Verwendung gesperrt werden. Neue Premium-Codes können in der App derzeit nicht eingegeben werden; Rabatte werden über Angebotscodes von Apple gewährt, die im App Store eingelöst werden und für die die Bedingungen von Apple und die im Einlösedialog angezeigten Konditionen gelten.
+> (6) Ein Premium-Abonnement gehört zu dem Nutzerkonto, mit dem es gekauft wurde. Mit „Käufe wiederherstellen“ können Sie es in der App erneut zuordnen, wenn Sie mit diesem Nutzerkonto angemeldet sind.
+
+§ 7 – Gesundheitlicher Hinweis (Kasten)
+Änderung: neuer Produktname, sonst unverändert.
+
+Bisher (Version 1.1):
+> Wichtig: Pulse ist ein Wellness- und Fitness-Tool und kein Medizinprodukt. Der Dienst dient nicht der Diagnose, Behandlung, Heilung, Linderung oder Verhütung von Krankheiten und ersetzt keine ärztliche oder sonstige medizinische Beratung.
+
+Neu (Version 1.2):
+> Wichtig: Baseline ist ein Wellness- und Fitness-Tool und kein Medizinprodukt. Der Dienst dient nicht der Diagnose, Behandlung, Heilung, Linderung oder Verhütung von Krankheiten und ersetzt keine ärztliche oder sonstige medizinische Beratung.
+
+§ 9 Abs. 1 und 2 – Verfügbarkeit und Änderungen
+Änderung: Der Bezug auf einen „unentgeltlichen Dienst“ entfällt; die gesetzlichen Mängelrechte und § 327r BGB werden genannt.
+
+Bisher (Version 1.1):
+> (1) Der Anbieter bemüht sich um eine möglichst hohe Verfügbarkeit, schuldet für den unentgeltlichen Dienst jedoch keine bestimmte Verfügbarkeit. Wartungs-, Sicherheits- und Kapazitätsgründe sowie Störungen außerhalb des Einflussbereichs des Anbieters (z. B. bei eingebundenen Drittanbietern) können zu vorübergehenden Einschränkungen führen.
+> (2) Der Anbieter darf den Dienst weiterentwickeln und Funktionen ändern, ergänzen oder einstellen, soweit dies für den Nutzer zumutbar ist, insbesondere wenn ein triftiger Grund vorliegt (z. B. technische Weiterentwicklung, Sicherheit, Anpassung an Rechtsänderungen oder Änderungen bei eingebundenen Drittdiensten). Wesentliche Einschränkungen werden mit angemessenem Vorlauf angekündigt.
+
+Neu (Version 1.2):
+> (1) Der Anbieter bemüht sich um eine möglichst hohe Verfügbarkeit. Wartungs-, Sicherheits- und Kapazitätsgründe sowie Störungen außerhalb des Einflussbereichs des Anbieters (z. B. bei eingebundenen Drittanbietern) können zu vorübergehenden Einschränkungen führen. Ihre gesetzlichen Rechte bei Mängeln digitaler Produkte (§§ 327 ff. BGB) bleiben unberührt.
+> (2) Der Anbieter darf den Dienst weiterentwickeln und Funktionen ändern, ergänzen oder einstellen, soweit dies für den Nutzer zumutbar ist, insbesondere wenn ein triftiger Grund vorliegt (z. B. technische Weiterentwicklung, Sicherheit, Anpassung an Rechtsänderungen oder Änderungen bei eingebundenen Drittdiensten). Wesentliche Einschränkungen werden mit angemessenem Vorlauf angekündigt. Während eines laufenden Premium-Abonnements gelten für Änderungen zusätzlich die Voraussetzungen des § 327r BGB; beeinträchtigt eine Änderung Ihren Zugang oder die Nutzbarkeit mehr als nur unerheblich, werden Sie vorher klar und verständlich auf einem dauerhaften Datenträger informiert und können den Vertrag nach § 327r Abs. 3 BGB unentgeltlich beenden.
+
+§ 11 Abs. 4 – Bezug über den Apple App Store
+Änderung: neuer Absatz.
+
+Neu (Version 1.2):
+> (4) Ein Premium-Abonnement kaufen Sie über den In-App-Kauf des Apple App Store (§ 5 Abs. 2 bis 4). Apple wickelt dabei Kauf und Zahlung ab; den Premium-Zugang selbst stellt der Anbieter bereit.
+
+§ 13 – Vertragslaufzeit und Kündigung
+Änderung: Laufzeit und Kündigung des Premium-Abonnements ergänzt; eine ordentliche Kündigung durch den Anbieter wirkt nicht vor dem Ende eines bezahlten Zeitraums.
+
+Bisher (Version 1.1):
+> (1) Der Vertrag wird auf unbestimmte Zeit geschlossen.
+> (2) Sie können den Vertrag jederzeit ohne Frist kündigen, insbesondere durch Löschen Ihres Kontos in der App. Mit der Kontolöschung werden Ihre bei uns gespeicherten Daten nach Maßgabe der Datenschutzerklärung gelöscht.
+> (3) Der Anbieter kann den Vertrag mit einer Frist von 14 Tagen zum Monatsende in Textform (z. B. per E-Mail) kündigen. Das Recht zur Kündigung aus wichtigem Grund bleibt für beide Seiten unberührt.
+
+Neu (Version 1.2):
+> (1) Der Nutzungsvertrag wird auf unbestimmte Zeit geschlossen. Ein Premium-Abonnement hat die beim Kauf gewählte Laufzeit und verlängert sich nach § 5 Abs. 4.
+> (2) Sie können den Nutzungsvertrag jederzeit ohne Frist kündigen, insbesondere durch Löschen Ihres Kontos in der App. Mit der Kontolöschung werden Ihre bei uns gespeicherten Daten nach Maßgabe der Datenschutzerklärung gelöscht. Ein über den App Store abgeschlossenes Premium-Abonnement kündigen Sie gesondert bei Apple (§ 5 Abs. 4).
+> (3) Der Anbieter kann den Vertrag mit einer Frist von 14 Tagen zum Monatsende in Textform (z. B. per E-Mail) kündigen; läuft ein Premium-Abonnement, wird die Kündigung frühestens zum Ende des bereits bezahlten Zeitraums wirksam. Das Recht zur Kündigung aus wichtigem Grund bleibt für beide Seiten unberührt.
+
+§ 14 – Widerrufsrecht für Verbraucher
+Änderung: neuer Hinweis zum Kauf über Apple; „Folgen des Widerrufs“ ohne den Bezug auf einen unentgeltlichen Dienst; neuer Produktname im Muster-Widerrufsformular.
+
+Neu (Version 1.2):
+> Den Kauf eines Premium-Abonnements schließen Sie über den Apple App Store ab und bezahlen ihn dort; Widerruf und Erstattung dieses Kaufs richten sich nach den Bedingungen von Apple. Die folgende Widerrufsbelehrung betrifft den Nutzungsvertrag mit dem Anbieter.
+
+Bisher (Version 1.1):
+> Folgen des Widerrufs. Da der Dienst derzeit unentgeltlich bereitgestellt wird, entstehen Ihnen durch den Widerruf keine Zahlungs- oder Wertersatzpflichten. Wir stellen die Vertragserbringung ein und löschen Ihr Konto nach Maßgabe der Datenschutzerklärung.
+> Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über die Nutzung des Dienstes „Pulse“.
+
+Neu (Version 1.2):
+> Folgen des Widerrufs. Für den Nutzungsvertrag zahlen Sie dem Anbieter kein Entgelt; durch den Widerruf entstehen Ihnen daher uns gegenüber keine Zahlungs- oder Wertersatzpflichten. Wir stellen die Vertragserbringung ein und löschen Ihr Konto nach Maßgabe der Datenschutzerklärung. Ein über den App Store abgeschlossenes Premium-Abonnement wird dadurch nicht gekündigt (§ 5 Abs. 4).
+> Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über die Nutzung des Dienstes „Baseline“.
+
+§ 15 Abs. 3 – Änderungen dieser AGB
+Änderung: Verweis angepasst; auch eine Erhöhung von Entgelten braucht Ihre ausdrückliche Zustimmung.
+
+Bisher (Version 1.1):
+> (3) Widersprechen Sie, kann jede Partei den Vertrag kündigen; bis dahin gelten die bisherigen AGB fort. Änderungen wesentlicher Hauptleistungspflichten oder eine Einführung von Entgelten bedürfen stets Ihrer ausdrücklichen Zustimmung (§ 5 Abs. 4).
+
+Neu (Version 1.2):
+> (3) Widersprechen Sie, kann jede Partei den Vertrag kündigen; bis dahin gelten die bisherigen AGB fort. Änderungen wesentlicher Hauptleistungspflichten sowie die Einführung oder Erhöhung von Entgelten bedürfen stets Ihrer ausdrücklichen Zustimmung; ein Premium-Abonnement kommt nur durch Ihren Kauf zustande (§ 5).
+
+
+5. WO SIE DIE AGB FINDEN
+
+Die vollständigen AGB in der neuen Fassung: https://pulse-health.github.io/agb.html
+Die aktualisierte Datenschutzerklärung: https://pulse-health.github.io/datenschutz.html
+
+Bei Fragen erreichen Sie uns unter robin.juengerich@icloud.com.
+
+Mit freundlichen Grüßen
+Robin Jüngerich
+Dorfstraße 179, 24222 Schwentinental, Deutschland
+
+Diese Mitteilung wurde am {{SEND_DATE}} versandt.

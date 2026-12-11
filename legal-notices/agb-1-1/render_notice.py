@@ -21,6 +21,10 @@ OUT = HERE / "rendered"
 
 # Last commit that carries version 1.0 of agb.html / terms.html.
 V1_0_COMMIT = "acab1b0"
+# Last commit that carries version 1.1. Once the website moved on to version 1.2 (see ../agb-1-2/), the
+# "new" wording of this notice is read from here instead of from the live pages, so that --check keeps
+# verifying what version 1.1 said.
+V1_1_COMMIT = "ccafdd3"
 NOTICE_WEEKS = 6  # § 15 Abs. 2 AGB
 DELIVERY_LAG_DAYS = 1  # assume the e-mail is received the day after it is sent
 
@@ -81,9 +85,9 @@ def paragraphs(html_text):
     return parser.items
 
 
-def git_show(path):
+def git_show(path, commit=V1_0_COMMIT):
     try:
-        done = subprocess.run(["git", "show", f"{V1_0_COMMIT}:{path}"], cwd=SITE, check=True,
+        done = subprocess.run(["git", "show", f"{commit}:{path}"], cwd=SITE, check=True,
                               capture_output=True, text=True, encoding="utf-8")
         return done.stdout
     except (OSError, subprocess.CalledProcessError):
@@ -116,6 +120,11 @@ def check_notice(lang):
     problems, warnings = [], []
     text = (HERE / name).read_text(encoding="utf-8")
     new_paras = paragraphs((SITE / page).read_text(encoding="utf-8"))
+    if not any(re.search(r"\bVersion:? ?1\.1\b", p) for p in new_paras):
+        frozen = git_show(page, V1_1_COMMIT)
+        if frozen:
+            warnings.append(f"{page} is no longer version 1.1 (see ../agb-1-2/); checked against {V1_1_COMMIT}:{page}")
+            new_paras = paragraphs(frozen)
     old_html = git_show(page)
     old_paras = paragraphs(old_html) if old_html else None
     if old_paras is None:
