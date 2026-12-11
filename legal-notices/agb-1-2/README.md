@@ -1,8 +1,10 @@
-# AGB 1.2: notice to existing users (§ 15 Abs. 2 AGB) — DRAFT
+# AGB 1.2: notice to existing users (§ 15 Abs. 2 AGB), not yet sent
 
-**Draft, to be reviewed by counsel.** Prepared on 2026-11-21 by an AI assistant, which is not a lawyer; nothing here is legal
-advice. **Nothing has been sent, and version 1.2 is not published:** it exists only on the branch
-`legal/terms-1-2-2026-12-07` of this repository (draft pull request). Updated on 2026-12-07: § 4 no longer sets a minimum age of 16
+**Not reviewed by counsel.** Prepared on 2026-11-21 by an AI assistant, which is not a lawyer; nothing here is legal advice.
+**Version 1.2 of `agb.html` / `terms.html` has been published since 2026-12-11 at the owner's instruction, and nothing has been sent to
+existing users.** The three points that were marked for counsel in the pages until then are: whether the contract and the consents of
+persons under 16 are valid (§§ 107 ff. BGB, Art. 8 GDPR), Apple's role when selling in the App Store, and whether a separate withdrawal
+instruction by the provider is required for the Premium subscription. Updated on 2026-12-07: § 4 no longer sets a minimum age of 16
 (use under 16 is possible, public features are from 16, persons under 18 need their guardians' consent to subscribe), § 5 names the
 prices in the German App Store (7,99 EUR a month, 59,99 EUR a year) and Apple's 16-day grace period, and the notice quotes both.
 
@@ -50,9 +52,9 @@ actively at onboarding (§ 1 Abs. 4, § 3 Abs. 2).
 
 ## Before the iOS release with Premium
 
-1. Counsel reviews `agb.html` / `terms.html` 1.2 (open points are marked `[ANWALTLICH ZU PRÜFEN]` / `[TO BE REVIEWED BY COUNSEL]`
-   in the pages) and this notice. Remove the draft markers only then.
-2. Publish 1.2 on the website **before** the first build that sells Premium reaches users, so that new sign-ups accept 1.2.
+1. Counsel reviews `agb.html` / `terms.html` 1.2 (the three open points are listed above; the markers were taken out of the pages on
+   2026-12-11) and this notice.
+2. ~~Publish 1.2 on the website before the first build that sells Premium reaches users, so that new sign-ups accept 1.2.~~ Done on 2026-12-11.
 3. Decide with counsel how to treat existing users without Premium access: the current iOS build already shows them only the Premium
    page after onboarding, independent of any AGB change (`OnboardingStore.updateGateState()`).
 4. Then send this notice (one e-mail per person, full text in the body, Reply-To the provider's address, send log kept) and show the
