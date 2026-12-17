@@ -407,9 +407,8 @@
             <li><strong>Widgets and Apple Watch:</strong> widgets read data from the app&rsquo;s shared storage on your devices and
                 call no server. The Watch app sends nothing off the device: heart rate and the workout travel to your paired iPhone
                 over Apple&rsquo;s WatchConnectivity.</li>
-            <li><strong>Notifications</strong> are scheduled by your device, with one exception: the reminder before the
-                automatic deletion of your Premium food backup (Section 5d) is a push notification, delivered through Apple&rsquo;s
-                push service (Section 9). Baseline uses no other push service.</li>
+            <li><strong>Notifications</strong> are scheduled by your device; Baseline uses no push notification service on
+                iPhone.</li>
             <li><strong>Backups:</strong> like other app data, files on your device may be included in a backup of your iPhone that
                 Apple makes (iCloud or computer backup); we have no access to it. Sign-out and account deletion erase the files
                 from the device (Section 5).</li>
@@ -620,21 +619,18 @@
                 access, at that moment. During the 12 months you can still read and delete the backup, but new foods and changes
                 are no longer added to it; if you subscribe again in time, it carries on. The automatic deletion removes only the
                 copy on our servers; the foods on your own devices stay.</li>
-            <li><strong>Reminders:</strong> before the automatic deletion we remind you up to twice by push notification, 30 days
-                and 7 days before, if notifications are allowed for Baseline. The notification names no food and contains no
-                health data. It is delivered through Apple&rsquo;s push service (on Android: Google&rsquo;s), which receives the
-                push address of your device and the text of the notification (Section 9). To send it, our backend stores that
-                push address, issued by Apple or Google, with your account ID; it is deleted with your account.</li>
-            <li><strong>Deletion:</strong> at once on request: &ldquo;Delete my cloud copy&rdquo; in the app (in &ldquo;My
-                foods&rdquo;) erases all backed-up foods and photos, with or without an active subscription; you can also ask us
-                by email (Section 12). Deleting your account erases the backup too (Section 5). If you delete a single food, its
-                name, values and photo are removed from the backup at once; only a marker with the food&rsquo;s ID and the times
-                stays so that your other devices learn of the deletion, and it is removed automatically after 90 days. Deleted
-                data is removed from the live database at once; copies in database backups of the hosting provider, if it keeps
-                any, are not deleted individually and disappear when they expire.</li>
+            <li><strong>Deletion:</strong> in the app, &ldquo;Delete my cloud copy&rdquo; erases all backed-up foods and photos at
+                once (on iPhone under &ldquo;My foods&rdquo; when you add a food, with or without an active subscription; on
+                Android it is offered once your Premium has ended). You can also ask us by email (Section 12). Deleting your
+                account erases the backup too (Section 5). If you delete a single food, its name, values and photo are removed
+                from the backup at once; only a marker with the food&rsquo;s ID and the times stays so that your other devices
+                learn of the deletion. The marker holds no food data and is removed together with the rest of the backup (when you
+                delete the cloud copy or your account, or by the automatic deletion above). Deleted data is removed from the live
+                database at once; copies in database backups of the hosting provider, if it keeps any, are not deleted
+                individually and disappear when they expire.</li>
             <li><strong>Export:</strong> the data export (Section 10) contains your backed-up foods and their photo thumbnails.</li>
             <li><strong>Legal basis:</strong> performance of the contract (Art. 6(1)(b) GDPR): the backup is a Premium feature you
-                use, and the reminders belong to it. The app uploads only while your cloud consent is given (Section 5); where a
+                use. The app uploads only while your cloud consent is given (Section 5); where a
                 food name or photo does reveal something about your health, that consent (Art. 9(2)(a) GDPR) is the basis, as for
                 the rest of the cloud storage.</li>
         </ul>
@@ -921,14 +917,6 @@
                 <td>Apple&rsquo;s terms and privacy policy</td>
             </tr>
             <tr>
-                <td><strong>Apple Push Notification service</strong> (Apple) and, on Android, <strong>Firebase Cloud Messaging</strong> (Google)</td>
-                <td>Delivery of push notifications (platform service)</td>
-                <td>Apple&rsquo;s and Google&rsquo;s contracting entities for your country</td>
-                <td>Deliver the reminder before the automatic deletion of your food backup (Section 5d): they receive the push address of your device and the text of the notification, which names no food and contains no health data</td>
-                <td>N/A (platform service)</td>
-                <td>Apple&rsquo;s and Google&rsquo;s terms and privacy policies</td>
-            </tr>
-            <tr>
                 <td><strong>Supabase</strong> (legacy)</td>
                 <td>Data Processor (Art. 28), former backend host</td>
                 <td>🇪🇺 EU</td>
@@ -1039,9 +1027,8 @@
         </p>
         <p><strong>Changes in version 1.4 (December 17, 2026):</strong></p>
         <ul>
-            <li>New: Premium backup of your own foods and their photo thumbnails, with its retention (12 months after Premium ends, then automatic deletion), deletion on request and the reminders before the automatic deletion (Section 5d).</li>
-            <li>New: a push notification for those reminders, through Apple&rsquo;s push service (and Google&rsquo;s on Android); until now Baseline used no push service on iPhone (Sections 4g, 9).</li>
-            <li>Changed: account deletion (5) and data export (10) include the backed-up own foods; the list of recipients (9).</li>
+            <li>New: Premium backup of your own foods and their photo thumbnails, with its retention (12 months after Premium ends, then automatic deletion) and deletion (Section 5d).</li>
+            <li>Changed: account deletion (5) and data export (10) include the backed-up own foods; the description of Railway in the list of recipients (9).</li>
         </ul>
         <p><strong>Changes in version 1.3 (December 7, 2026):</strong></p>
         <ul>

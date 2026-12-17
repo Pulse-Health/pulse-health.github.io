@@ -425,9 +425,7 @@
             <li><strong>Widgets und Apple Watch:</strong> Widgets lesen Daten aus dem gemeinsamen Speicher der App auf Ihren Geräten
                 und rufen keinen Server auf. Die Watch-App sendet nichts vom Gerät: Herzfrequenz und Workout gehen über Apples
                 WatchConnectivity an Ihr gekoppeltes iPhone.</li>
-            <li><strong>Mitteilungen</strong> plant Ihr Gerät, mit einer Ausnahme: Die Erinnerung vor der automatischen Löschung
-                Ihrer Premium-Lebensmittel-Sicherung (Abschnitt 5d) ist eine Push-Mitteilung, die über Apples Push-Dienst
-                zugestellt wird (Abschnitt 9). Einen anderen Push-Dienst nutzt Baseline nicht.</li>
+            <li><strong>Mitteilungen</strong> plant Ihr Gerät; Baseline nutzt auf dem iPhone keinen Push-Dienst.</li>
             <li><strong>Backups:</strong> Wie andere App-Daten können Dateien auf Ihrem Gerät in einem Backup Ihres iPhones
                 enthalten sein, das Apple erstellt (iCloud- oder Computer-Backup); wir haben darauf keinen Zugriff. Abmelden und
                 Kontolöschung entfernen die Dateien vom Gerät (Abschnitt 5).</li>
@@ -651,24 +649,20 @@
                 löschen, neue Lebensmittel und Änderungen werden ihr aber nicht mehr hinzugefügt; abonnieren Sie rechtzeitig
                 wieder, geht es dort weiter. Die automatische Löschung entfernt nur die Kopie auf unseren Servern; die
                 Lebensmittel auf Ihren eigenen Geräten bleiben.</li>
-            <li><strong>Erinnerungen:</strong> Vor der automatischen Löschung erinnern wir Sie höchstens zweimal per
-                Push-Mitteilung, 30 und 7 Tage vorher, wenn Mitteilungen für Baseline erlaubt sind. Die Mitteilung nennt kein
-                Lebensmittel und enthält keine Gesundheitsdaten. Zugestellt wird sie über den Push-Dienst von Apple (unter Android:
-                von Google), der die Push-Adresse Ihres Geräts und den Text der Mitteilung erhält (Abschnitt 9). Um sie zu
-                senden, speichert unser Backend diese von Apple oder Google ausgegebene Push-Adresse mit Ihrer Konto-ID; sie wird
-                mit Ihrem Konto gelöscht.</li>
-            <li><strong>Löschung:</strong> sofort auf Ihren Wunsch: &bdquo;Meine Cloud-Kopie löschen&ldquo; in der App (unter
-                &bdquo;Meine Lebensmittel&ldquo;) löscht alle gesicherten Lebensmittel und Fotos, mit oder ohne aktives Abonnement;
-                Sie können uns auch per E-Mail darum bitten (Abschnitt 12). Auch die Kontolöschung löscht die Sicherung
-                (Abschnitt 5). Löschen Sie ein einzelnes Lebensmittel, werden Name, Werte und Foto sofort aus der Sicherung
-                entfernt; nur eine Markierung mit der Kennung des Lebensmittels und den Zeitpunkten bleibt, damit Ihre anderen
-                Geräte von der Löschung erfahren, und wird nach 90 Tagen automatisch entfernt. Gelöschte Daten werden sofort aus
-                der laufenden Datenbank entfernt; Kopien in Datenbank-Backups des Hosting-Anbieters, falls er welche führt, werden
-                nicht einzeln gelöscht und verschwinden mit deren Ablauf.</li>
+            <li><strong>Löschung:</strong> In der App löscht &bdquo;Meine Cloud-Kopie löschen&ldquo; sofort alle gesicherten
+                Lebensmittel und Fotos (auf dem iPhone unter &bdquo;Meine Lebensmittel&ldquo; beim Hinzufügen eines Lebensmittels,
+                mit oder ohne aktives Abonnement; unter Android wird es angeboten, sobald Ihr Premium beendet ist). Sie können uns
+                auch per E-Mail darum bitten (Abschnitt 12). Auch die Kontolöschung löscht die Sicherung (Abschnitt 5). Löschen
+                Sie ein einzelnes Lebensmittel, werden Name, Werte und Foto sofort aus der Sicherung entfernt; nur eine Markierung
+                mit der Kennung des Lebensmittels und den Zeitpunkten bleibt, damit Ihre anderen Geräte von der Löschung erfahren.
+                Die Markierung enthält keine Lebensmitteldaten und wird zusammen mit der übrigen Sicherung entfernt (wenn Sie die
+                Cloud-Kopie oder Ihr Konto löschen oder mit der oben genannten automatischen Löschung). Gelöschte Daten werden
+                sofort aus der laufenden Datenbank entfernt; Kopien in Datenbank-Backups des Hosting-Anbieters, falls er welche
+                führt, werden nicht einzeln gelöscht und verschwinden mit deren Ablauf.</li>
             <li><strong>Export:</strong> Der Datenexport (Abschnitt 10) enthält Ihre gesicherten Lebensmittel und deren
                 Foto-Vorschauen.</li>
             <li><strong>Rechtsgrundlage:</strong> Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO): Die Sicherung ist eine
-                Premium-Funktion, die Sie nutzen, und die Erinnerungen gehören dazu. Die App lädt nur hoch, solange Ihre
+                Premium-Funktion, die Sie nutzen. Die App lädt nur hoch, solange Ihre
                 Cloud-Einwilligung besteht (Abschnitt 5); wo ein Lebensmittelname oder ein Foto doch etwas über Ihre Gesundheit
                 verrät, ist diese Einwilligung (Art. 9 Abs. 2 lit. a DSGVO) die Grundlage, wie für die übrige Cloud-Speicherung.</li>
         </ul>
@@ -969,14 +963,6 @@
                 <td>Apples Bedingungen und Datenschutzerklärung</td>
             </tr>
             <tr>
-                <td><strong>Apple Push Notification Service</strong> (Apple) und, unter Android, <strong>Firebase Cloud Messaging</strong> (Google)</td>
-                <td>Zustellung von Push-Mitteilungen (Plattformdienst)</td>
-                <td>Apples und Googles Vertragsparteien für Ihr Land</td>
-                <td>Stellen die Erinnerung vor der automatischen Löschung Ihrer Lebensmittel-Sicherung zu (Abschnitt 5d): Sie erhalten die Push-Adresse Ihres Geräts und den Text der Mitteilung, der kein Lebensmittel nennt und keine Gesundheitsdaten enthält</td>
-                <td>N/A (Plattformdienst)</td>
-                <td>Bedingungen und Datenschutzerklärungen von Apple und Google</td>
-            </tr>
-            <tr>
                 <td><strong>Supabase</strong> (Altbestand)</td>
                 <td>Auftragsverarbeiter (Art. 28), früherer Backend-Host</td>
                 <td>🇪🇺 EU</td>
@@ -1088,9 +1074,8 @@
         </p>
         <p><strong>Änderungen in Version 1.4 (17. Dezember 2026):</strong></p>
         <ul>
-            <li>Neu: Premium-Sicherung Ihrer eigenen Lebensmittel und ihrer Foto-Vorschauen, mit Aufbewahrung (12 Monate nach dem Ende von Premium, danach automatische Löschung), Löschung auf Wunsch und den Erinnerungen vor der automatischen Löschung (Abschnitt 5d).</li>
-            <li>Neu: eine Push-Mitteilung für diese Erinnerungen über Apples Push-Dienst (unter Android über Googles); bisher nutzte Baseline auf dem iPhone keinen Push-Dienst (Abschnitte 4g, 9).</li>
-            <li>Geändert: Kontolöschung (5) und Datenexport (10) umfassen die gesicherten eigenen Lebensmittel; die Liste der Empfänger (9).</li>
+            <li>Neu: Premium-Sicherung Ihrer eigenen Lebensmittel und ihrer Foto-Vorschauen, mit Aufbewahrung (12 Monate nach dem Ende von Premium, danach automatische Löschung) und Löschung (Abschnitt 5d).</li>
+            <li>Geändert: Kontolöschung (5) und Datenexport (10) umfassen die gesicherten eigenen Lebensmittel; die Beschreibung von Railway in der Liste der Empfänger (9).</li>
         </ul>
         <p><strong>Änderungen in Version 1.3 (7. Dezember 2026):</strong></p>
         <ul>
