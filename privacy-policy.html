@@ -64,7 +64,7 @@
         <h1>Privacy Policy</h1>
 
         <div class="meta">
-            <strong>Effective Date:</strong> June 23, 2026 &middot; <strong>Last updated:</strong> December 7, 2026<br>
+            <strong>Effective Date:</strong> June 23, 2026 &middot; <strong>Last updated:</strong> December 17, 2026<br>
             <strong>Language:</strong> English | <a href="datenschutz.html">Deutsch</a><br>
             <strong>See also:</strong> <a href="terms.html">Terms of Service</a> · <a href="impressum.html">Impressum</a> · <a href="support.html">Support</a> · <a href="datenschutz-einfach.html">Plain-language summary (German)</a>
         </div>
@@ -138,7 +138,13 @@
                 <td>Explicit consent to cloud storage (Art. 9(2)(a) GDPR)</td>
             </tr>
             <tr>
-                <td>Food / nutrition logs; runs and rides with their routes; body weight; cycle entries</td>
+                <td>Your own foods and their photo thumbnails (Premium backup)</td>
+                <td>You provide</td>
+                <td>Railway (🇪🇺 EU, Amsterdam), only with Premium and while the cloud consent is given</td>
+                <td>Performance of contract (Art. 6(1)(b) GDPR) &mdash; see Section 5d</td>
+            </tr>
+            <tr>
+                <td>Food / nutrition logs (what you ate and when); runs and rides with their routes; body weight; cycle entries</td>
                 <td>You provide; Apple Health; your device&rsquo;s sensors</td>
                 <td>Stay on your device</td>
                 <td>Contract; explicit consent for cycle data (Art. 9(2)(a) GDPR) &mdash; see Sections 4d to 4f</td>
@@ -401,8 +407,9 @@
             <li><strong>Widgets and Apple Watch:</strong> widgets read data from the app&rsquo;s shared storage on your devices and
                 call no server. The Watch app sends nothing off the device: heart rate and the workout travel to your paired iPhone
                 over Apple&rsquo;s WatchConnectivity.</li>
-            <li><strong>Notifications</strong> are scheduled by your device; Baseline uses no push notification service on
-                iPhone.</li>
+            <li><strong>Notifications</strong> are scheduled by your device, with one exception: the reminder before the
+                automatic deletion of your Premium food backup (Section 5d) is a push notification, delivered through Apple&rsquo;s
+                push service (Section 9). Baseline uses no other push service.</li>
             <li><strong>Backups:</strong> like other app data, files on your device may be included in a backup of your iPhone that
                 Apple makes (iCloud or computer backup); we have no access to it. Sign-out and account deletion erase the files
                 from the device (Section 5).</li>
@@ -435,11 +442,12 @@
             <li>if you use AI Coaching: your <strong>chat messages</strong>, the results of the tools the coach used for an answer
                 (summaries computed on your device), ratings of coach answers (thumbs up or down, optionally one of five fixed
                 reasons, no free text) and the health analysis summaries computed on your device;</li>
-            <li>a copy of your cookbook recipes.</li>
+            <li>a copy of your cookbook recipes;</li>
+            <li>with Premium, your own foods and one small photo of each (Section 5d).</li>
         </ul>
         <p>
             Some of this is special-category health data, processed on the basis of your explicit consent to cloud storage
-            (Art. 9(2)(a) GDPR). <strong>Nutrition logs, runs and rides, body weigh-ins, cycle and medication entries, clinical
+            (Art. 9(2)(a) GDPR). <strong>Nutrition logs (what you ate and when), runs and rides, body weigh-ins, cycle and medication entries, clinical
             records and your date of birth are not stored on our servers; your height, weight and sex stay on the device and
             leave it only with an AI request (Section 7).</strong> Reference data that is the same
             for everyone (the exercise and medication catalogues, plan templates, the recipe library) is read from the same backend
@@ -465,11 +473,12 @@
             the IP address to limit request rates; this is held in memory only.
         </p>
         <p id="account-deletion">
-            <strong>Retention and deletion:</strong> Your data is stored at Railway until you delete it or your account. You can
+            <strong>Retention and deletion:</strong> Your data is stored at Railway until you delete it or your account (the backup of your own foods is also deleted
+            automatically 12 months after your Premium ends, Section 5d). You can
             delete your account in the app under Profile &rarr; your name at the top (Account) &rarr; Delete account. The app then
             (1) asks our billing service to delete its records of you (it cannot end an App Store subscription, see
             Section 5b), (2) deletes all data linked to your account at Railway &mdash; profile, onboarding answers, workout data,
-            chats and tool results, ratings, cookbook copies, doctor shares, import samples, Premium access and redemption records,
+            chats and tool results, ratings, cookbook copies, backed-up own foods and their photo thumbnails, doctor shares, import samples, Premium access and redemption records,
             AI usage and error logs and, once it has been created, garden data &mdash; (3) deletes your sign-in account at Clerk
             (Section 6) and (4) erases the app&rsquo;s data from your device and signs you out. If a step fails, the app stops and
             tells you. Signing out alone erases this account&rsquo;s data from the device but leaves the server data. &ldquo;Delete
@@ -578,6 +587,56 @@
                 withdraw the consent or delete your account; expired copies are removed by clean-up routines that run when shares are
                 created or opened, one to seven days after expiry.</li>
             <li><strong>Legal basis:</strong> explicit consent (Art. 9(2)(a) GDPR), withdrawable at any time.</li>
+        </ul>
+
+        <h2 id="food-backup">5d. Premium Backup of Your Own Foods</h2>
+        <p>
+            With Premium, Baseline backs up the foods you created yourself (for example a recipe you cook or a product without a
+            barcode) and one small photo of each, so that they are also there on a new phone or another device of yours. Your
+            nutrition log (what you ate and when), your recents and favourites and the food databases (Section 8) are not part of
+            it and stay on your device.
+        </p>
+        <ul>
+            <li><strong>What is stored:</strong> for each own food its name, brand, serving size, calories, protein, carbohydrates,
+                fat and the other nutrition values you entered, any allergen tags or ingredients text you entered, and a source
+                marker; if you added one, a photo thumbnail (a JPEG that the app makes at most 128 pixels on the longer side);
+                and the times of the last edit, of a deletion and of the last sync. All of it is linked to your account ID. The
+                photo shows whatever you photographed (for example a label or a plate), so photograph only what you want stored.
+                Our backend removes location, camera data (Exif) and comments from the thumbnail before it stores it; the
+                full-size original is not uploaded.</li>
+            <li><strong>Conditions:</strong> only an active Premium access (a subscription or a code) lets you add or change foods
+                in the backup, and the app uploads only while the cloud consent (Section 5) is given. Stopping the cloud sync
+                under Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent stops the backup; it does not delete what is
+                already stored (see Deletion).</li>
+            <li><strong>Where and who can read it:</strong> at Railway in the EU (Amsterdam); Section 5 names the provider, the
+                transfer and the status of the processing agreement. Signed in with your account, only you can read your backup
+                (each account has access to its own rows only). For operating the service, we and our hosting provider have
+                technical access to the database. Clerk, which signs you in, never receives your foods.</li>
+            <li><strong>No other use:</strong> the backup is not used for tracking or advertising, not sold, not passed on to
+                anyone besides our hosting provider and not part of a doctor share (Section 5c). It is not sent to any AI
+                provider: the AI coach does not read it and the photos are never analysed.</li>
+            <li><strong>How long:</strong> while your Premium is active and for 12 months after it ends; then it is deleted
+                automatically, with all photos. Premium ends with the paid period or, after a refund or another withdrawal of
+                access, at that moment. During the 12 months you can still read and delete the backup, but new foods and changes
+                are no longer added to it; if you subscribe again in time, it carries on. The automatic deletion removes only the
+                copy on our servers; the foods on your own devices stay.</li>
+            <li><strong>Reminders:</strong> before the automatic deletion we remind you up to twice by push notification, 30 days
+                and 7 days before, if notifications are allowed for Baseline. The notification names no food and contains no
+                health data. It is delivered through Apple&rsquo;s push service (on Android: Google&rsquo;s), which receives the
+                push address of your device and the text of the notification (Section 9). To send it, our backend stores that
+                push address, issued by Apple or Google, with your account ID; it is deleted with your account.</li>
+            <li><strong>Deletion:</strong> at once on request: &ldquo;Delete my cloud copy&rdquo; in the app (in &ldquo;My
+                foods&rdquo;) erases all backed-up foods and photos, with or without an active subscription; you can also ask us
+                by email (Section 12). Deleting your account erases the backup too (Section 5). If you delete a single food, its
+                name, values and photo are removed from the backup at once; only a marker with the food&rsquo;s ID and the times
+                stays so that your other devices learn of the deletion, and it is removed automatically after 90 days. Deleted
+                data is removed from the live database at once; copies in database backups of the hosting provider, if it keeps
+                any, are not deleted individually and disappear when they expire.</li>
+            <li><strong>Export:</strong> the data export (Section 10) contains your backed-up foods and their photo thumbnails.</li>
+            <li><strong>Legal basis:</strong> performance of the contract (Art. 6(1)(b) GDPR): the backup is a Premium feature you
+                use, and the reminders belong to it. The app uploads only while your cloud consent is given (Section 5); where a
+                food name or photo does reveal something about your health, that consent (Art. 9(2)(a) GDPR) is the basis, as for
+                the rest of the cloud storage.</li>
         </ul>
 
         <h2>6. Clerk Authentication</h2>
@@ -817,7 +876,7 @@
                 <td><strong>Railway</strong> (Railway Corporation)</td>
                 <td>Data Processor (Art. 28)</td>
                 <td>🇪🇺 EU (Amsterdam, Netherlands); company based in 🇺🇸 USA</td>
-                <td>Database, API gateway and AI relay, billing service and web service: store your account data and coaching data (nutrition logs stay on-device)</td>
+                <td>Database, API gateway and AI relay, billing service and web service: store your account data and coaching data and, with Premium, the backup of your own foods (nutrition logs stay on-device)</td>
                 <td>⏳ DPA pending</td>
                 <td>SCC intended</td>
             </tr>
@@ -860,6 +919,14 @@
                 <td>In-App Purchase of Premium, payment, refunds; sends signed purchase messages to our billing service</td>
                 <td>N/A (own responsibility)</td>
                 <td>Apple&rsquo;s terms and privacy policy</td>
+            </tr>
+            <tr>
+                <td><strong>Apple Push Notification service</strong> (Apple) and, on Android, <strong>Firebase Cloud Messaging</strong> (Google)</td>
+                <td>Delivery of push notifications (platform service)</td>
+                <td>Apple&rsquo;s and Google&rsquo;s contracting entities for your country</td>
+                <td>Deliver the reminder before the automatic deletion of your food backup (Section 5d): they receive the push address of your device and the text of the notification, which names no food and contains no health data</td>
+                <td>N/A (platform service)</td>
+                <td>Apple&rsquo;s and Google&rsquo;s terms and privacy policies</td>
             </tr>
             <tr>
                 <td><strong>Supabase</strong> (legacy)</td>
@@ -914,7 +981,7 @@
         <ul>
             <li><strong>Right to Access (Art. 15):</strong> request your data</li>
             <li><strong>Right to Delete (Art. 17):</strong> delete your account and all data linked to it in the app (Section 5; for the anonymous entries see Section 5a)</li>
-            <li><strong>Right to Data Portability (Art. 20):</strong> export your data in the app (Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent &rarr; Export my data). The export contains your onboarding answers, chats and tool results, strength sessions and your own templates, product-tour state, Premium status and code redemptions, doctor shares and ratings of coach answers. Further data (for example cookbook recipes, workout summaries, billing-service data, operational logs) is available on request.</li>
+            <li><strong>Right to Data Portability (Art. 20):</strong> export your data in the app (Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent &rarr; Export my data). The export contains your onboarding answers, chats and tool results, strength sessions and your own templates, product-tour state, Premium status and code redemptions, doctor shares, ratings of coach answers and your backed-up own foods with their photo thumbnails. Further data (for example cookbook recipes, workout summaries, billing-service data, operational logs) is available on request.</li>
             <li><strong>Right to Rectification (Art. 16):</strong> edit your data</li>
             <li><strong>Right to Object (Art. 21):</strong> object to processing</li>
             <li><strong>Right to Restriction of Processing (Art. 18):</strong> ask that the processing of your data is restricted, e.g. while we check its accuracy</li>
@@ -970,6 +1037,12 @@
             Changes take effect immediately upon publication on this page.
             The last update date is shown above.
         </p>
+        <p><strong>Changes in version 1.4 (December 17, 2026):</strong></p>
+        <ul>
+            <li>New: Premium backup of your own foods and their photo thumbnails, with its retention (12 months after Premium ends, then automatic deletion), deletion on request and the reminders before the automatic deletion (Section 5d).</li>
+            <li>New: a push notification for those reminders, through Apple&rsquo;s push service (and Google&rsquo;s on Android); until now Baseline used no push service on iPhone (Sections 4g, 9).</li>
+            <li>Changed: account deletion (5) and data export (10) include the backed-up own foods; the list of recipients (9).</li>
+        </ul>
         <p><strong>Changes in version 1.3 (December 7, 2026):</strong></p>
         <ul>
             <li>New product name Baseline; age and public features (Section 2a).</li>
@@ -981,8 +1054,8 @@
 
         <hr style="margin: 40px 0;">
         <p style="text-align: center; color: #6b6b6b; font-size: 12px;">
-            Last Updated: December 7, 2026<br>
-            Version 1.3
+            Last Updated: December 17, 2026<br>
+            Version 1.4
         </p>
     </div>
     <script src="site.js"></script>

@@ -27,7 +27,7 @@
 <body>
 
 <h1>Wie Baseline mit deinen Daten umgeht</h1>
-<p class="subtitle">Kurzfassung in einfacher Sprache &middot; Stand 7. Dezember 2026 (Version 1.3) &middot; Baseline hieß früher &bdquo;Pulse&ldquo;</p>
+<p class="subtitle">Kurzfassung in einfacher Sprache &middot; Stand 17. Dezember 2026 (Version 1.4) &middot; Baseline hieß früher &bdquo;Pulse&ldquo;</p>
 
 <div class="tldr">
   <b>Das Wichtigste zuerst:</b>
@@ -37,6 +37,7 @@
     <li><b>KI-Coaching ist freiwillig</b> und standardmäßig aus. Ohne KI-Coaching läuft die App normal weiter &ndash; nur der Chat mit dem Coach, KI-Pläne und KI-Schätzungen sind dann gesperrt.</li>
     <li>Aktivierst du KI-Coaching, gehen ausgewählte Angaben an <b>Anbieter in Frankreich</b> (Eden AI &rarr; Mistral AI) &ndash; an keinen KI-Anbieter außerhalb der EU &ndash;, und dein Name wird vorher durch einen Platzhalter ersetzt.</li>
     <li><b>Premium</b> kaufst du bei Apple. Apple wickelt die Zahlung ab; wir sehen keine Zahlungsdaten.</li>
+    <li>Mit Premium sicherst du auch deine <b>selbst angelegten Lebensmittel</b> (mit kleiner Foto-Vorschau) auf dem EU-Server; 12 Monate nach dem Ende von Premium werden sie dort automatisch gelöscht.</li>
     <li>Baseline kann auch <b>unter 16</b> genutzt werden. Öffentliche Funktionen (öffentliches Profil, Ranglisten, Challenges) gibt es erst ab 16 &ndash; und in der aktuellen Version noch gar nicht.</li>
     <li>Du kannst jederzeit alles einsehen, exportieren oder löschen. <b>Wichtig:</b> Das Löschen deines Kontos kündigt ein App-Store-Abo nicht &ndash; das kündigst du in den iPhone-Einstellungen unter deinem Namen &rarr; Abonnements.</li>
   </ul>
@@ -49,6 +50,7 @@
   <tr><td>Ernährungs-Logs, Körpergewicht, Zyklus, Koffein/Alkohol/Wasser/Medikamente, Läufe &amp; Routen</td><td>Nur dein iPhone</td><td class="no">Nein</td></tr>
   <tr><td>Befunde aus Apple Health (optional)</td><td>Nur dein iPhone &ndash; es sei denn, du teilst ausgewählte Werte bewusst per Link mit einer Ärztin oder einem Arzt</td><td class="no">Nur auf deinen Wunsch</td></tr>
   <tr><td>Trainingshistorie &amp; Profil (Name, Ziele, Antworten aus der Einrichtung)</td><td>EU-Server bei Railway (Amsterdam)</td><td class="yes">Ja</td></tr>
+  <tr><td>Eigene Lebensmittel mit kleiner Foto-Vorschau (Premium-Sicherung)</td><td>EU-Server bei Railway (Amsterdam) &ndash; nur mit Premium</td><td class="yes">Ja, nur mit Premium</td></tr>
   <tr><td>Chat-Verlauf &amp; Gesundheits-Zusammenfassungen</td><td>EU-Server bei Railway &ndash; nur wenn KI-Coaching an ist</td><td class="yes">Ja, nur mit KI an</td></tr>
   <tr><td>KI-Anfrage (Alter, Geschlecht, Größe, Gewicht, deine Frage, ggf. Fotos und Dateien)</td><td>KI-Anbieter in Frankreich &ndash; nur wenn KI-Coaching an ist; Fotos und Dateien speichern wir nicht</td><td class="yes">Ja, nur mit KI an, an keinen KI-Anbieter außerhalb der EU</td></tr>
   <tr><td>Login (E-Mail, Name, Apple-/Google-/Facebook-Kennung)</td><td>Anmeldedienst Clerk, USA</td><td class="yes">Ja</td></tr>
@@ -92,6 +94,17 @@
         </p>
 
 <p>
+            <b>Eigene Lebensmittel sichern (Premium):</b> Lebensmittel, die du selbst angelegt hast, und ein kleines Foto dazu
+            (höchstens 128 Pixel, ohne Standort- und Kameradaten) sichert Baseline mit Premium auf dem EU-Server, damit sie auch auf
+            einem neuen Handy da sind. Was du gegessen hast (dein Ernährungs-Log), gehört nicht dazu und bleibt auf deinem iPhone.
+            Nur du kannst die Sicherung lesen; an eine KI, an Werbung oder an andere geht sie nicht. Sie bleibt, solange du Premium
+            hast, und 12 Monate danach &ndash; dann wird sie automatisch gelöscht. Vorher erinnern wir dich höchstens zweimal per
+            Push-Mitteilung (30 und 7 Tage vorher), wenn du Mitteilungen erlaubt hast. Du kannst sie jederzeit sofort löschen
+            (&bdquo;Meine Cloud-Kopie löschen&ldquo;); auch das Löschen deines Kontos entfernt sie. Die Lebensmittel auf deinem Gerät
+            bleiben immer.
+        </p>
+
+<p>
             <b>Mit einer Ärztin oder einem Arzt teilen (optional):</b> Du kannst ausgewählte Befund-Werte über einen Link teilen
             (1, 7 oder 30 Tage gültig, ohne deinen Namen). Wer den Link hat, kann sie ohne Anmeldung sehen, bis er abläuft oder du
             ihn beendest &ndash; gib ihn also nur an die richtige Person weiter.
@@ -107,7 +120,7 @@
 <h2>Deine Rechte</h2>
 <ul class="rights">
   <li><b>Einsehen:</b> Du kannst jederzeit anfordern, welche Daten über dich gespeichert sind.</li>
-  <li><b>Exportieren:</b> In der App unter Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung &rarr; &bdquo;Meine Daten exportieren&ldquo;. Weitere Daten bekommst du auf Anfrage.</li>
+  <li><b>Exportieren:</b> In der App unter Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung &rarr; &bdquo;Meine Daten exportieren&ldquo;; auch deine gesicherten eigenen Lebensmittel sind dabei. Weitere Daten bekommst du auf Anfrage.</li>
   <li><b>Berichtigen:</b> Du kannst falsche Angaben korrigieren lassen.</li>
   <li><b>Löschen:</b> In der App unter Profil &rarr; dein Name ganz oben &rarr; Konto &rarr; &bdquo;Konto löschen&ldquo;. Das entfernt alle mit deinem Konto verknüpften Server-Daten und dein Anmeldekonto. Ein App-Store-Abo kündigst du vorher selbst in den iPhone-Einstellungen.</li>
   <li><b>Widersprechen &amp; einschränken:</b> Du kannst einzelnen Verarbeitungen widersprechen oder sie einschränken lassen.</li>
