@@ -162,7 +162,7 @@
             <tr>
                 <td>Koffein-, Alkohol-, Wasser- &amp; Medikationsprotokoll</td>
                 <td>Von Ihnen eingegeben</td>
-                <td>Bleibt auf Ihrem Gerät (Medikation in einer gesondert geschützten Datei, vom Backup ausgenommen, beim Abmelden gelöscht)</td>
+                <td>Bleibt auf Ihrem Gerät (Medikation in einer gesondert geschützten Datei, vom Backup ausgenommen, beim Abmelden gelöscht; auf Android zieht sie beim direkten Umzug auf ein neues Handy mit, Abschnitt 4g)</td>
                 <td>Ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO); nur eine Tagessumme (und, mit gesonderter Einwilligung, Wirkstoffklassen) kann den KI-Coach erreichen</td>
             </tr>
             <tr>
@@ -236,6 +236,18 @@
                 <td>Von Ihnen eingegeben (Lebensmittelsuche oder Barcode-Scan)</td>
                 <td>Unser eigener Lebensmittel-Katalog bei Railway (🇪🇺 EU, Amsterdam), ab App-Version 2.1. Nur wenn er nicht antworten kann, und in älteren App-Versionen immer: USDA FoodData Central (🇺🇸 USA) &amp; Open Food Facts (🇪🇺 EU)</td>
                 <td>Vertragserfüllung / berechtigtes Interesse (Art. 6 Abs. 1 lit. b/f DSGVO) &mdash; siehe Abschnitt 8</td>
+            </tr>
+            <tr>
+                <td>Kalendereinträge zu Auszeit und Krankheit (Tage, Art, freiwillige Notiz)</td>
+                <td>Von Ihnen eingetragen</td>
+                <td>Bleiben auf Ihrem Gerät; Tage und Art, nie die Notiz, erreichen den KI-Coach, wenn KI-Coaching an ist</td>
+                <td>Für das, was der Coach erhält, Ihre Einwilligung in das KI-Coaching (Art. 9 Abs. 2 lit. a DSGVO) &mdash; siehe Abschnitte 4g und 7</td>
+            </tr>
+            <tr>
+                <td>Widerruf des Vertrags in der App: Name, E-Mail-Adresse, Zeitpunkt, Käufe</td>
+                <td>Von Ihnen erklärt; die Käufe stammen aus unseren Abrechnungsdaten</td>
+                <td>Railway (🇪🇺 EU, Amsterdam); bleibt nach der Kontolöschung gespeichert</td>
+                <td>Rechtliche Verpflichtung und berechtigtes Interesse (Art. 6 Abs. 1 lit. c und f DSGVO) &mdash; siehe Abschnitt 5e</td>
             </tr>
         </table>
 
@@ -445,6 +457,10 @@
             <li><strong>Sprachdiktat</strong> im Coach-Chat nutzt ausschließlich die Spracherkennung auf dem Gerät; die App startet
                 es nicht, wenn für die Sprache kein Modell auf dem Gerät vorhanden ist. Das Audio wird nicht gespeichert; der
                 entstehende Text wird wie getippter Text verwendet.</li>
+            <li><strong>Auszeit und Krankheit im Kalender:</strong> Sie können Tage als Auszeit oder Krankheit markieren, auf Wunsch
+                mit einer Notiz. Die Einträge werden nur auf Ihrem Gerät gespeichert (auf dem iPhone vom Backup ausgenommen). Ist
+                KI-Coaching an, erhält der Coach Art und Tage, nie die Notiz (Abschnitt 7). Im Datenexport sind sie mit Notizen
+                enthalten (Abschnitt 10).</li>
             <li><strong>Widgets und Apple Watch:</strong> Widgets lesen Daten aus dem gemeinsamen Speicher der App auf Ihren Geräten
                 und rufen keinen Server auf. Die Watch-App sendet nichts vom Gerät: Herzfrequenz und Workout gehen über Apples
                 WatchConnectivity an Ihr gekoppeltes iPhone.</li>
@@ -454,6 +470,17 @@
                 enthalten sein, das Apple erstellt (iCloud- oder Computer-Backup); wir haben darauf keinen Zugriff. Auf Android sind
                 die Daten der App vom Google-Backup ausgenommen. Abmelden und Kontolöschung entfernen die Dateien vom Gerät
                 (Abschnitt 5).</li>
+            <li id="phone-transfer"><strong>Umzug auf ein neues Android-Handy:</strong> Nutzen Sie beim Einrichten eines neuen Handys
+                die direkte Übertragung von Android (Kabel oder WLAN, ab Android 12), ziehen Ihr Tagebuch und Ihre Einstellungen
+                unmittelbar vom alten auf das neue Handy um: Ernährungs-Log, Kochbuch und Rezeptbilder, Krafttrainingsdaten, Pläne,
+                das Protokoll zu Koffein, Alkohol, Wasser und Medikamenten, Medikationsliste, Ziele, Kalendereinträge, Tagesnotizen,
+                von Hand eingetragene Aktivitäten, Wochenberichte, Läufe und Radfahrten mit Routen, Garten, Erfolge sowie Ihre
+                Einstellungen, einschließlich Profil und eingetragener Einschränkungen. Nicht übertragen werden: Ihre Anmeldung und
+                Ihre Einwilligung in das KI-Coaching (Sie melden sich neu an und werden erneut gefragt), Coach-Chats und das Gedächtnis
+                des Coaches, medizinische Befunde, noch nicht ausgeführte Schreibvorgänge nach Health Connect, Zwischenspeicher,
+                Diagnosedaten und Einstellungen, die zu einem Gerät gehören (Uhr, Widgets, geplante Erinnerungen,
+                Berechtigungsschalter). Baseline sendet nichts davon an unsere Server. Unter Android 11 und älter wird nichts
+                übertragen.</li>
         </ul>
 
         <h2 id="garden">4h. Der Garten (Vorschau)</h2>
@@ -594,7 +621,8 @@
         </p>
         <p id="account-deletion">
             <strong>Aufbewahrung und Löschung:</strong> Ihre Daten werden bei Railway gespeichert, bis Sie sie oder Ihr Konto löschen (die Sicherung Ihrer eigenen Lebensmittel
-            wird zusätzlich 12 Monate nach dem Ende von Premium automatisch gelöscht, Abschnitt 5d).
+            wird zusätzlich 12 Monate nach dem Ende von Premium automatisch gelöscht, Abschnitt 5d). Ein in der App erklärter Widerruf (Abschnitt 5e) und kurzzeitig
+            aufbewahrte Zählwerte für das Tageslimit der KI (Abschnitt 5a) bleiben beim Löschen des Kontos erhalten.
             Ihr Konto löschen Sie in der App unter Profil &rarr; Ihr Name ganz oben (Konto) &rarr; Konto löschen. Die App (1) bittet
             dann unseren Abrechnungsdienst, seine Daten über Sie zu löschen (vorher beendet er die Verlängerung eines
             Google-Play-Abonnements; ein App-Store-Abonnement kann er nicht beenden, siehe Abschnitt 5b), (2) löscht alle mit Ihrem Konto verknüpften Daten bei Railway &mdash; Profil, Onboarding-Antworten,
@@ -627,6 +655,13 @@
                 HTTP-Status, eine gekürzte technische Fehlermeldung und Dauer fehlgeschlagener KI-Anfragen &mdash; nie etwas, das
                 Sie eingegeben haben. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO (Aufrechterhaltung des Dienstes). Wird mit
                 Ihrem Konto gelöscht und sonst automatisch nach 90 Tagen.</li>
+            <li id="ai-limit"><strong>Tageslimit der KI nach einer Löschung:</strong> Die KI-Funktionen haben je Konto ein Tageslimit,
+                das aus dem Nutzungsprotokoll berechnet wird. Damit das Löschen von Daten es für dieselbe Konto-ID nicht zurücksetzt, werden Einträge der
+                letzten 24 Stunden, die mit Ihrem Konto gelöscht werden, vorher auf Zählwerte verkürzt: ein mit einem geheimen
+                Schlüssel gebildeter Hashwert Ihrer Konto-ID (nicht die ID selbst), Funktion, Modell, Zahl der Aufrufe, Token-Zahlen,
+                Stunde und Zeitpunkt des letzten Aufrufs. Keine Inhalte. Sie dienen nur diesem Limit und werden spätestens nach
+                48 Stunden automatisch gelöscht. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (Schutz des enthaltenen KI-Budgets vor
+                Missbrauch). Ein neu angelegtes Konto erhält eine neue ID, zu der diese Zählwerte nicht passen.</li>
             <li><strong>Anonyme Plan-Statistiken:</strong> tägliche Zähler von Ereignissen (z.&nbsp;B. wie oft der Coach einen Plan
                 angeboten hat, wie oft das Erstellen eines Plans fehlschlug oder wie oft ein Plan nicht angeboten wurde, weil er
                 Premium erfordert), ohne jeden Personenbezug.</li>
@@ -676,7 +711,7 @@
             <li><strong>Zweck und Rechtsgrundlage:</strong> Freischaltung und Verwaltung Ihres Premium-Zugangs, Vertragserfüllung
                 (Art. 6 Abs. 1 lit. b DSGVO).</li>
             <li><strong>Aufbewahrung und Ihr Abonnement:</strong> bis zur Löschung Ihres Kontos. Die Kontolöschung entfernt die Daten
-                des Abrechnungsdienstes und Ihren Premium-Status. <strong>Sie kündigt ein App-Store-Abonnement nicht</strong> &mdash;
+                des Abrechnungsdienstes und Ihren Premium-Status (ein erklärter Widerruf bleibt, Abschnitt 5e). <strong>Sie kündigt ein App-Store-Abonnement nicht</strong> &mdash;
                 das können wir nicht, Apple rechnet es weiter ab. Kündigen Sie es zuerst in den iPhone-Einstellungen unter Ihrem
                 Namen und dann &bdquo;Abonnements&ldquo;; die App erinnert Sie vor dem Löschen des Kontos daran und bietet eine
                 Schaltfläche zu Apples Bildschirm an. Was Apple zu Ihrem Kauf speichert, richtet sich nach Apples Regeln.</li>
@@ -791,6 +826,26 @@
                 verrät, ist diese Einwilligung (Art. 9 Abs. 2 lit. a DSGVO) die Grundlage, wie für die übrige Cloud-Speicherung.</li>
         </ul>
 
+        <h2 id="withdrawal">5e. Widerruf des Vertrags in der App</h2>
+        <p>
+            Sie können den Widerruf Ihres Vertrags in der App erklären (&bdquo;Vertrag widerrufen&ldquo;), mit oder ohne Premium.
+        </p>
+        <ul>
+            <li><strong>Was wir speichern:</strong> den Namen und die E-Mail-Adresse, die Sie eingeben (die Adresse ist aus Ihrem
+                Konto vorausgefüllt und änderbar), den Zeitpunkt, zu dem unser Server die Erklärung erhalten hat, Ihre Konto-ID,
+                Plattform und Sprache und die Käufe, die unser Abrechnungsdienst in diesem Moment kennt (Store, Tarif, Beginn und
+                Ende, bei Käufen im App Store oder im Web auch die Referenznummer des Anbieters). Keine Zahlungsdaten.</li>
+            <li><strong>Zweck:</strong> Bearbeitung Ihres Widerrufs und der Nachweis, dass und wann Sie ihn erklärt haben. Uns
+                erreicht eine Meldung über den Eingang ohne Ihren Namen, Ihre E-Mail-Adresse oder Ihr Konto. Die App zeigt Ihnen die
+                Bestätigung, die Sie speichern oder teilen können; eine E-Mail versenden wir nicht. Erstattungen für Käufe im App
+                Store und bei Google Play wickeln Apple bzw. Google ab.</li>
+            <li><strong>Wo:</strong> Abrechnungsdienst und Datenbank bei Railway (🇪🇺 EU, Amsterdam; Abschnitt 5).</li>
+            <li><strong>Rechtsgrundlage:</strong> Erfüllung einer rechtlichen Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO) und unser
+                berechtigtes Interesse, den Widerruf nachweisen zu können (Art. 6 Abs. 1 lit. f DSGVO).</li>
+            <li><strong>Wie lange:</strong> Dieser Eintrag bleibt auch gespeichert, wenn Sie Ihr Konto löschen. Wir benötigen ihn bis
+                zum Ablauf der gesetzlichen Verjährungsfristen, in der Regel drei Jahre ab dem Ende des Jahres, in dem der Widerruf
+                erklärt wurde. Er wird nicht automatisch gelöscht, sondern bleibt gespeichert, bis wir ihn von Hand löschen.</li>
+        </ul>
         <h2>6. Clerk Authentifizierung</h2>
         <p>
             <strong>Anbieter:</strong> Clerk, Inc. (🇺🇸 Vereinigte Staaten)
@@ -853,6 +908,12 @@
                 manueller Eingabe)</li>
             <li>Technischer Kontext: lokales Datum und Uhrzeit mit Zeitzone, die Regionseinstellung des Geräts, Einheiten und die
                 App-Sprache</li>
+            <li>Ihre <strong>Kalendereinträge zu Auszeit und Krankheit</strong>, falls vorhanden: die, die die letzten 30 oder die
+                nächsten 60 Tage berühren (höchstens 12), je mit interner Kennung, Art, erstem und letztem Tag &mdash; nie Ihre Notiz.
+                Auch der Morgen-Coach sendet sie. Fragen Sie nach Ihrem Kalender oder soll ein Eintrag geändert werden, gibt Ihr Gerät
+                dem Coach zusätzlich dieselben Angaben für den betreffenden Zeitraum (höchstens 30 Einträge). Speichern Sie Ihre
+                Coach-Chats (Abschnitt 5), werden Ergebnisse dieser Abfrage mit Tagen und Art beim Chat gespeichert. Was Sie selbst im
+                Chat dazu schreiben, ist Teil Ihrer Nachricht.</li>
             <li>Ihre <strong>Coaching-Frage</strong> (die Nachricht, die Sie getippt oder diktiert haben)</li>
             <li><strong>Relevante Memory-Auszüge</strong> &mdash; bis zu 5.000 Zeichen gespeicherten Coaching-Kontexts und Notizen
                 aus der App (ebenfalls mit dem pseudonymisierten Namens-Platzhalter)</li>
@@ -1193,8 +1254,8 @@
         <p>Sie haben folgende Rechte:</p>
         <ul>
             <li><strong>Auskunftsrecht (Art. 15):</strong> Sie können Ihre Daten anfordern</li>
-            <li><strong>Recht auf Löschung (Art. 17):</strong> Sie können Ihr Konto und alle damit verknüpften Daten in der App löschen (Abschnitt 5; zu den anonymen Einträgen siehe Abschnitt 5a)</li>
-            <li><strong>Recht auf Datenportabilität (Art. 20):</strong> Sie können Ihre Daten in der App exportieren (Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung &rarr; Meine Daten exportieren). Der Export enthält Ihre Onboarding-Antworten, Chats und Werkzeug-Ergebnisse, Krafttrainings-Einheiten und eigenen Vorlagen, den Stand der Produkttour, Premium-Status und Code-Einlösungen, Arzt-Freigaben, Bewertungen von Coach-Antworten und Ihre gesicherten eigenen Lebensmittel mit ihren Foto-Vorschauen. Weitere Daten (zum Beispiel Kochbuch-Rezepte, Trainingszusammenfassungen, Daten des Abrechnungsdienstes, Betriebsprotokolle) erhalten Sie auf Anfrage.</li>
+            <li><strong>Recht auf Löschung (Art. 17):</strong> Sie können Ihr Konto und alle damit verknüpften Daten in der App löschen (Abschnitt 5; zu den anonymen Einträgen siehe Abschnitt 5a). Ausgenommen sind ein erklärter Widerruf (Abschnitt 5e) und, für höchstens 48 Stunden, die Zählwerte für das Tageslimit der KI (Abschnitt 5a)</li>
+            <li><strong>Recht auf Datenportabilität (Art. 20):</strong> Sie können Ihre Daten in der App exportieren (Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung &rarr; Meine Daten exportieren; auch ohne Premium von der Bezahlseite aus). Ab App-Version 2.1 ist es eine Datei, die auf Ihrem Handy erstellt wird, mit: den Datensätzen auf unserem Server, die Ihr Konto lesen kann (zum Beispiel Onboarding-Antworten, Chats und Werkzeug-Ergebnisse, Bewertungen, Krafttrainings-Einheiten und Vorlagen, Trainingszusammenfassungen, Kochbuch-Kopien, Import-Proben, gesicherte eigene Lebensmittel mit Fotos, Stand der Produkttour, Premium-Status und Code-Einlösungen, Arzt-Freigaben); Ihren Abrechnungsdaten (Abonnements und Widerrufe, ohne Kaufbeleg-Token); und vom Handy Ihren Kalendereinträgen mit Notizen, Ihren Einstellungen, den Text- und Datendateien der App (zum Beispiel Ziele, Medikamente, Tagesnotizen, Läufe und Radfahrten mit Routen) und ihren Datenbanken (zum Beispiel Ernährungs-Log, Kochbuch, Krafttraining, Pläne, Protokoll zu Koffein, Alkohol und Medikamenten und auf Android die Coach-Chats). Nicht in der Datei, aber darin benannt: technische Datensätze wie KI-Nutzungs- und Fehlerprotokolle oder Diagnoseberichte, Ihre Anmeldedaten bei Clerk, Anmeldeschlüssel, Zwischenspeicher und Diagnoseprotokoll, Bilder und andere Binärdateien sowie Befunde und Gesundheitswerte aus Apple Health oder Health Connect (diese exportieren Sie dort). Nicht enthaltene Server-Daten über Sie erhalten Sie auf Anfrage per E-Mail.</li>
             <li><strong>Recht auf Berichtigung (Art. 16):</strong> Sie können Ihre Daten bearbeiten</li>
             <li><strong>Recht auf Widerspruch (Art. 21):</strong> Sie können bestimmte Verarbeitungen ablehnen</li>
             <li><strong>Recht auf Einschränkung der Verarbeitung (Art. 18):</strong> Sie können verlangen, dass die Verarbeitung Ihrer Daten eingeschränkt wird, z.&nbsp;B. solange wir die Richtigkeit prüfen</li>
@@ -1267,6 +1328,7 @@
             <li>Neu: die Android-App: Health Connect (4i), Geräteberechtigungen (4j), Käufe bei Google Play und was die Kontolöschung mit ihnen macht (5, 5b), Anmeldung (6), Google als Empfänger (9).</li>
             <li>Neu: was unser Hosting-Anbieter über Anfragen auf Netzwerkebene aufzeichnet, wo und wie lange (Abschnitt 5).</li>
             <li>Geändert: Die Cloud-Kopie Ihrer eigenen Lebensmittel lässt sich in der App auch ohne Premium löschen; die Markierungen gelöschter Lebensmittel werden nach 90 Tagen entfernt (Abschnitt 5d).</li>
+            <li>Neu: Widerruf des Vertrags in der App und der Eintrag, den wir darüber aufbewahren (Abschnitte 3, 5e); Kalendereinträge zu Auszeit und Krankheit und was der KI-Coach davon erhält (Abschnitte 3, 4g, 7); bis zu 48 Stunden aufbewahrte Zählwerte nach einer Löschung für das Tageslimit der KI (Abschnitt 5a); die direkte Übertragung auf ein neues Android-Handy (Abschnitt 4g); der Inhalt des Datenexports (Abschnitt 10).</li>
             <li>Ergänzt: Trainingspläne ohne KI und die Körperbereiche, die Sie markieren (Abschnitt 4c); der Nachweis, welche AGB Sie akzeptiert haben (Abschnitte 3, 5); geplante und kopierte Mahlzeiten bleiben auf dem Gerät (Abschnitte 3, 5); wo diese Webseiten gehostet werden (Abschnitt 13).</li>
         </ul>
         <p><strong>Änderungen in Version 1.4 (17. Dezember 2026):</strong></p>

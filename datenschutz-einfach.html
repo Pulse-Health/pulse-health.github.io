@@ -49,6 +49,10 @@
             <b>Health Connect</b>, und zwar nur, was du dort erlaubst. Deine Chats mit dem Coach bleiben auf deinem Handy. Premium kaufst
             du bei <b>Google Play</b>; Google wickelt die Zahlung ab. Löschst du dein Konto, beenden wir die Verlängerung deines
             Google-Play-Abos automatisch. Absturzberichte an Rollbar gibt es auf Android nicht.
+            <b>Neues Handy:</b> Nutzt du beim Einrichten die direkte Übertragung von Android (Kabel oder WLAN, ab Android 12), ziehen
+            dein Tagebuch (z.&nbsp;B. Ernährung, Training, Pläne, Koffein/Alkohol/Medikamente, Kalendereinträge, Läufe mit Routen)
+            und deine Einstellungen direkt vom alten auf das neue Handy um. Baseline sendet dabei nichts an unsere Server. Deine
+            Anmeldung, deine KI-Einwilligung, die Coach-Chats, das Gedächtnis des Coaches und medizinische Befunde ziehen nicht mit.
         </p>
 
 <h2>Was wird gespeichert &ndash; und wo?</h2>
@@ -56,6 +60,7 @@
   <tr><th>Daten</th><th>Speicherort</th><th>Verlässt dein Handy?</th></tr>
   <tr><td>Herzfrequenz, HRV, Schlaf, Training (aus Apple Health)</td><td>Nur dein iPhone</td><td class="no">Nein</td></tr>
   <tr><td>Ernährungs-Logs (auch geplante Mahlzeiten), Körpergewicht, Zyklus, Koffein/Alkohol/Wasser/Medikamente, Läufe &amp; Routen</td><td>Nur dein iPhone</td><td class="no">Nein</td></tr>
+  <tr><td>Kalender: Auszeit und Krankheit (Tage, Art, Notiz)</td><td>Nur dein iPhone; mit KI-Coaching gehen Tage und Art an die KI, nie die Notiz</td><td class="no">Nur mit KI an</td></tr>
   <tr><td>Befunde aus Apple Health (optional)</td><td>Nur dein iPhone &ndash; es sei denn, du teilst ausgewählte Werte bewusst per Link mit einer Ärztin oder einem Arzt</td><td class="no">Nur auf deinen Wunsch</td></tr>
   <tr><td>Trainingshistorie &amp; Profil (Name, Ziele, Antworten aus der Einrichtung, welche AGB-Fassung du wann akzeptiert hast)</td><td>EU-Server bei Railway (Amsterdam) &ndash; nur wenn du die Sicherung bzw. das Speichern deiner Angaben einschaltest; der Nachweis zu AGB und Einwilligungen immer</td><td class="yes">Ja, die freiwilligen Teile nur auf deinen Wunsch</td></tr>
   <tr><td>Eigene Lebensmittel mit kleiner Foto-Vorschau (Premium-Sicherung)</td><td>EU-Server bei Railway (Amsterdam) &ndash; nur mit Premium und eingeschalteter Sicherung</td><td class="yes">Ja, nur mit Premium und eingeschalteter Sicherung</td></tr>
@@ -64,6 +69,7 @@
   <tr><td>KI-Anfrage (Alter, Geschlecht, Größe, Gewicht, deine Frage, ggf. Fotos und Dateien)</td><td>KI-Anbieter in Frankreich &ndash; nur wenn KI-Coaching an ist; Fotos und Dateien speichern wir nicht</td><td class="yes">Ja, nur mit KI an, an keinen KI-Anbieter außerhalb der EU</td></tr>
   <tr><td>Login (E-Mail, Name, Apple-/Google-/Facebook-Kennung)</td><td>Anmeldedienst Clerk, USA</td><td class="yes">Ja</td></tr>
   <tr><td>Premium-Kauf (Kaufstatus, ohne Zahlungsdaten)</td><td>Apple (Zahlung) und Abrechnungsdienst bei Railway</td><td class="yes">Ja</td></tr>
+  <tr><td>Widerruf in der App (Name, E-Mail, Zeitpunkt, Käufe)</td><td>EU-Server bei Railway (Amsterdam); bleibt auch nach dem Löschen deines Kontos</td><td class="yes">Ja, wenn du widerrufst</td></tr>
   <tr><td>Fehler- und Absturzberichte</td><td>Nur wenn du sie sendest oder einschaltest: Railway, ohne Konto-Bezug; Absturzberichte nur mit eigener Einwilligung an Rollbar, USA</td><td class="no">Nur auf deinen Wunsch</td></tr>
 </table>
 <p style="font-size:9pt; color:#666; margin-top:-8px;">Rohdaten aus Apple Health (einzelne Herzschlag-Messwerte) gehen niemals irgendwohin &ndash; auch nicht an die KI. Verkauft wird nichts, niemals.</p>
@@ -143,6 +149,27 @@
             ihn beendest &ndash; gib ihn also nur an die richtige Person weiter.
         </p>
 
+<p>
+            <b>Auszeit und Krankheit:</b> Trägst du solche Tage in den Kalender ein und hast KI-Coaching an, bekommt der Coach Art,
+            ersten und letzten Tag (aus den letzten 30 und den nächsten 60 Tagen; fragst du nach einem anderen Zeitraum, auch von
+            dort). Deine Notiz bekommt er nie. Speicherst du deine Coach-Chats, können Tage und Art mit dem Chat auf dem EU-Server
+            liegen.
+        </p>
+
+<p>
+            <b>Vertrag widerrufen:</b> Erklärst du in der App deinen Widerruf, speichern wir deinen Namen, deine E-Mail-Adresse, den
+            Zeitpunkt, deine Konto-Kennung, Plattform, Sprache und deine Käufe (ohne Zahlungsdaten), um den Widerruf zu bearbeiten
+            und nachweisen zu können. Das bleibt auch gespeichert, wenn du dein Konto löschst. Wir brauchen es bis zum Ablauf der
+            gesetzlichen Verjährungsfristen, in der Regel drei Jahre ab Ende des Jahres deines Widerrufs; gelöscht wird es nicht
+            automatisch, sondern von Hand.
+        </p>
+
+<p>
+            <b>Tageslimit der KI:</b> Löschst du dein Konto, bewahren wir höchstens 48 Stunden lang nur Zählwerte zu deiner
+            KI-Nutzung des letzten Tages auf, unter einem verschlüsselten Prüfwert (Hash) deiner Konto-Kennung und ohne Inhalte.
+            So setzt das Löschen der Daten das Tageslimit derselben Konto-Kennung
+            nicht zurück. Ein neu angelegtes Konto bekommt eine neue Kennung.
+        </p>
 <h2>Mit oder ohne KI-Coaching</h2>
 <p><b>KI-Coaching aus (Standard):</b> Fitness-, Ernährungs- und Schlaf-Funktionen laufen komplett normal und offline. Es geht nichts an eine KI. Ob etwas auf dem EU-Server gespeichert wird, entscheidest du unabhängig davon (siehe unten).</p>
 <p><b>Cloud-Speicherung ist freiwillig:</b> Sicherung, Coach-Chats und deine Angaben aus der Einrichtung werden nur gespeichert, wenn du das jeweils einschaltest. Alles zuerst aus. Ohne das funktioniert die App auf deinem Gerät. Gespeichert werden dann nur dein Konto, dein Premium-Status und der Nachweis, dass du die Einrichtung abgeschlossen und was du akzeptiert oder abgelehnt hast. Hattest du schon zugestimmt, bleibt alles eingeschaltet.</p>
@@ -154,9 +181,9 @@
 <h2>Deine Rechte</h2>
 <ul class="rights">
   <li><b>Einsehen:</b> Du kannst jederzeit anfordern, welche Daten über dich gespeichert sind.</li>
-  <li><b>Exportieren:</b> In der App unter Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung &rarr; &bdquo;Meine Daten exportieren&ldquo;; auch deine gesicherten eigenen Lebensmittel sind dabei. Weitere Daten bekommst du auf Anfrage.</li>
+  <li><b>Exportieren:</b> In der App unter Profil &rarr; Daten und Datenschutz &rarr; Datenschutz &amp; Einwilligung &rarr; &bdquo;Meine Daten exportieren&ldquo;, auch ohne Premium über die Bezahlseite. Ab Version 2.1 bekommst du eine Datei mit dem, was dein Konto auf unserem Server lesen kann, deinen Abrechnungsdaten und Widerrufen und dem, was auf deinem Handy gespeichert ist (z.&nbsp;B. Ernährungs-Log, Trainings, Läufe mit Routen, Kalendereinträge, Einstellungen). Nicht dabei sind zum Beispiel Bilder, technische Protokolle, deine Anmeldedaten bei Clerk und die Daten aus Apple Health bzw. Health Connect. Server-Daten, die fehlen, bekommst du auf Anfrage.</li>
   <li><b>Berichtigen:</b> Du kannst falsche Angaben korrigieren lassen.</li>
-  <li><b>Löschen:</b> In der App unter Profil &rarr; dein Name ganz oben &rarr; Konto &rarr; &bdquo;Konto löschen&ldquo;. Das entfernt alle mit deinem Konto verknüpften Server-Daten und dein Anmeldekonto. Ein App-Store-Abo kündigst du vorher selbst in den iPhone-Einstellungen.</li>
+  <li><b>Löschen:</b> In der App unter Profil &rarr; dein Name ganz oben &rarr; Konto &rarr; &bdquo;Konto löschen&ldquo;. Das entfernt die mit deinem Konto verknüpften Server-Daten und dein Anmeldekonto. Ausnahmen: ein erklärter Widerruf und, höchstens 48 Stunden lang, die Zählwerte zum KI-Tageslimit. Ein App-Store-Abo kündigst du vorher selbst in den iPhone-Einstellungen.</li>
   <li><b>Widersprechen &amp; einschränken:</b> Du kannst einzelnen Verarbeitungen widersprechen oder sie einschränken lassen.</li>
   <li><b>Einwilligung widerrufen:</b> Jede Einwilligung (z.&nbsp;B. KI-Coaching) kannst du jederzeit für die Zukunft zurückziehen.</li>
 </ul>

@@ -158,7 +158,7 @@
             <tr>
                 <td>Caffeine, Alcohol, Water &amp; Medication Log</td>
                 <td>You provide</td>
-                <td>Stays on your device (medication in a separately protected file, excluded from backup, erased on sign-out)</td>
+                <td>Stays on your device (medication in a separately protected file, excluded from backup, erased on sign-out; on Android it moves with a direct phone-to-phone transfer, Section 4g)</td>
                 <td>Explicit consent (Art. 9(2)(a) GDPR); only a daily total (and, with separate consent, drug classes) can reach the AI coach</td>
             </tr>
             <tr>
@@ -233,6 +233,18 @@
                 <td>Our own food catalogue at Railway (🇪🇺 EU, Amsterdam), from app version 2.1. Only if it cannot answer, and always in earlier app versions: USDA FoodData Central (🇺🇸 USA) &amp; Open Food Facts (🇪🇺 EU)</td>
                 <td>Performance of contract / legitimate interest (Art. 6(1)(b)/(f) GDPR) &mdash; see Section 8</td>
             </tr>
+            <tr>
+                <td>Calendar entries for time off and illness (dates, type, optional note)</td>
+                <td>You enter them</td>
+                <td>Stay on your device; dates and type, never the note, reach the AI coach if AI Coaching is on</td>
+                <td>Your consent to AI Coaching for what the coach receives (Art. 9(2)(a) GDPR) &mdash; see Sections 4g and 7</td>
+            </tr>
+            <tr>
+                <td>Withdrawal from the contract in the app: name, e-mail address, time, purchases</td>
+                <td>You declare it; the purchases come from our billing records</td>
+                <td>Railway (🇪🇺 EU, Amsterdam); kept after account deletion</td>
+                <td>Legal obligation and legitimate interest (Art. 6(1)(c) and (f) GDPR) &mdash; see Section 5e</td>
+            </tr>
         </table>
 
         <h2>4. Apple HealthKit</h2>
@@ -293,7 +305,7 @@
             <li><strong>Opt-in:</strong> nothing is recorded unless you enter it yourself.</li>
             <li><strong>Storage:</strong> on your device only. Individual entries &mdash; what you took, how much, and at what
                 time &mdash; are <strong>never</strong> sent anywhere. Medication entries are held in a separately protected file,
-                excluded from backups, and erased when you sign out. Widgets read their data from shared storage on your device and
+                excluded from backups (on Android it moves with a direct phone-to-phone transfer, Section 4g), and erased when you sign out. Widgets read their data from shared storage on your device and
                 call no server.</li>
             <li><strong>What can reach the AI coach:</strong> only a daily <em>total</em> for caffeine, alcohol and water, plus any
                 finished statistical result. <strong>Medication is not part of that daily summary</strong>, and individual entries
@@ -426,6 +438,10 @@
             <li><strong>Voice dictation</strong> in the coach chat uses the on-device speech recogniser only; the app does not start
                 it when the language has no on-device model. The audio is not stored; the resulting text is used like typed
                 text.</li>
+            <li><strong>Time off and illness in the calendar:</strong> you can mark days as time off or illness, with an optional
+                note. The entries are stored on your device only (on iPhone excluded from backups). With AI Coaching on, the coach
+                receives their type and dates, never the note (Section 7). They are part of the data export, with their notes
+                (Section 10).</li>
             <li><strong>Widgets and Apple Watch:</strong> widgets read data from the app&rsquo;s shared storage on your devices and
                 call no server. The Watch app sends nothing off the device: heart rate and the workout travel to your paired iPhone
                 over Apple&rsquo;s WatchConnectivity.</li>
@@ -434,6 +450,15 @@
             <li><strong>Backups:</strong> like other app data, files on your device may be included in a backup of your iPhone that
                 Apple makes (iCloud or computer backup); we have no access to it. On Android the app&rsquo;s data is excluded from
                 the Google backup. Sign-out and account deletion erase the files from the device (Section 5).</li>
+            <li id="phone-transfer"><strong>Moving to a new Android phone:</strong> if you use Android&rsquo;s own phone-to-phone
+                transfer when you set up a new phone (cable or Wi-Fi, Android 12 or newer), your diary and settings move directly
+                from the old phone to the new one: food log, cookbook and recipe pictures, strength data, plans, the caffeine,
+                alcohol, water and medication log, medication list, goals, calendar entries, day notes, activities you entered,
+                weekly reports, runs and rides with their routes, garden, achievements, and your settings, including your profile
+                and the limitations you entered. Not transferred: your sign-in and your consent to AI Coaching (you sign in and are
+                asked again), chats with the coach and the coach&rsquo;s memory, medical records, unfinished writes to Health
+                Connect, caches, diagnostics, and settings that belong to one device (watch, widgets, scheduled reminders,
+                permission switches). Baseline sends none of this to our servers. Android 11 and older transfer nothing.</li>
         </ul>
 
         <h2 id="garden">4h. The Garden (preview)</h2>
@@ -569,7 +594,8 @@
         </p>
         <p id="account-deletion">
             <strong>Retention and deletion:</strong> Your data is stored at Railway until you delete it or your account (the backup of your own foods is also deleted
-            automatically 12 months after your Premium ends, Section 5d). You can
+            automatically 12 months after your Premium ends, Section 5d). A withdrawal you declared in the app (Section 5e) and short-lived
+            usage counts for the daily AI limit (Section 5a) are kept when you delete your account. You can
             delete your account in the app under Profile &rarr; your name at the top (Account) &rarr; Delete account. The app then
             (1) asks our billing service to delete its records of you (before that, it stops the renewal of a Google Play subscription; it cannot end an App Store
             subscription, see Section 5b), (2) deletes all data linked to your account at Railway &mdash; profile, onboarding answers, workout data,
@@ -599,6 +625,13 @@
                 a truncated technical error message and duration for failed AI requests &mdash; never anything you typed. Legal
                 basis: Art. 6(1)(b) and (f) GDPR (keeping the service working). Deleted with your account and otherwise
                 automatically after 90 days.</li>
+            <li id="ai-limit"><strong>Daily AI limit after deletion:</strong> the AI features have a daily limit per account,
+                counted from the usage log. So that deleting data does not reset it for the same account ID, entries of the last 24 hours that are
+                deleted with your account are first reduced to counts: a keyed hash of your account ID (not the ID itself), the
+                feature, the model, the number of calls, the token counts, the hour and the time of the last call. No content. They
+                are used only for this limit and are deleted automatically, at most 48 hours later. Legal basis: Art. 6(1)(f) GDPR
+                (preventing abuse of the included AI budget). An account you create anew gets a new ID, which these counts do
+                not match.</li>
             <li><strong>Anonymous plan statistics:</strong> daily counters of events (for example how often the coach offered a
                 plan, how often creating a plan failed, or how often a plan was not offered because it requires Premium) without
                 any reference to a person.</li>
@@ -646,7 +679,7 @@
             <li><strong>Purpose and legal basis:</strong> unlocking and managing your Premium access, performance of the contract
                 (Art. 6(1)(b) GDPR).</li>
             <li><strong>Retention and your subscription:</strong> until you delete your account. Account deletion removes the
-                billing service&rsquo;s data and your Premium status. <strong>It does not cancel an App Store subscription</strong>
+                billing service&rsquo;s data and your Premium status (a withdrawal you declared stays, Section 5e). <strong>It does not cancel an App Store subscription</strong>
                 &mdash; we cannot do that, Apple keeps billing it. Cancel it first in the iPhone Settings under your name, then
                 &ldquo;Subscriptions&rdquo;; the app reminds you before it deletes the account and offers a button to Apple&rsquo;s
                 screen. What Apple stores about your purchase is governed by Apple&rsquo;s rules.</li>
@@ -753,6 +786,27 @@
                 the rest of the cloud storage.</li>
         </ul>
 
+        <h2 id="withdrawal">5e. Withdrawal From the Contract in the App</h2>
+        <p>
+            You can declare your withdrawal from the contract in the app (&ldquo;Withdraw from contract&rdquo;), with or without
+            Premium.
+        </p>
+        <ul>
+            <li><strong>What we store:</strong> the name and e-mail address you enter (the address is filled in from your account and
+                you can change it), the time our server received the declaration, your account ID, the platform and language, and the
+                purchases our billing service knows of at that moment (store, plan, start and end, and for App Store or web purchases
+                the store&rsquo;s reference number). No payment data.</li>
+            <li><strong>Purpose:</strong> to handle your withdrawal and to prove that and when you declared it. A notice that a
+                withdrawal arrived reaches us without your name, e-mail address or account. The app shows you the confirmation and lets
+                you save or share it; we send no e-mail. Refunds of App Store and Google Play purchases are handled by Apple or
+                Google.</li>
+            <li><strong>Where:</strong> billing service and database at Railway (🇪🇺 EU, Amsterdam; Section 5).</li>
+            <li><strong>Legal basis:</strong> compliance with a legal obligation (Art. 6(1)(c) GDPR) and our legitimate interest in
+                being able to prove the withdrawal (Art. 6(1)(f) GDPR).</li>
+            <li><strong>How long:</strong> this record is kept when you delete your account. We need it until the statutory
+                limitation periods expire, generally three years from the end of the year of the withdrawal. It is not deleted
+                automatically: it stays stored until we delete it by hand.</li>
+        </ul>
         <h2>6. Clerk Authentication</h2>
         <p>
             <strong>Provider:</strong> Clerk, Inc. (🇺🇸 United States)
@@ -812,6 +866,12 @@
                 entry)</li>
             <li>Technical context: local date and time with time zone, the device&rsquo;s region setting, units, and the app
                 language</li>
+            <li>Your <strong>calendar entries for time off and illness</strong>, if there are any: those that touch the last 30 days
+                or the next 60 (at most 12), each with an internal ID, the type, the first and the last day &mdash; never your note.
+                The morning coach sends them too. When you ask about your calendar or want an entry changed, your device also gives
+                the coach the same details for the period in question (at most 30 entries). If you keep your coach chats (Section 5),
+                results of that look-up, with their dates and types, are stored with the chat. What you write about them in the chat
+                is part of your message.</li>
             <li>Your <strong>coaching question</strong> (the message you typed or dictated)</li>
             <li><strong>Relevant memory snippets</strong> &mdash; up to 5,000 characters of saved coaching context and notes
                 stored in the app (also using the pseudonymized name placeholder)</li>
@@ -1138,8 +1198,8 @@
         <p>You have the following rights:</p>
         <ul>
             <li><strong>Right to Access (Art. 15):</strong> request your data</li>
-            <li><strong>Right to Delete (Art. 17):</strong> delete your account and all data linked to it in the app (Section 5; for the anonymous entries see Section 5a)</li>
-            <li><strong>Right to Data Portability (Art. 20):</strong> export your data in the app (Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent &rarr; Export my data). The export contains your onboarding answers, chats and tool results, strength sessions and your own templates, product-tour state, Premium status and code redemptions, doctor shares, ratings of coach answers and your backed-up own foods with their photo thumbnails. Further data (for example cookbook recipes, workout summaries, billing-service data, operational logs) is available on request.</li>
+            <li><strong>Right to Delete (Art. 17):</strong> delete your account and all data linked to it in the app (Section 5; for the anonymous entries see Section 5a). Excepted are a declared withdrawal (Section 5e) and, for at most 48 hours, the counts for the daily AI limit (Section 5a)</li>
+            <li><strong>Right to Data Portability (Art. 20):</strong> export your data in the app (Profile &rarr; Data and privacy &rarr; Privacy &amp; Consent &rarr; Export my data; also from the payment page without Premium). From app version 2.1 it is one file, made on your phone, with: the records on our server that your account can read (for example onboarding answers, chats and tool results, ratings, strength sessions and templates, training summaries, cookbook copies, import samples, backed-up own foods with their photos, product-tour state, Premium status and code redemptions, doctor shares); your billing records (subscriptions and withdrawals, without purchase tokens); and from the phone your calendar entries with notes, your settings, the app&rsquo;s text and data files (for example goals, medications, day notes, runs and rides with routes) and its databases (for example food log, cookbook, strength, plans, the caffeine, alcohol and medication log and, on Android, coach chats). Not in the file, and named in it: technical records such as AI usage and error logs or diagnostic reports, your sign-in data at Clerk, sign-in keys, caches and the diagnostics log, pictures and other binary files, and medical records and health values from Apple Health or Health Connect (export those there). Ask us by e-mail for the server records about you that are not included.</li>
             <li><strong>Right to Rectification (Art. 16):</strong> edit your data</li>
             <li><strong>Right to Object (Art. 21):</strong> object to processing</li>
             <li><strong>Right to Restriction of Processing (Art. 18):</strong> ask that the processing of your data is restricted, e.g. while we check its accuracy</li>
@@ -1210,6 +1270,7 @@
             <li>New: the Android app: Health Connect (4i), device permissions (4j), Google Play purchases and what account deletion does with them (5, 5b), sign-in (6), Google as a recipient (9).</li>
             <li>New: what our hosting provider records about requests at network level, where and for how long (Section 5).</li>
             <li>Changed: the cloud copy of your own foods can be deleted in the app without Premium; the markers of deleted foods are removed after 90 days (Section 5d).</li>
+            <li>New: withdrawal from the contract in the app and the record we keep of it (Sections 3, 5e); calendar entries for time off and illness and what the AI coach receives of them (Sections 3, 4g, 7); counts kept for up to 48 hours after deletion for the daily AI limit (Section 5a); Android&rsquo;s phone-to-phone transfer (Section 4g); what the data export contains (Section 10).</li>
             <li>Added: training plans built without AI and the body areas you mark (Section 4c); the record of which Terms you accepted (Sections 3, 5); planned and copied meals stay on your device (Sections 3, 5); where these web pages are hosted (Section 13).</li>
         </ul>
         <p><strong>Changes in version 1.4 (December 17, 2026):</strong></p>
